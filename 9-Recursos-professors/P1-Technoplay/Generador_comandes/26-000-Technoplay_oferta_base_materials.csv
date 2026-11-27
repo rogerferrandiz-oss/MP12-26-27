@@ -1,0 +1,12 @@
+﻿id_cataleg;producte;model;unitats;seguiment;preu_unitari;unitats_volum;dte_volum;dte_aperture;volum_assolit;preu_unit_aplicat;subtotal;estoc;termini;motiu
+FON-01;Font alimentació 650W 80+ Bronze;Corsair CV650 650W 80 Plus Bronze;11;sèrie;65.0;50;0.12;0.08;no;59.8;657.8;60.0;Immediat;Substitueix les 11 fonts genèriques de 450 W (A01-A05, B01-B05, S01). Mateix model que ja hi ha a C, VIP i SIM: recanvi intercanviable.
+PLB-01;Placa base Intel B760;MSI PRO B760-P WiFi DDR5 (LGA1700);1;sèrie;165.0;30;0.1;0.08;no;151.8;151.8;25.0;Immediat;PC-B05: connector de 24 pins cremat a la placa. La B760 del catàleg és DDR5.
+RAM-03;Memòria RAM 16GB DDR5;Corsair Vengeance 16GB (2x8GB) 5600MHz;1;sèrie;85.0;50;0.12;0.08;no;78.2;78.2;60.0;Immediat;PC-B05: la placa nova és DDR5, la DDR4 existent no es pot reutilitzar.
+RAM-01;Memòria RAM 16GB DDR4;Corsair Vengeance LPX 16GB (2x8GB) 3200MHz;5;sèrie;55.0;50;0.12;0.08;no;50.6;253.0;80.0;Immediat;Sala VIP: passar de 16 a 32 GB per a la retransmissió (2 ranures lliures per equip).
+CAB-01;Cable HDMI 2.1 3m;Cable HDMI 2.1 8K 3 metres;2;sèrie;18.0;50;0.15;0.08;no;16.56;33.12;100.0;Immediat;PC-C02 i PC-C04: el cable HDMI antic sense marcatge limita el monitor a 60 Hz.
+CAI-03;Filtre de pols magnètic;Filtre retallable magnètic per a fonts d'alimentació i ventiladors (120/140mm o rotlle 1m);14;lot;12.0;20;0.15;0.08;no;11.04;154.56;50.0;Immediat;Entrada d'aire inferior sense filtre: A01-A05, B01-B05, S01 i SIM01-03.
+CAI-04;Ventilador de caixa 120mm/140mm;Ventilador ARGB/PWM de flux d'aire optimitzat (ex: 1500 RPM, 25 dBA);1;sèrie;18.0;30;0.12;0.08;no;16.56;16.56;60.0;Immediat;PC-SIM02: ventilador frontal amb l'aspa trencada.
+ACC-01;Suport antitorsió GPU;Suport ajustable de metall per a targetes gràfiques pesades amb base antilliscant;1;sèrie;15.0;20;0.12;0.08;no;13.8;13.8;40.0;Immediat;PC-B03: la gràfica no està cargolada i es vincla cap avall.
+;Pasta tèrmica 3g;Pasta tèrmica conducció tèrmica processadors/dissipadors xeringa 3g;16;lot;6.5;10;0.18;0.08;sí;4.9036;78.46;40.0;Immediat;Neteja profunda: 11 equips (A, B, S01) + 3 simuladors + 2 de reserva.
+;Spray aire comprimit 400ml;Spray aire comprimit per neteja equips 400ml;12;lot;8.0;10;0.18;0.08;sí;6.0352;72.42;45.0;Immediat;Neteja de dissipadors, ventiladors i caixes dels 24 equips.
+;Alcohol isopropílic 99%;Ampolla 500ml d'alcohol isopropílic pur per a neteja de pasta tèrmica i contactes;2;lot;8.5;20;0.15;0.08;no;7.82;15.64;45.0;Immediat;Retirar la pasta tèrmica antiga.
