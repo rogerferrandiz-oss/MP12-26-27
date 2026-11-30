@@ -1,0 +1,46 @@
+,,,,Pressupost de treballs,,,
+,,,,Data,29/09/2026,,
+,,,,Client,Marc,,
+,,,,Projecte,Lloc gaming,,
+,,,,Validesa,,,
+,,,,,,,
+,Concepte,Unitats,Preu unit.,Subtotal,Descompte,Total,Notes
+,COMPONENTS (quantitat),,,,,,
+,Alcohol isopropílic 99%,2,"8,50 €","17,00 €","8,00%","15,64 €",Lliurament immediat
+,Pasta tèrmica 3g,5,"6,50 €","32,50 €","8,00%","29,90 €",Lliurament immediat
+,Cable HDMI 2.1 8K 3 metres,2,"18,00 €","36,00 €","8,00%","33,12 €",Lliurament immediat
+,Font alimentació 650W 80+ Bronze,11,"65,00 €","715,00 €","8,00%","657,80 €",Lliurament immediat
+,Placa base Intel B760,1,"165,00 €","165,00 €","8,00%","151,80 €",Lliurament immediat
+,"Monitor 24"" 144Hz IPS",11,"165,00 €","1.815,00 €","8,00%","1.669,80 €",Lliurament immediat
+,Filtre de pols magnètic,11,"12,00 €","132,00 €","8,00%","121,44 €",Lliurament immediat
+,Ventilador de caixa 120mm/140mm,1,"18,00 €","18,00 €","8,00%","16,56 €",Lliurament immediat
+,EFUTURETIME Soporte PC,3,"29,99 €","89,97 €",,"89,97 €",Soporte Lliurament en 6 dies
+,SogesHome Escritorio de Computadora,3,"45,99 €","137,97 €",,"137,97 €",mesa  Lliurament en 3-4 dies
+,SUBTOTAL,,,"3.158,44 €",,"2.924,00 €",
+,MA D'OBRA (hores),,,,,,
+,Linea A,"4,45","45,00 €","200,25 €",,"200,25 €",
+,Linea B,"4,47","45,00 €","201,15 €",,"201,15 €",
+,Linea C,"3,17","45,00 €","142,65 €",,"142,65 €",
+,Sala VIP,"1,42","45,00 €","63,90 €",,"63,90 €",
+,Lloc Individual,"0,4","45,00 €","18,00 €",,"18,00 €",
+,Simuladors,"2,35","45,00 €","105,75 €",,"105,75 €",
+,SUBTOTAL,,,"731,70 €",,"731,70 €",
+,ALTRES DESPESES:,,,,,,
+,,,,"0,00 €",,"0,00 €",
+,SUBTOTAL,,,"0,00 €",,"0,00 €",
+,,,,,,,
+,RESUM PRESSUPOST,,,,,,
+,Subtotal components,,,,,"2.924,00 €",
+,Subtotal mà d'obra,,,,,"731,70 €",
+,Subtotal despeses,,,,,"0,00 €",
+,,,,,,,
+,SUBTOTAL,,,,,"3.655,70 €",
+,IVA ,,,,21%,"767,70 €",
+,TOTAL,,,,,"4.423,40 €",
+,,,,,,,
+,CONDICIONS,,,,,,
+,PAGAMENT,Poseu les condicions de pagament,,,,,
+,GARANTIA,Quines garanties tenen els components i els serveis prestats,,,,,
+,TERMINI EXECUCIÓ,Quant de temps necessitareu (això ha de venir del diagrama de Gantt),,,,,
+,,,,,,,
+,"Els camps grocs tenen una fórmula, no els toqueu",,,,,,

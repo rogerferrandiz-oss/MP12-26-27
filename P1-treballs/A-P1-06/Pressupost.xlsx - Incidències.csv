@@ -1,0 +1,54 @@
+,,,,Pressupost de treballs,,,
+,,,,Data,23/09/2026,,
+,,,,Client,Sr. Marc García,,
+,,,,Projecte,26-000-Technoplay,,
+,,,,Validesa,30 dies,,
+,,,,,,,
+,Concepte,Unitats,Preu unit.,Subtotal,Descompte,Total,Notes
+,COMPONENTS (quantitat),,,,,,
+,Font Corsair CV650 650 W 80+ Bronze,11,"65,00 €","715,00 €",8%,"657,80 €",Refrigeracion CPU
+,AMD RX 7600 8 GB,12,"310,00 €","3.720,00 €","8,00%","3.422,40 €",Igualar rendimiento 
+,Pasta tèrmica 3 g,24,"6,50 €","156,00 €","24,56%","117,69 €","Linia A, B I S01"
+,Filtre de pols magnètic,14,"12,00 €","168,00 €",8%,"154,56 €",Equips sense filtres
+,Ventilador de caixa 120/140 mm,1,"18,00 €","18,00 €",8%,"16,56 €",PC-SIM02: Ventilador frontal trencat
+,Suport antitorsió GPU,1,"15,00 €","15,00 €",8%,"13,80 €",PC-B03: grafica penjada sense cargolar
+,Cable HDMI 2.0 certificat 3 m,2,"18,00 €","36,00 €","8,00%","33,12 €",PC-C02 I PC-C04: HDMI limitat 60hz
+,Memòria RAM 16 GB DDR4 (2x8 GB),5,"55,00 €","275,00 €","8,00%","253,00 €",Sala vip: Ampliar de 16 a 32GB 
+,Spray d'aire comprimit,12,"8,00 €","96,00 €","24,56%","72,42 €",Neteja 24 equips 
+,Kit de neteja,3,"15,00 €","45,00 €","8,00%","41,40 €",Manteniment setmanal de la Laura 
+,Alcohol isopropílic 99% 500 ml,2,"8,50 €","17,00 €","8,00%","15,64 €",Retirar la pasta seca y netejar contactes
+,SUBTOTAL,,,"5.261,00 €",,"4.798,39 €",
+,MA D'OBRA (hores),,,,,,
+,"Gestion de comandas, reuniones y valideza",3,"45,00 €","135,00 €",,"135,00 €",Oficina
+,Preparacío sistemas reservas,"2,5","45,00 €","112,50 €",,"112,50 €",Oficina
+,Guia manteniment,2,"45,00 €","90,00 €",,"90,00 €",Oficina
+,Diagnosi i proves d'estrès,4,"60,00 €","240,00 €",,"240,00 €",Instal·lacions
+,Neteja profunda,"7,5","60,00 €","450,00 €",,"450,00 €",Instal·lacions
+,"Canvi de pasta termina, filtres i ventilador",9,"60,00 €","540,00 €",,"540,00 €",Instal·lacions
+,Substitució fonts d'alimentació,"5,5","60,00 €","330,00 €",,"330,00 €",Instal·lacions
+,"Instal·lació targetes gràfiques, RAM i cables","3,5","60,00 €","210,00 €",,"210,00 €",Instal·lacions
+,Reubicació simuladors,"1,5","60,00 €","90,00 €",,"90,00 €",Instal·lacions
+,Instal·lació sistemes de reserves,"1,5","60,00 €","90,00 €",,"90,00 €",Instal·lacions
+,Proves 4 hores seguides,4,"60,00 €","240,00 €",,"240,00 €",Instal·lacions
+,Formació Laura,1,"60,00 €","60,00 €",,"60,00 €",Instal·lacions
+,Desplaçaments,0,"60,00 €","0,00 €",,"0,00 €",Inclosos: 3 jornades consecutives al mateix local
+,SUBTOTAL,,,"2.587,50 €",,"2.587,50 €",
+,ALTRES DESPESES:,,,,,,
+,Altres despeses,0,"0,00 €","0,00 €",,"0,00 €",Sense cost de llicència
+,SUBTOTAL,,,"0,00 €",,"0,00 €",
+,,,,,,,
+,RESUM PRESSUPOST,,,,,,
+,Subtotal components,,,,,"4.798,39 €",
+,Subtotal mà d'obra,,,,,"2.587,50 €",
+,Subtotal despeses,,,,,"0,00 €",
+,,,,,,,
+,SUBTOTAL,,,,,"7.385,89 €",
+,IVA ,,,,21%,"1.551,04 €",
+,TOTAL,,,,,"8.936,93 €",
+,,,,,,,
+,CONDICIONS,,,,,,
+,PAGAMENT,50 % a l'acceptació de l'oferta i 50 % a la finalització del projecte.,,,,,
+,GARANTIA,12 mesos en components subministrats i 6 mesos en serveis d'instal·lació i configuració.,,,,,
+,TERMINI EXECUCIÓ,"3 jornades d'execució (01/10/2026 – 03/10/2026, segons el diagrama de Gantt: 45 h en total entre 2 tècnics), dins del termini màxim de 4 setmanes des de l'acceptació de l'oferta (28/09/2026 – 25/10/2026).",,,,,
+,,,,,,,
+,"Els camps grocs tenen una fórmula, no els toqueu",,,,,,

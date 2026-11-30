@@ -1,0 +1,46 @@
+,,,,Pressupost de treballs,,,
+,,,,Data,30/09/2026,,
+,,,,Client,Marc Garcia,,
+,,,,Projecte,Local Gaming,,
+,,,,Validesa,01/10/2026,,
+,,,,,,,
+,Concepte,Unitats,Preu unit.,Subtotal,Descompte,Total,Notes
+,COMPONENTS (quantitat),,,,,,
+,Alcohol isopropílic 99%,2,"8,50 €","17,00 €","8,00%","15,64 €",Termini: Immediat
+,Pasta tèrmica 3g,5,"6,50 €","32,50 €","8,00%","29,90 €",Termini: Immediat
+,Cable HDMI 2.1 3m,2,"18,00 €","36,00 €","8,00%","33,12 €",Termini: Immediat
+,Font alimentació 650W 80+ Bronze,11,"65,00 €","715,00 €","8,00%","657,80 €",Termini: Immediat
+,"Monitor 24"" 144Hz IPS",11,"165,00 €","1.815,00 €","8,00%","1.669,80 €",Termini: Immediat
+,Placa base Intel B760,1,"165,00 €","165,00 €","8,00%","151,80 €",Termini: Immediat
+,Ventilador de caixa 120mm/140mm,1,"18,00 €","18,00 €","8,00%","16,56 €",Termini: Immediat
+,VASAGLE Escritorio eléctrico,3,"80,00 €","240,00 €",,"240,00 €",Mesa para ordenadores del simulador Termini: 4 dies
+,TooQ TQMUD01 Soporte para CPU,3,"22,59 €","67,77 €",,"67,77 €",Soporte ordenadores Termini 4 dies
+,Filtre de pols magnètic,11,"12,00 €","132,00 €","8,00%","121,44 €",Termini: Immediat
+,SUBTOTAL,,,"3.238,27 €",,"3.003,83 €",
+,MA D'OBRA (hores),,,,,,
+,Linia A,"4,33","45,00 €","194,85 €",,"194,85 €",
+,Linia B,"4,7","45,00 €","211,50 €",,"211,50 €",
+,Linia C,"1,96","45,00 €","88,20 €",,"88,20 €",
+,Sala VIP,"2,28","45,00 €","102,60 €",,"102,60 €",
+,Equip solitari,"0,86","45,00 €","38,70 €",,"38,70 €",
+,Simuladors,"3,68","45,00 €","165,60 €",,"165,60 €",
+,SUBTOTAL,,,"801,45 €",,"801,45 €",
+,ALTRES DESPESES:,,,,,,
+,Tornillos para carcasa de PC,4,"0,07 €","0,28 €",,"0,28 €",cargols per a la gràfica que vincla cap avall Termini: 4 dies
+,SUBTOTAL,,,"0,28 €",,"0,28 €",
+,,,,,,,
+,RESUM PRESSUPOST,,,,,,
+,Subtotal components,,,,,"3.003,83 €",
+,Subtotal mà d'obra,,,,,"801,45 €",
+,Subtotal despeses,,,,,"0,28 €",
+,,,,,,,
+,SUBTOTAL,,,,,"3.805,56 €",
+,IVA ,,,,21%,"799,17 €",
+,TOTAL,,,,,"4.604,73 €",
+,,,,,,,
+,CONDICIONS,,,,,,
+,PAGAMENT,Poseu les condicions de pagament,,,,,
+,GARANTIA,Quines garanties tenen els components i els serveis prestats,,,,,
+,TERMINI EXECUCIÓ,Quant de temps necessitareu (això ha de venir del diagrama de Gantt),,,,,
+,,,,,,,
+,"Els camps grocs tenen una fórmula, no els toqueu",,,,,,

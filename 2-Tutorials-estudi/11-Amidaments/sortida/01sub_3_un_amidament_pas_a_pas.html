@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<title>Un amidament pas a pas</title>
+</head>
+<body>
+<div class="aperture-tutorial-wrap">
+<div class="aperture-dialogue">
+  <img class="aperture-dialogue-avatar" src="https://cv.copernic.cat/pluginfile.php/29324/mod_resource/content/1/Albert%20presentaci%C3%B3.png" alt="Avatar de Albert Serrano">
+  <div class="aperture-dialogue-content">
+    <div class="aperture-dialogue-header">
+      <p class="aperture-dialogue-name">Albert Serrano</p>
+      <span class="aperture-dialogue-role">Mentor tècnic · Aperture Holistics Consulting</span>
+    </div>
+    <div class="aperture-dialogue-text">
+<p>Anem a amidar un sol cable: de l'armari de la planta baixa fins al primer ordinador de la zona CS2. Mireu-ho amb el dibuix al davant.</p>
+    </div>
+  </div>
+</div>
+
+<div class="aperture-parts-list">
+<ul>
+<li><strong>Calibra l'escala</strong>: amb l'eina de mesura d'InkScape (tecla M), mesureu l'escala gràfica sencera, de 0 a 15 m. A la pestanya Escala, a Planta 0, escriviu els mm que heu mesurat (150) i els metres que representa (15). El full calcula els metres per mm. Feu el mateix amb la secció: 100 mm són 5 m.</li>
+<li><strong>Obre una fila</strong>: a Trams, a T01, trieu Planta 0 i escriviu l'origen (armari) i el destí (CS2, ordinador 1).</li>
+<li><strong>Mesura el recorregut</strong>: mesureu cada tram recte del camí real del cable, no la línia recta d'origen a destí, i sumeu-los. A l'exemple: 9,5 + 229,5 + 25 = 264 mm.</li>
+<li><strong>Mesura la pujada i la baixada</strong>: a la secció, feu el mateix amb els trams verticals: 16 + 44 = 60 mm.</li>
+<li><strong>Escriviu-ho</strong>: els mm horitzontals a la columna del plànol i els verticals a la de la secció. Les rosetes, a mà: un cable acaba en una roseta.</li>
+<li><strong>Comproveu el resultat</strong>: mireu la longitud total i el "Compleix el límit?". Si diu NO, el cable passa de 90 m i cal canviar el recorregut.</li>
+</ul>
+</div>
+
+<p><img alt="Planta baixa amb el cable T01: tres trams mesurats i l'escala gràfica" src="https://cv.copernic.cat/PENDENT-amidaments_exemple_planta0.png" /></p>
+<p>El cable surt de l'armari, va pel passadís i arriba a la fila de CS2: <strong>264 mm</strong> al plànol.</p>
+<p><img alt="Secció d'exemple amb la pujada i la baixada" src="https://cv.copernic.cat/PENDENT-amidaments_exemple_seccio.png" /></p>
+<p>A la secció, la pujada fa 16 mm i la baixada 44 mm: <strong>60 mm</strong> en total.</p>
+
+<div class="aperture-alert aperture-alert-ideas" role="note" aria-label="Idea opcional">
+  <i class="fas fa-lightbulb aperture-alert-icon" aria-hidden="true"></i>
+  <div class="aperture-alert-content">
+<p>Per comprovar-ho, moveu l'escala gràfica al costat del recorregut. Si el cable fa uns 26 m a l'escala, la xifra del full és correcta.</p>
+  </div>
+</div>
+
+<div class="aperture-dialogue">
+  <img class="aperture-dialogue-avatar" src="https://cv.copernic.cat/pluginfile.php/29324/mod_resource/content/1/Albert%20presentaci%C3%B3.png" alt="Avatar de Albert Serrano">
+  <div class="aperture-dialogue-content">
+    <div class="aperture-dialogue-header">
+      <p class="aperture-dialogue-name">Albert Serrano</p>
+      <span class="aperture-dialogue-role">Mentor tècnic · Aperture Holistics Consulting</span>
+    </div>
+    <div class="aperture-dialogue-text">
+<p>El full fa la resta:</p>
+<table class="aperture-table aperture-table--neutra">
+<thead>
+<tr>
+<th>Pas</th>
+<th>Càlcul</th>
+<th>Resultat</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Escala planta</td>
+<td>15 m / 150 mm</td>
+<td>0,1 m per mm</td>
+</tr>
+<tr>
+<td>Horitzontal</td>
+<td>264 mm × 0,1</td>
+<td>26,4 m</td>
+</tr>
+<tr>
+<td>Vertical</td>
+<td>60 mm × 0,05</td>
+<td>3,0 m</td>
+</tr>
+<tr>
+<td>Recorregut</td>
+<td>26,4 + 3,0</td>
+<td>29,4 m</td>
+</tr>
+<tr>
+<td>Amb marge i reserva</td>
+<td>29,4 × 1,10 + 2</td>
+<td><strong>34,34 m</strong></td>
+</tr>
+<tr>
+<td>Límit de 90 m</td>
+<td>34,34 ≤ 90</td>
+<td>Sí</td>
+</tr>
+</tbody>
+</table>
+<p>El marge cobreix corbes i errors de mesura. La reserva de 2 m és el sobrant per connectar a l'armari i a la roseta.</p>
+<p>Quan tingueu tots els cables, el full suma els metres i els passa a bobines. Si els 20 cables fossin com aquest, sumarien uns 690 m. Una bobina és de 305 m: 690 / 305 = 2,26, i <strong>s'arrodoneix amunt: 3 bobines</strong>. No es poden comprar mitges.</p>
+<p>Amb la canaleta és igual. Els 26,4 m del passadís, amb el marge, són 29,04 m. Barres de 2 m: 15 barres. I si hi passen 12 cables per una canaleta de 40x25, ocupen un 34 %, que és per sota del 50 % màxim.</p>
+    </div>
+  </div>
+</div>
+
+<div class="aperture-alert aperture-alert-warning" role="note" aria-label="Avís">
+  <i class="fas fa-triangle-exclamation aperture-alert-icon" aria-hidden="true"></i>
+  <div class="aperture-alert-content">
+<p>No copieu els números d'aquest exemple al vostre projecte. Els plànols, les escales i els cables seran els vostres. El que heu de copiar és el procés.</p>
+  </div>
+</div>
+</div>
+</body>
+</html>

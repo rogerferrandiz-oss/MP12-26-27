@@ -1,0 +1,3904 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd" -->
+
+<svg
+   viewBox="0,0,1024,1700"
+   preserveAspectRatio="xMidYMid"
+   zoomAndPan="magnify"
+   version="1.1"
+   id="svg474"
+   sodipodi:docname="vapor_bonet.svg"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs474" />
+  <sodipodi:namedview
+     id="namedview474"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.94941176"
+     inkscape:cx="646.71623"
+     inkscape:cy="894.76456"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg474" />
+  <polygon
+     points="0.00,0.00,679.32,0.00,679.32,522.04,0.00,522.04"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon1" />
+  <polygon
+     points="0.00,588.97,1024.00,588.97,1024.00,1111.01,0.00,1111.01"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon2" />
+  <polygon
+     points="10.04,1100.97,50.20,1100.97,50.20,1060.81,10.04,1060.81"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon3" />
+  <polygon
+     points="180.71,1100.97,220.86,1100.97,220.86,1060.81,180.71,1060.81"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon4" />
+  <polygon
+     points="50.20,1100.97,60.24,1100.97,60.24,1060.81,50.20,1060.81"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon5" />
+  <polygon
+     points="60.24,1100.97,70.27,1100.97,70.27,1060.81,60.24,1060.81"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon6" />
+  <polygon
+     points="70.27,1100.97,80.31,1100.97,80.31,1060.81,70.27,1060.81"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon7" />
+  <polygon
+     points="80.31,1100.97,90.35,1100.97,90.35,1060.81,80.31,1060.81"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon8" />
+  <polygon
+     points="90.35,1100.97,100.39,1100.97,100.39,1060.81,90.35,1060.81"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon9" />
+  <polygon
+     points="100.39,1100.97,110.43,1100.97,110.43,1060.81,100.39,1060.81"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon10" />
+  <polygon
+     points="110.43,1100.97,120.47,1100.97,120.47,1060.81,110.43,1060.81"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon11" />
+  <polygon
+     points="120.47,1100.97,130.51,1100.97,130.51,1060.81,120.47,1060.81"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon12" />
+  <polygon
+     points="130.51,1100.97,140.55,1100.97,140.55,1060.81,130.51,1060.81"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon13" />
+  <polygon
+     points="140.55,1100.97,150.59,1100.97,150.59,1060.81,140.55,1060.81"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon14" />
+  <polygon
+     points="150.59,1100.97,160.63,1100.97,160.63,1060.81,150.59,1060.81"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon15" />
+  <polygon
+     points="160.63,1100.97,170.67,1100.97,170.67,1060.81,160.63,1060.81"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon16" />
+  <polygon
+     points="170.67,1100.97,180.71,1100.97,180.71,1060.81,170.67,1060.81"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon17" />
+  <polygon
+     points="220.86,1100.97,230.90,1100.97,230.90,1060.81,220.86,1060.81"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon18" />
+  <polygon
+     points="230.90,1100.97,240.94,1100.97,240.94,1060.81,230.90,1060.81"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon19" />
+  <polygon
+     points="240.94,1100.97,250.98,1100.97,250.98,1060.81,240.94,1060.81"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon20" />
+  <polygon
+     points="250.98,1100.97,261.02,1100.97,261.02,1060.81,250.98,1060.81"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon21" />
+  <polygon
+     points="261.02,1100.97,271.06,1100.97,271.06,1060.81,261.02,1060.81"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon22" />
+  <polygon
+     points="271.06,1100.97,281.10,1100.97,281.10,1060.81,271.06,1060.81"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon23" />
+  <polygon
+     points="281.10,1100.97,291.14,1100.97,291.14,1060.81,281.10,1060.81"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon24" />
+  <polygon
+     points="291.14,1100.97,301.18,1100.97,301.18,1060.81,291.14,1060.81"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon25" />
+  <polygon
+     points="301.18,1100.97,311.22,1100.97,311.22,1060.81,301.18,1060.81"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon26" />
+  <polygon
+     points="311.22,1100.97,321.25,1100.97,321.25,1060.81,311.22,1060.81"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon27" />
+  <polygon
+     points="321.25,1100.97,331.29,1100.97,331.29,1060.81,321.25,1060.81"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon28" />
+  <polygon
+     points="331.29,1100.97,341.33,1100.97,341.33,1060.81,331.29,1060.81"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon29" />
+  <polygon
+     points="341.33,1100.97,351.37,1100.97,351.37,1060.81,341.33,1060.81"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon30" />
+  <polygon
+     points="50.20,1060.81,351.37,1060.81,351.37,1057.46,50.20,1057.46"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon31" />
+  <line
+     x1="679.32"
+     y1="599.007"
+     x2="679.32"
+     y2="608.072"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line31" />
+  <line
+     x1="679.32"
+     y1="849.987"
+     x2="1013.96"
+     y2="849.987"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line32" />
+  <line
+     x1="674.635"
+     y1="599.007"
+     x2="674.635"
+     y2="606.399"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line33" />
+  <line
+     x1="679.32"
+     y1="853.333"
+     x2="1013.96"
+     y2="853.333"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line34" />
+  <polygon
+     points="0.00,522.04,1024.00,522.04,1024.00,0.00,0.00,0.00"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon34" />
+  <polygon
+     points="10.04,471.84,351.37,471.84,351.37,468.50,10.04,468.50"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon35" />
+  <line
+     x1="679.32"
+     y1="10.0392"
+     x2="679.32"
+     y2="512"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line35" />
+  <line
+     x1="674.635"
+     y1="10.0392"
+     x2="674.635"
+     y2="257.673"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line36" />
+  <line
+     x1="351.373"
+     y1="471.843"
+     x2="351.373"
+     y2="512"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line37" />
+  <line
+     x1="10.0392"
+     y1="261.02"
+     x2="278.415"
+     y2="261.02"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line38" />
+  <line
+     x1="679.32"
+     y1="261.02"
+     x2="679.32"
+     y2="261.02"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line39" />
+  <line
+     x1="344.68"
+     y1="257.673"
+     x2="344.68"
+     y2="10.0392"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line40" />
+  <line
+     x1="121.586"
+     y1="261.02"
+     x2="121.586"
+     y2="468.497"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line41" />
+  <line
+     x1="124.932"
+     y1="261.02"
+     x2="124.932"
+     y2="468.497"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line42" />
+  <line
+     x1="10.0392"
+     y1="257.673"
+     x2="344.68"
+     y2="257.673"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line43" />
+  <line
+     x1="348.026"
+     y1="257.673"
+     x2="348.026"
+     y2="10.0392"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line44" />
+  <polygon
+     points="40.16,435.03,93.70,435.03,93.70,394.88,40.16,394.88"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon44" />
+  <polygon
+     points="119.74,265.25,126.43,265.25,126.43,305.40,119.74,305.40"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon45" />
+  <polygon
+     points="119.74,285.33,126.43,285.33,126.43,325.48,119.74,325.48"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon46" />
+  <path
+     d="M308.53,257.67 A30.12,30.12 180.00 0,1 338.65,227.56"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="path46" />
+  <polygon
+     points="338.65,227.56,336.98,227.56,336.98,257.67,338.65,257.67"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon47" />
+  <path
+     d="M308.53,257.67 A30.12,30.12 360.00 0,0 278.41,227.56"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="path47" />
+  <polygon
+     points="278.41,227.56,280.09,227.56,280.09,257.67,278.41,257.67"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon48" />
+  <line
+     x1="338.65"
+     y1="257.673"
+     x2="338.65"
+     y2="261.02"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line48" />
+  <line
+     x1="278.415"
+     y1="257.673"
+     x2="278.415"
+     y2="261.02"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line49" />
+  <path
+     d="M679.32,636.52 A30.12,30.12 90.00 0,0 709.44,606.40"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="path49" />
+  <polygon
+     points="709.44,606.40,709.44,608.07,679.32,608.07,679.32,606.40"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon49" />
+  <path
+     d="M679.32,1063.46 A30.12,30.12 270.00 0,1 709.44,1093.57"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="path50" />
+  <polygon
+     points="709.44,1093.57,709.44,1091.90,679.32,1091.90,679.32,1093.57"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon50" />
+  <path
+     d="M679.32,636.52 A30.12,30.12 90.00 0,0 709.44,606.40"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="path51" />
+  <polygon
+     points="709.44,606.40,709.44,608.07,679.32,608.07,679.32,606.40"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon51" />
+  <path
+     d="M679.32,373.12 A30.12,30.12 90.00 0,0 709.44,343.01"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="path52" />
+  <polygon
+     points="709.44,343.01,709.44,344.68,679.32,344.68,679.32,343.01"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon52" />
+  <path
+     d="M679.32,312.89 A30.12,30.12 270.00 0,1 709.44,343.01"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="path53" />
+  <polygon
+     points="709.44,343.01,709.44,341.33,679.32,341.33,679.32,343.01"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon53" />
+  <path
+     d="M679.32,312.89 A30.12,30.12 90.00 0,0 709.44,282.77"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="path54" />
+  <polygon
+     points="709.44,282.77,709.44,284.44,679.32,284.44,679.32,282.77"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon54" />
+  <polygon
+     points="709.44,403.24,709.44,401.57,679.32,401.57,679.32,403.24"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon55" />
+  <path
+     d="M679.32,373.12 A30.12,30.12 270.00 0,1 709.44,403.24"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="path55" />
+  <line
+     x1="679.32"
+     y1="1091.9"
+     x2="679.32"
+     y2="1100.97"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line55" />
+  <line
+     x1="674.635"
+     y1="1094.64"
+     x2="674.635"
+     y2="1100.97"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line56" />
+  <polyline
+     points="679.32,1094.64,674.64,1094.64"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline56" />
+  <line
+     x1="679.32"
+     y1="636.517"
+     x2="679.32"
+     y2="849.987"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line57" />
+  <polyline
+     points="680.35,636.50,680.35,636.52,674.64,636.52"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline57" />
+  <polyline
+     points="674.64,606.40,680.35,606.40"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline58" />
+  <line
+     x1="674.635"
+     y1="636.517"
+     x2="674.635"
+     y2="1063.46"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line58" />
+  <line
+     x1="338.65"
+     y1="261.02"
+     x2="674.635"
+     y2="261.02"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line59" />
+  <line
+     x1="348.026"
+     y1="257.673"
+     x2="674.635"
+     y2="257.673"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line60" />
+  <polyline
+     points="344.68,10.04,10.04,10.04,10.04,257.67"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline60" />
+  <polyline
+     points="674.64,10.04,348.03,10.04"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline61" />
+  <line
+     x1="674.635"
+     y1="261.02"
+     x2="674.635"
+     y2="512"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line61" />
+  <polyline
+     points="10.04,261.02,10.04,512.00,674.64,512.00"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline62" />
+  <polyline
+     points="679.32,512.00,1013.96,512.00,1013.96,10.04,679.32,10.04"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline63" />
+  <polyline
+     points="674.64,599.01,10.04,599.01,10.04,1100.97,1013.96,1100.97,1013.96,1063.73"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline64" />
+  <polyline
+     points="1013.96,628.45,1013.96,599.01,679.32,599.01"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline65" />
+  <polyline
+     points="1024.00,628.45,1024.00,588.97,0.00,588.97,0.00,1111.01,1024.00,1111.01,1024.00,1063.73"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline66" />
+  <polyline
+     points="1024.00,708.76,1013.96,708.76"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline67" />
+  <polyline
+     points="1013.96,628.45,1024.00,628.45"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline68" />
+  <polyline
+     points="1024.00,740.47,1024.00,708.76"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline69" />
+  <polyline
+     points="1013.96,740.47,1013.96,708.76"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline70" />
+  <polyline
+     points="1024.00,820.79,1013.96,820.79"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline71" />
+  <polyline
+     points="1013.96,740.47,1024.00,740.47"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline72" />
+  <polyline
+     points="1024.00,983.41,1024.00,952.16"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline73" />
+  <polyline
+     points="1013.96,983.41,1013.96,952.16"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline74" />
+  <polyline
+     points="1024.00,1063.73,1013.96,1063.73"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline75" />
+  <polyline
+     points="1013.96,983.41,1024.00,983.41"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline76" />
+  <polyline
+     points="1024.00,871.85,1024.00,820.79"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline77" />
+  <polyline
+     points="1013.96,871.85,1013.96,853.33"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline78" />
+  <polyline
+     points="1024.00,952.16,1013.96,952.16"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline79" />
+  <polyline
+     points="1013.96,871.85,1024.00,871.85"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline80" />
+  <polyline
+     points="1013.96,849.99,1013.96,820.79"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline81" />
+  <line
+     x1="679.32"
+     y1="853.333"
+     x2="679.32"
+     y2="1063.46"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line81" />
+  <line
+     x1="1024"
+     y1="740.472"
+     x2="1024"
+     y2="708.764"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line82" />
+  <line
+     x1="1024"
+     y1="708.764"
+     x2="1013.96"
+     y2="708.764"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line83" />
+  <line
+     x1="1013.96"
+     y1="708.764"
+     x2="1013.96"
+     y2="740.472"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line84" />
+  <line
+     x1="1013.96"
+     y1="740.472"
+     x2="1024"
+     y2="740.472"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line85" />
+  <polyline
+     points="674.64,1100.97,351.37,1100.97,341.33,1100.97"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline85" />
+  <line
+     x1="341.333"
+     y1="1100.97"
+     x2="331.294"
+     y2="1100.97"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line86" />
+  <polyline
+     points="331.29,1100.97,321.25,1100.97,311.22,1100.97,301.18,1100.97,291.14,1100.97,281.10,1100.97,271.06,1100.97"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline86" />
+  <line
+     x1="271.059"
+     y1="1100.97"
+     x2="261.02"
+     y2="1100.97"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line87" />
+  <line
+     x1="261.02"
+     y1="1100.97"
+     x2="250.98"
+     y2="1100.97"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line88" />
+  <line
+     x1="250.98"
+     y1="1100.97"
+     x2="240.941"
+     y2="1100.97"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line89" />
+  <line
+     x1="240.941"
+     y1="1100.97"
+     x2="230.902"
+     y2="1100.97"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line90" />
+  <line
+     x1="230.902"
+     y1="1100.97"
+     x2="220.863"
+     y2="1100.97"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line91" />
+  <line
+     x1="220.863"
+     y1="1100.97"
+     x2="180.706"
+     y2="1100.97"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line92" />
+  <polyline
+     points="180.71,1100.97,170.67,1100.97,160.63,1100.97,150.59,1100.97,140.55,1100.97"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline92" />
+  <line
+     x1="140.549"
+     y1="1100.97"
+     x2="130.51"
+     y2="1100.97"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line93" />
+  <line
+     x1="130.51"
+     y1="1100.97"
+     x2="120.471"
+     y2="1100.97"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line94" />
+  <line
+     x1="120.471"
+     y1="1100.97"
+     x2="110.431"
+     y2="1100.97"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line95" />
+  <line
+     x1="110.431"
+     y1="1100.97"
+     x2="100.392"
+     y2="1100.97"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line96" />
+  <line
+     x1="100.392"
+     y1="1100.97"
+     x2="90.3529"
+     y2="1100.97"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line97" />
+  <line
+     x1="90.3529"
+     y1="1100.97"
+     x2="80.3137"
+     y2="1100.97"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line98" />
+  <line
+     x1="80.3137"
+     y1="1100.97"
+     x2="70.2745"
+     y2="1100.97"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line99" />
+  <polyline
+     points="70.27,1100.97,60.24,1100.97,50.20,1100.97,10.04,1100.97"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline99" />
+  <line
+     x1="10.0392"
+     y1="1100.97"
+     x2="10.0392"
+     y2="1060.81"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line100" />
+  <polyline
+     points="10.04,1060.81,10.04,836.60,10.04,823.22"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline100" />
+  <line
+     x1="10.0392"
+     y1="823.216"
+     x2="10.0392"
+     y2="809.83"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line101" />
+  <polyline
+     points="10.04,809.83,10.04,612.39,10.04,599.01"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline101" />
+  <line
+     x1="10.0392"
+     y1="599.007"
+     x2="50.1961"
+     y2="599.007"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line102" />
+  <line
+     x1="50.1961"
+     y1="599.007"
+     x2="90.3529"
+     y2="599.007"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line103" />
+  <line
+     x1="90.3529"
+     y1="599.007"
+     x2="130.51"
+     y2="599.007"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line104" />
+  <line
+     x1="130.51"
+     y1="599.007"
+     x2="170.667"
+     y2="599.007"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line105" />
+  <polyline
+     points="170.67,599.01,210.82,599.01,250.98,599.01,291.14,599.01"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline105" />
+  <line
+     x1="291.137"
+     y1="599.007"
+     x2="331.294"
+     y2="599.007"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line106" />
+  <line
+     x1="331.294"
+     y1="599.007"
+     x2="371.451"
+     y2="599.007"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line107" />
+  <line
+     x1="371.451"
+     y1="599.007"
+     x2="411.608"
+     y2="599.007"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line108" />
+  <line
+     x1="411.608"
+     y1="599.007"
+     x2="451.765"
+     y2="599.007"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line109" />
+  <line
+     x1="451.765"
+     y1="599.007"
+     x2="491.922"
+     y2="599.007"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line110" />
+  <line
+     x1="491.922"
+     y1="599.007"
+     x2="674.635"
+     y2="599.007"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line111" />
+  <line
+     x1="674.635"
+     y1="599.007"
+     x2="674.635"
+     y2="606.399"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line112" />
+  <line
+     x1="674.635"
+     y1="606.399"
+     x2="679.32"
+     y2="606.399"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line113" />
+  <line
+     x1="679.32"
+     y1="606.399"
+     x2="679.32"
+     y2="599.007"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line114" />
+  <polyline
+     points="679.32,599.01,1013.96,599.01,1013.96,628.45"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline114" />
+  <line
+     x1="1013.96"
+     y1="628.45"
+     x2="1024"
+     y2="628.45"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line115" />
+  <polyline
+     points="1024.00,628.45,1024.00,588.97,0.00,588.97,0.00,1111.01,1024.00,1111.01,1024.00,1063.73"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline115" />
+  <line
+     x1="1024"
+     y1="1063.73"
+     x2="1013.96"
+     y2="1063.73"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line116" />
+  <polyline
+     points="1013.96,1063.73,1013.96,1100.97,679.32,1100.97,674.64,1100.97"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline116" />
+  <line
+     x1="1013.96"
+     y1="952.164"
+     x2="1013.96"
+     y2="983.413"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line117" />
+  <line
+     x1="1013.96"
+     y1="983.413"
+     x2="1024"
+     y2="983.413"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line118" />
+  <line
+     x1="1024"
+     y1="983.413"
+     x2="1024"
+     y2="952.164"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line119" />
+  <line
+     x1="1024"
+     y1="952.164"
+     x2="1013.96"
+     y2="952.164"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line120" />
+  <line
+     x1="679.32"
+     y1="1063.46"
+     x2="674.635"
+     y2="1063.46"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line121" />
+  <line
+     x1="674.635"
+     y1="636.517"
+     x2="674.635"
+     y2="1063.46"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line122" />
+  <line
+     x1="674.635"
+     y1="1063.46"
+     x2="679.32"
+     y2="1063.46"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line123" />
+  <line
+     x1="679.32"
+     y1="1063.46"
+     x2="679.32"
+     y2="853.333"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line124" />
+  <line
+     x1="679.32"
+     y1="853.333"
+     x2="1013.96"
+     y2="853.333"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line125" />
+  <line
+     x1="1013.96"
+     y1="853.333"
+     x2="1013.96"
+     y2="871.85"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line126" />
+  <line
+     x1="1013.96"
+     y1="871.85"
+     x2="1024"
+     y2="871.85"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line127" />
+  <line
+     x1="1024"
+     y1="871.85"
+     x2="1024"
+     y2="820.786"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line128" />
+  <line
+     x1="1024"
+     y1="820.786"
+     x2="1013.96"
+     y2="820.786"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line129" />
+  <line
+     x1="1013.96"
+     y1="820.786"
+     x2="1013.96"
+     y2="849.987"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line130" />
+  <line
+     x1="1013.96"
+     y1="849.987"
+     x2="679.32"
+     y2="849.987"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line131" />
+  <line
+     x1="679.32"
+     y1="849.987"
+     x2="679.32"
+     y2="636.517"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line132" />
+  <polyline
+     points="679.32,636.52,679.32,636.50"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline132" />
+  <line
+     x1="679.32"
+     y1="636.502"
+     x2="674.635"
+     y2="636.517"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line133" />
+  <line
+     x1="679.32"
+     y1="1100.97"
+     x2="679.32"
+     y2="1094.64"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line134" />
+  <line
+     x1="679.32"
+     y1="1094.64"
+     x2="674.635"
+     y2="1094.64"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line135" />
+  <line
+     x1="674.635"
+     y1="1094.64"
+     x2="674.635"
+     y2="1100.97"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line136" />
+  <line
+     x1="674.635"
+     y1="1100.97"
+     x2="679.32"
+     y2="1100.97"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line137" />
+  <line
+     x1="90.3529"
+     y1="1057.46"
+     x2="50.1961"
+     y2="1057.46"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line138" />
+  <line
+     x1="50.1961"
+     y1="1057.46"
+     x2="50.1961"
+     y2="1060.81"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line139" />
+  <line
+     x1="50.1961"
+     y1="1060.81"
+     x2="60.2353"
+     y2="1060.81"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line140" />
+  <line
+     x1="60.2353"
+     y1="1060.81"
+     x2="70.2745"
+     y2="1060.81"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line141" />
+  <polyline
+     points="70.27,1060.81,80.31,1060.81,90.35,1060.81"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline141" />
+  <line
+     x1="90.3529"
+     y1="1060.81"
+     x2="100.392"
+     y2="1060.81"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line142" />
+  <line
+     x1="100.392"
+     y1="1060.81"
+     x2="110.431"
+     y2="1060.81"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line143" />
+  <line
+     x1="110.431"
+     y1="1060.81"
+     x2="120.471"
+     y2="1060.81"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line144" />
+  <line
+     x1="120.471"
+     y1="1060.81"
+     x2="130.51"
+     y2="1060.81"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line145" />
+  <line
+     x1="130.51"
+     y1="1060.81"
+     x2="140.549"
+     y2="1060.81"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line146" />
+  <line
+     x1="140.549"
+     y1="1060.81"
+     x2="150.588"
+     y2="1060.81"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line147" />
+  <line
+     x1="150.588"
+     y1="1060.81"
+     x2="160.627"
+     y2="1060.81"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line148" />
+  <line
+     x1="160.627"
+     y1="1060.81"
+     x2="170.667"
+     y2="1060.81"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line149" />
+  <line
+     x1="170.667"
+     y1="1060.81"
+     x2="180.706"
+     y2="1060.81"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line150" />
+  <line
+     x1="180.706"
+     y1="1060.81"
+     x2="220.863"
+     y2="1060.81"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line151" />
+  <line
+     x1="220.863"
+     y1="1060.81"
+     x2="230.902"
+     y2="1060.81"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line152" />
+  <line
+     x1="230.902"
+     y1="1060.81"
+     x2="240.941"
+     y2="1060.81"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line153" />
+  <line
+     x1="240.941"
+     y1="1060.81"
+     x2="250.98"
+     y2="1060.81"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line154" />
+  <polyline
+     points="250.98,1060.81,261.02,1060.81,271.06,1060.81,281.10,1060.81,291.14,1060.81"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline154" />
+  <line
+     x1="291.137"
+     y1="1060.81"
+     x2="301.176"
+     y2="1060.81"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line155" />
+  <line
+     x1="301.176"
+     y1="1060.81"
+     x2="311.216"
+     y2="1060.81"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line156" />
+  <polyline
+     points="311.22,1060.81,321.25,1060.81,331.29,1060.81"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline156" />
+  <line
+     x1="331.294"
+     y1="1060.81"
+     x2="341.333"
+     y2="1060.81"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line157" />
+  <line
+     x1="341.333"
+     y1="1060.81"
+     x2="351.373"
+     y2="1060.81"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line158" />
+  <polyline
+     points="351.37,1060.81,351.37,1057.46,291.14,1057.46,250.98,1057.46,210.82,1057.46"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline158" />
+  <line
+     x1="210.824"
+     y1="1057.46"
+     x2="170.667"
+     y2="1057.46"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line159" />
+  <line
+     x1="170.667"
+     y1="1057.46"
+     x2="130.51"
+     y2="1057.46"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line160" />
+  <line
+     x1="130.51"
+     y1="1057.46"
+     x2="90.3529"
+     y2="1057.46"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line161" />
+  <polyline
+     points="1024.00,708.76,1013.96,708.76"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline161" />
+  <polyline
+     points="1013.96,628.45,1024.00,628.45"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline162" />
+  <polygon
+     points="1013.96,628.45,1024.00,628.45,1024.00,708.76,1013.96,708.76"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon162" />
+  <polygon
+     points="1015.63,628.45,1018.98,628.45,1018.98,708.76,1015.63,708.76"
+     fill="none"
+     stroke="aqua"
+     stroke-width="0.50"
+     id="polygon163" />
+  <polyline
+     points="1024.00,820.79,1013.96,820.79"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline163" />
+  <polyline
+     points="1013.96,740.47,1024.00,740.47"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline164" />
+  <polygon
+     points="1013.96,740.47,1024.00,740.47,1024.00,820.79,1013.96,820.79"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon164" />
+  <polygon
+     points="1015.63,740.47,1018.98,740.47,1018.98,820.79,1015.63,820.79"
+     fill="none"
+     stroke="aqua"
+     stroke-width="0.50"
+     id="polygon165" />
+  <polyline
+     points="1024.00,952.16,1013.96,952.16"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline165" />
+  <polyline
+     points="1013.96,871.85,1024.00,871.85"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline166" />
+  <polygon
+     points="1013.96,871.85,1024.00,871.85,1024.00,952.16,1013.96,952.16"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon166" />
+  <polygon
+     points="1015.63,871.85,1018.98,871.85,1018.98,952.16,1015.63,952.16"
+     fill="none"
+     stroke="aqua"
+     stroke-width="0.50"
+     id="polygon167" />
+  <polyline
+     points="1024.00,1063.73,1013.96,1063.73"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline167" />
+  <polyline
+     points="1013.96,983.41,1024.00,983.41"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline168" />
+  <polygon
+     points="1013.96,983.41,1024.00,983.41,1024.00,1063.73,1013.96,1063.73"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon168" />
+  <polygon
+     points="1015.63,983.41,1018.98,983.41,1018.98,1063.73,1015.63,1063.73"
+     fill="none"
+     stroke="aqua"
+     stroke-width="0.50"
+     id="polygon169" />
+  <polygon
+     points="40.16,354.72,93.70,354.72,93.70,314.56,40.16,314.56"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon170" />
+  <polygon
+     points="40.16,394.88,93.70,394.88,93.70,354.72,40.16,354.72"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon171" />
+  <polygon
+     points="40.16,435.03,93.70,435.03,93.70,394.88,40.16,394.88"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon172" />
+  <polygon
+     points="10.04,876.76,36.81,876.76,36.81,836.60,10.04,836.60"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon173" />
+  <polyline
+     points="344.68,51.87,53.63,51.87,53.63,257.67"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline173" />
+  <polygon
+     points="77.00,662.59,97.08,662.59,97.08,702.75,77.00,702.75"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon174" />
+  <polygon
+     points="77.00,702.75,97.08,702.75,97.08,742.90,77.00,742.90"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon175" />
+  <polygon
+     points="97.08,702.75,117.16,702.75,117.16,742.90,97.08,742.90"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon176" />
+  <polygon
+     points="97.08,662.59,117.16,662.59,117.16,702.75,97.08,702.75"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon177" />
+  <polygon
+     points="210.86,662.59,230.94,662.59,230.94,702.75,210.86,702.75"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon178" />
+  <polygon
+     points="230.94,662.59,251.02,662.59,251.02,702.75,230.94,702.75"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon179" />
+  <polygon
+     points="230.94,702.75,251.02,702.75,251.02,742.90,230.94,742.90"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon180" />
+  <polygon
+     points="210.86,702.75,230.94,702.75,230.94,742.90,210.86,742.90"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon181" />
+  <polygon
+     points="344.71,662.59,364.79,662.59,364.79,702.75,344.71,702.75"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon182" />
+  <polygon
+     points="364.79,662.59,384.87,662.59,384.87,702.75,364.79,702.75"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon183" />
+  <polygon
+     points="364.79,702.75,384.87,702.75,384.87,742.90,364.79,742.90"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon184" />
+  <polygon
+     points="344.71,702.75,364.79,702.75,364.79,742.90,344.71,742.90"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon185" />
+  <polygon
+     points="364.79,783.06,384.87,783.06,384.87,823.22,364.79,823.22"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon186" />
+  <polygon
+     points="344.71,783.06,364.79,783.06,364.79,823.22,344.71,823.22"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon187" />
+  <polygon
+     points="344.71,823.22,364.79,823.22,364.79,863.37,344.71,863.37"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon188" />
+  <polygon
+     points="364.79,823.22,384.87,823.22,384.87,863.37,364.79,863.37"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon189" />
+  <polygon
+     points="478.57,662.59,498.65,662.59,498.65,702.75,478.57,702.75"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon190" />
+  <polygon
+     points="498.65,662.59,518.73,662.59,518.73,702.75,498.65,702.75"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon191" />
+  <polygon
+     points="498.65,702.75,518.73,702.75,518.73,742.90,498.65,742.90"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon192" />
+  <polygon
+     points="478.57,702.75,498.65,702.75,498.65,742.90,478.57,742.90"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon193" />
+  <polygon
+     points="478.57,783.06,498.65,783.06,498.65,823.22,478.57,823.22"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon194" />
+  <polygon
+     points="498.65,783.06,518.73,783.06,518.73,823.22,498.65,823.22"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon195" />
+  <polygon
+     points="498.65,823.22,518.73,823.22,518.73,863.37,498.65,863.37"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon196" />
+  <polygon
+     points="478.57,823.22,498.65,823.22,498.65,863.37,478.57,863.37"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon197" />
+  <polygon
+     points="478.57,910.22,498.65,910.22,498.65,950.38,478.57,950.38"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon198" />
+  <polygon
+     points="498.65,910.22,518.73,910.22,518.73,950.38,498.65,950.38"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon199" />
+  <polygon
+     points="498.65,950.38,518.73,950.38,518.73,990.54,498.65,990.54"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon200" />
+  <polygon
+     points="478.57,950.38,498.65,950.38,498.65,990.54,478.57,990.54"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon201" />
+  <polygon
+     points="344.71,910.22,364.79,910.22,364.79,950.38,344.71,950.38"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon202" />
+  <polygon
+     points="364.79,910.22,384.87,910.22,384.87,950.38,364.79,950.38"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon203" />
+  <polygon
+     points="364.79,950.38,384.87,950.38,384.87,990.54,364.79,990.54"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon204" />
+  <polygon
+     points="344.71,950.38,364.79,950.38,364.79,990.54,344.71,990.54"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon205" />
+  <polygon
+     points="230.94,910.22,251.02,910.22,251.02,950.38,230.94,950.38"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon206" />
+  <polygon
+     points="210.86,910.22,230.94,910.22,230.94,950.38,210.86,950.38"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon207" />
+  <polygon
+     points="210.86,950.38,230.94,950.38,230.94,990.54,210.86,990.54"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon208" />
+  <polygon
+     points="230.94,950.38,251.02,950.38,251.02,990.54,230.94,990.54"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon209" />
+  <polygon
+     points="97.08,910.22,117.16,910.22,117.16,950.38,97.08,950.38"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon210" />
+  <polygon
+     points="77.00,910.22,97.08,910.22,97.08,950.38,77.00,950.38"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon211" />
+  <polygon
+     points="77.00,950.38,97.08,950.38,97.08,990.54,77.00,990.54"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon212" />
+  <polygon
+     points="97.08,950.38,117.16,950.38,117.16,990.54,97.08,990.54"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon213" />
+  <polygon
+     points="925.89,626.37,986.12,626.37,986.12,656.48,925.89,656.48"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon244" />
+  <g
+     id="g477">
+    <polygon
+       points="967.11,705.65,967.11,725.73,926.95,725.73,926.95,705.65"
+       fill="none"
+       stroke="rgb(150, 150, 150)"
+       stroke-width="0.50"
+       id="polygon245" />
+    <polygon
+       points="926.95,705.65,926.95,725.73,886.80,725.73,886.80,705.65"
+       fill="none"
+       stroke="rgb(150, 150, 150)"
+       stroke-width="0.50"
+       id="polygon246" />
+    <polygon
+       points="886.80,705.65,886.80,725.73,846.64,725.73,846.64,705.65"
+       fill="none"
+       stroke="rgb(150, 150, 150)"
+       stroke-width="0.50"
+       id="polygon247" />
+    <polygon
+       points="846.64,705.65,846.64,725.73,806.48,725.73,806.48,705.65"
+       fill="none"
+       stroke="rgb(150, 150, 150)"
+       stroke-width="0.50"
+       id="polygon248" />
+    <polygon
+       points="806.48,705.65,806.48,725.73,766.33,725.73,766.33,705.65"
+       fill="none"
+       stroke="rgb(150, 150, 150)"
+       stroke-width="0.50"
+       id="polygon249" />
+    <polygon
+       points="766.33,705.65,766.33,725.73,726.17,725.73,726.17,705.65"
+       fill="none"
+       stroke="rgb(150, 150, 150)"
+       stroke-width="0.50"
+       id="polygon250" />
+    <polygon
+       points="766.33,779.66,766.33,799.74,726.17,799.74,726.17,779.66"
+       fill="none"
+       stroke="rgb(150, 150, 150)"
+       stroke-width="0.50"
+       id="polygon251" />
+    <polygon
+       points="806.48,779.66,806.48,799.74,766.33,799.74,766.33,779.66"
+       fill="none"
+       stroke="rgb(150, 150, 150)"
+       stroke-width="0.50"
+       id="polygon252" />
+    <polygon
+       points="846.64,779.66,846.64,799.74,806.48,799.74,806.48,779.66"
+       fill="none"
+       stroke="rgb(150, 150, 150)"
+       stroke-width="0.50"
+       id="polygon253" />
+    <polygon
+       points="886.80,779.66,886.80,799.74,846.64,799.74,846.64,779.66"
+       fill="none"
+       stroke="rgb(150, 150, 150)"
+       stroke-width="0.50"
+       id="polygon254" />
+    <polygon
+       points="926.95,779.66,926.95,799.74,886.80,799.74,886.80,779.66"
+       fill="none"
+       stroke="rgb(150, 150, 150)"
+       stroke-width="0.50"
+       id="polygon255" />
+    <polygon
+       points="967.11,779.66,967.11,799.74,926.95,799.74,926.95,779.66"
+       fill="none"
+       stroke="rgb(150, 150, 150)"
+       stroke-width="0.50"
+       id="polygon256" />
+    <polygon
+       points="766.33,925.11,766.33,905.03,726.17,905.03,726.17,925.11"
+       fill="none"
+       stroke="rgb(150, 150, 150)"
+       stroke-width="0.50"
+       id="polygon257" />
+    <polygon
+       points="806.48,925.11,806.48,905.03,766.33,905.03,766.33,925.11"
+       fill="none"
+       stroke="rgb(150, 150, 150)"
+       stroke-width="0.50"
+       id="polygon258" />
+    <polygon
+       points="846.64,925.11,846.64,905.03,806.48,905.03,806.48,925.11"
+       fill="none"
+       stroke="rgb(150, 150, 150)"
+       stroke-width="0.50"
+       id="polygon259" />
+    <polygon
+       points="886.80,925.11,886.80,905.03,846.64,905.03,846.64,925.11"
+       fill="none"
+       stroke="rgb(150, 150, 150)"
+       stroke-width="0.50"
+       id="polygon260" />
+    <polygon
+       points="926.95,925.11,926.95,905.03,886.80,905.03,886.80,925.11"
+       fill="none"
+       stroke="rgb(150, 150, 150)"
+       stroke-width="0.50"
+       id="polygon261" />
+    <polygon
+       points="967.11,925.11,967.11,905.03,926.95,905.03,926.95,925.11"
+       fill="none"
+       stroke="rgb(150, 150, 150)"
+       stroke-width="0.50"
+       id="polygon262" />
+    <polygon
+       points="967.11,999.12,967.11,979.05,926.95,979.05,926.95,999.12"
+       fill="none"
+       stroke="rgb(150, 150, 150)"
+       stroke-width="0.50"
+       id="polygon263" />
+    <polygon
+       points="926.95,999.12,926.95,979.05,886.80,979.05,886.80,999.12"
+       fill="none"
+       stroke="rgb(150, 150, 150)"
+       stroke-width="0.50"
+       id="polygon264" />
+    <polygon
+       points="886.80,999.12,886.80,979.05,846.64,979.05,846.64,999.12"
+       fill="none"
+       stroke="rgb(150, 150, 150)"
+       stroke-width="0.50"
+       id="polygon265" />
+    <polygon
+       points="846.64,999.12,846.64,979.05,806.48,979.05,806.48,999.12"
+       fill="none"
+       stroke="rgb(150, 150, 150)"
+       stroke-width="0.50"
+       id="polygon266" />
+    <polygon
+       points="806.48,999.12,806.48,979.05,766.33,979.05,766.33,999.12"
+       fill="none"
+       stroke="rgb(150, 150, 150)"
+       stroke-width="0.50"
+       id="polygon267" />
+    <polygon
+       points="766.33,999.12,766.33,979.05,726.17,979.05,726.17,999.12"
+       fill="none"
+       stroke="rgb(150, 150, 150)"
+       stroke-width="0.50"
+       id="polygon268" />
+  </g>
+  <polygon
+     points="925.89,1078.41,986.12,1078.41,986.12,1048.29,925.89,1048.29"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon269" />
+  <circle
+     cx="542.91"
+     cy="402.824"
+     r="46.8497"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="circle269" />
+  <polyline
+     points="344.68,10.04,10.04,10.04,10.04,257.67"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline269" />
+  <line
+     x1="10.0392"
+     y1="257.673"
+     x2="53.6278"
+     y2="257.673"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line269" />
+  <polyline
+     points="53.63,257.67,53.63,51.87,344.68,51.87"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline270" />
+  <line
+     x1="344.68"
+     y1="51.8693"
+     x2="344.68"
+     y2="10.0392"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line270" />
+  <polygon
+     points="0.00,1402.14,187.40,1402.14,187.40,1177.93,1024.00,1177.93,1024.00,1699.97,0.00,1699.97"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon270" />
+  <polygon
+     points="10.04,1187.97,187.40,1187.97,187.40,1402.14,10.04,1402.14"
+     fill="none"
+     stroke="rgb(219, 227, 197)"
+     stroke-width="0.50"
+     id="polygon271" />
+  <polygon
+     points="50.20,1649.78,351.37,1649.78,351.37,1646.43,50.20,1646.43"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon272" />
+  <line
+     x1="50.1961"
+     y1="1646.43"
+     x2="50.1961"
+     y2="1606.27"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line272" />
+  <line
+     x1="50.1961"
+     y1="1606.27"
+     x2="10.0392"
+     y2="1606.27"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line273" />
+  <line
+     x1="250.98"
+     y1="1602.93"
+     x2="250.98"
+     y2="1402.14"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line274" />
+  <line
+     x1="130.51"
+     y1="1602.93"
+     x2="130.51"
+     y2="1405.49"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line275" />
+  <line
+     x1="130.51"
+     y1="1402.14"
+     x2="10.0392"
+     y2="1402.14"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line276" />
+  <line
+     x1="250.98"
+     y1="1402.14"
+     x2="130.51"
+     y2="1402.14"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line277" />
+  <line
+     x1="190.745"
+     y1="1402.14"
+     x2="190.745"
+     y2="1315.14"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line278" />
+  <line
+     x1="187.399"
+     y1="1259.36"
+     x2="10.0392"
+     y2="1259.36"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line279" />
+  <line
+     x1="187.399"
+     y1="1330.75"
+     x2="10.0392"
+     y2="1330.75"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line280" />
+  <line
+     x1="187.399"
+     y1="1187.97"
+     x2="187.399"
+     y2="1274.98"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line281" />
+  <line
+     x1="130.51"
+     y1="1259.36"
+     x2="130.51"
+     y2="1187.97"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line282" />
+  <line
+     x1="70.2745"
+     y1="1259.36"
+     x2="70.2745"
+     y2="1187.97"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line283" />
+  <line
+     x1="70.2745"
+     y1="1330.75"
+     x2="70.2745"
+     y2="1402.14"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line284" />
+  <line
+     x1="130.51"
+     y1="1330.75"
+     x2="130.51"
+     y2="1402.14"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line285" />
+  <line
+     x1="69.4379"
+     y1="1259.36"
+     x2="69.4379"
+     y2="1187.97"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line286" />
+  <line
+     x1="129.673"
+     y1="1259.36"
+     x2="129.673"
+     y2="1187.97"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line287" />
+  <line
+     x1="187.399"
+     y1="1258.53"
+     x2="10.0392"
+     y2="1258.53"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line288" />
+  <line
+     x1="187.399"
+     y1="1331.59"
+     x2="10.0392"
+     y2="1331.59"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line289" />
+  <line
+     x1="131.346"
+     y1="1330.75"
+     x2="131.346"
+     y2="1402.14"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line290" />
+  <line
+     x1="71.1111"
+     y1="1330.75"
+     x2="71.1111"
+     y2="1402.14"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line291" />
+  <polygon
+     points="10.04,1259.36,36.81,1259.36,36.81,1330.75,10.04,1330.75"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon291" />
+  <line
+     x1="234.248"
+     y1="1602.93"
+     x2="234.248"
+     y2="1402.14"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line292" />
+  <line
+     x1="133.856"
+     y1="1602.93"
+     x2="133.856"
+     y2="1405.49"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line293" />
+  <line
+     x1="130.51"
+     y1="1405.49"
+     x2="10.0392"
+     y2="1405.49"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line294" />
+  <line
+     x1="234.248"
+     y1="1405.49"
+     x2="133.856"
+     y2="1405.49"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line295" />
+  <line
+     x1="1013.96"
+     y1="1525.96"
+     x2="893.49"
+     y2="1525.96"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line296" />
+  <line
+     x1="1013.96"
+     y1="1351.95"
+     x2="893.49"
+     y2="1351.95"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line297" />
+  <line
+     x1="1013.96"
+     y1="1348.6"
+     x2="890.144"
+     y2="1348.6"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line298" />
+  <line
+     x1="1013.96"
+     y1="1529.31"
+     x2="890.144"
+     y2="1529.31"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line299" />
+  <line
+     x1="890.144"
+     y1="1529.31"
+     x2="890.144"
+     y2="1525.96"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line300" />
+  <line
+     x1="890.144"
+     y1="1348.6"
+     x2="890.144"
+     y2="1351.95"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line301" />
+  <path
+     d="M200.55,1602.93 A30.12,30.12 180.00 0,1 230.67,1572.81"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="path301" />
+  <polygon
+     points="230.67,1572.81,228.99,1572.81,228.99,1602.93,230.67,1602.93"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon301" />
+  <path
+     d="M92.58,1602.93 A30.12,30.12 180.00 0,1 122.70,1572.81"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="path302" />
+  <polygon
+     points="122.70,1572.81,121.02,1572.81,121.02,1602.93,122.70,1602.93"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon302" />
+  <path
+     d="M890.14,1469.07 A30.12,30.12 90.00 0,1 860.03,1438.95"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="path303" />
+  <polygon
+     points="860.03,1438.95,860.03,1440.63,890.14,1440.63,890.14,1438.95"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon303" />
+  <path
+     d="M890.14,1408.84 A30.12,30.12 270.00 0,0 860.03,1438.95"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="path304" />
+  <polygon
+     points="860.03,1438.95,860.03,1437.28,890.14,1437.28,890.14,1438.95"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon304" />
+  <path
+     d="M890.14,1408.84 A30.12,30.12 90.00 0,1 860.03,1378.72"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="path305" />
+  <polygon
+     points="860.03,1378.72,860.03,1380.39,890.14,1380.39,890.14,1378.72"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon305" />
+  <polygon
+     points="860.03,1499.19,860.03,1497.52,890.14,1497.52,890.14,1499.19"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon306" />
+  <path
+     d="M890.14,1469.07 A30.12,30.12 270.00 0,0 860.03,1499.19"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="path306" />
+  <polyline
+     points="50.20,1606.27,92.58,1606.27"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline306" />
+  <polyline
+     points="230.67,1606.27,250.98,1606.27,250.98,1602.93,228.99,1602.93"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline307" />
+  <polyline
+     points="200.55,1602.93,133.86,1602.93"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline308" />
+  <polyline
+     points="200.55,1606.27,200.55,1601.25,200.60,1601.25"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline309" />
+  <polyline
+     points="230.67,1601.25,230.67,1606.27"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline310" />
+  <polyline
+     points="92.58,1606.27,92.58,1601.25,122.70,1601.25,122.70,1606.27"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline311" />
+  <polyline
+     points="122.70,1606.27,200.55,1606.27"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline312" />
+  <polyline
+     points="92.58,1602.93,10.04,1602.93"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline313" />
+  <path
+     d="M890.14,1469.07 A30.12,30.12 90.00 0,1 860.03,1438.95"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="path313" />
+  <polygon
+     points="860.03,1438.95,860.03,1440.63,890.14,1440.63,890.14,1438.95"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon313" />
+  <path
+     d="M890.14,1408.84 A30.12,30.12 270.00 0,0 860.03,1438.95"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="path314" />
+  <polygon
+     points="860.03,1438.95,860.03,1437.28,890.14,1437.28,890.14,1438.95"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon314" />
+  <path
+     d="M890.14,1408.84 A30.12,30.12 90.00 0,1 860.03,1378.72"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="path315" />
+  <polygon
+     points="860.03,1378.72,860.03,1380.39,890.14,1380.39,890.14,1378.72"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon315" />
+  <polygon
+     points="860.03,1499.19,860.03,1497.52,890.14,1497.52,890.14,1499.19"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon316" />
+  <path
+     d="M890.14,1469.07 A30.12,30.12 270.00 0,0 860.03,1499.19"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="path316" />
+  <polyline
+     points="1024.00,1652.69,1013.96,1652.69"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline316" />
+  <polyline
+     points="1013.96,1572.38,1024.00,1572.38"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline317" />
+  <polyline
+     points="1013.96,1572.38,1013.96,1529.31"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline318" />
+  <polyline
+     points="1013.96,1525.96,1013.96,1351.95"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline319" />
+  <polyline
+     points="1024.00,1572.38,1024.00,1297.73"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline320" />
+  <polyline
+     points="1024.00,1217.42,1024.00,1177.93,0.00,1177.93,0.00,1699.97,1024.00,1699.97,1024.00,1652.69"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline321" />
+  <polyline
+     points="1013.96,1348.60,1013.96,1297.73"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline322" />
+  <polyline
+     points="1024.00,1297.73,1013.96,1297.73"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline323" />
+  <polyline
+     points="1013.96,1217.42,1024.00,1217.42"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline324" />
+  <g
+     id="g478"
+     inkscape:label="Llibreries"
+     style="display:inline">
+    <polygon
+       points="90.35,1057.46 50.2,1057.46 50.2,1044.08 90.35,1044.08 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon214" />
+    <polygon
+       points="130.51,1057.46 90.35,1057.46 90.35,1044.08 130.51,1044.08 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon215" />
+    <polygon
+       points="170.67,1057.46 130.51,1057.46 130.51,1044.08 170.67,1044.08 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon216" />
+    <polygon
+       points="210.82,1057.46 170.67,1057.46 170.67,1044.08 210.82,1044.08 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon217" />
+    <polygon
+       points="250.98,1057.46 210.82,1057.46 210.82,1044.08 250.98,1044.08 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon218" />
+    <polygon
+       points="291.14,1057.46 250.98,1057.46 250.98,1044.08 291.14,1044.08 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon219" />
+    <polygon
+       points="250.98,836.6 210.82,836.6 210.82,823.22 250.98,823.22 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon220" />
+    <polygon
+       points="250.98,823.22 210.82,823.22 210.82,809.83 250.98,809.83 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon221" />
+    <polygon
+       points="210.82,823.22 170.67,823.22 170.67,809.83 210.82,809.83 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon222" />
+    <polygon
+       points="210.82,836.6 170.67,836.6 170.67,823.22 210.82,823.22 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon223" />
+    <polygon
+       points="170.67,836.6 130.51,836.6 130.51,823.22 170.67,823.22 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon224" />
+    <polygon
+       points="170.67,823.22 130.51,823.22 130.51,809.83 170.67,809.83 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon225" />
+    <polygon
+       points="130.51,823.22 90.35,823.22 90.35,809.83 130.51,809.83 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon226" />
+    <polygon
+       points="130.51,836.6 90.35,836.6 90.35,823.22 130.51,823.22 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon227" />
+    <polygon
+       points="90.35,836.6 50.2,836.6 50.2,823.22 90.35,823.22 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon228" />
+    <polygon
+       points="90.35,823.22 50.2,823.22 50.2,809.83 90.35,809.83 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon229" />
+    <polygon
+       points="50.2,823.22 10.04,823.22 10.04,809.83 50.2,809.83 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon230" />
+    <polygon
+       points="50.2,836.6 10.04,836.6 10.04,823.22 50.2,823.22 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon231" />
+    <polygon
+       points="50.2,612.39 10.04,612.39 10.04,599.01 50.2,599.01 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon232" />
+    <polygon
+       points="90.35,612.39 50.2,612.39 50.2,599.01 90.35,599.01 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon233" />
+    <polygon
+       points="130.51,612.39 90.35,612.39 90.35,599.01 130.51,599.01 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon234" />
+    <polygon
+       points="170.67,612.39 130.51,612.39 130.51,599.01 170.67,599.01 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon235" />
+    <polygon
+       points="210.82,612.39 170.67,612.39 170.67,599.01 210.82,599.01 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon236" />
+    <polygon
+       points="250.98,612.39 210.82,612.39 210.82,599.01 250.98,599.01 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon237" />
+    <polygon
+       points="291.14,612.39 250.98,612.39 250.98,599.01 291.14,599.01 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon238" />
+    <polygon
+       points="331.29,612.39 291.14,612.39 291.14,599.01 331.29,599.01 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon239" />
+    <polygon
+       points="371.45,612.39 331.29,612.39 331.29,599.01 371.45,599.01 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon240" />
+    <polygon
+       points="411.61,612.39 371.45,612.39 371.45,599.01 411.61,599.01 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon241" />
+    <polygon
+       points="451.76,612.39 411.61,612.39 411.61,599.01 451.76,599.01 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon242" />
+    <polygon
+       points="491.92,612.39 451.76,612.39 451.76,599.01 491.92,599.01 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon243" />
+  </g>
+  <polyline
+     points="893.49,1351.95,893.49,1525.96"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline325" />
+  <polyline
+     points="893.49,1529.31,890.14,1529.31,890.14,1348.60,893.49,1348.60"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline326" />
+  <polyline
+     points="10.04,1405.49,10.04,1602.93"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline327" />
+  <polyline
+     points="10.04,1606.27,10.04,1689.93,1013.96,1689.93,1013.96,1652.69"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline328" />
+  <polyline
+     points="130.51,1602.93,121.02,1602.93"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline329" />
+  <line
+     x1="190.745"
+     y1="1274.98"
+     x2="190.745"
+     y2="1187.97"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line329" />
+  <line
+     x1="187.399"
+     y1="1315.14"
+     x2="187.399"
+     y2="1402.14"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line330" />
+  <polyline
+     points="190.75,1315.14,187.40,1315.14"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline330" />
+  <polyline
+     points="187.40,1274.98,190.75,1274.98"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline331" />
+  <polyline
+     points="1013.96,1217.42,1013.96,1187.97,190.75,1187.97"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline332" />
+  <polyline
+     points="187.40,1187.97,10.04,1187.97,10.04,1402.14"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline333" />
+  <polygon
+     points="1013.96,1217.42,1024.00,1217.42,1024.00,1297.73,1013.96,1297.73"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon333" />
+  <g
+     id="g347">
+    <line
+       x1="1013.96"
+       y1="1297.73"
+       x2="1013.96"
+       y2="1348.6"
+       stroke="rgb(150, 150, 150)"
+       stroke-width="0.50"
+       id="line333" />
+    <polyline
+       points="1013.96,1348.60,893.49,1348.60,890.14,1348.60"
+       fill="none"
+       stroke="rgb(150, 150, 150)"
+       stroke-width="0.50"
+       id="polyline334" />
+    <polyline
+       points="890.14,1348.60,890.14,1351.95,890.14,1378.72"
+       fill="none"
+       stroke="rgb(150, 150, 150)"
+       stroke-width="0.50"
+       id="polyline335" />
+    <line
+       x1="890.144"
+       y1="1378.72"
+       x2="890.144"
+       y2="1380.39"
+       stroke="rgb(150, 150, 150)"
+       stroke-width="0.50"
+       id="line335" />
+    <polyline
+       points="890.14,1380.39,890.14,1408.84,890.14,1437.28"
+       fill="none"
+       stroke="rgb(150, 150, 150)"
+       stroke-width="0.50"
+       id="polyline336" />
+    <line
+       x1="890.144"
+       y1="1437.28"
+       x2="890.144"
+       y2="1438.95"
+       stroke="rgb(150, 150, 150)"
+       stroke-width="0.50"
+       id="line336" />
+    <polyline
+       points="890.14,1438.95,890.14,1440.63,890.14,1469.07,890.14,1497.52,890.14,1499.19,890.14,1525.96,890.14,1529.31"
+       fill="none"
+       stroke="rgb(150, 150, 150)"
+       stroke-width="0.50"
+       id="polyline337" />
+    <polyline
+       points="890.14,1529.31,893.49,1529.31,1013.96,1529.31"
+       fill="none"
+       stroke="rgb(150, 150, 150)"
+       stroke-width="0.50"
+       id="polyline338" />
+    <line
+       x1="1013.96"
+       y1="1529.31"
+       x2="1013.96"
+       y2="1572.38"
+       stroke="rgb(150, 150, 150)"
+       stroke-width="0.50"
+       id="line338" />
+    <line
+       x1="1013.96"
+       y1="1572.38"
+       x2="1024"
+       y2="1572.38"
+       stroke="rgb(150, 150, 150)"
+       stroke-width="0.50"
+       id="line339" />
+    <line
+       x1="1024"
+       y1="1572.38"
+       x2="1024"
+       y2="1297.73"
+       stroke="rgb(150, 150, 150)"
+       stroke-width="0.50"
+       id="line340" />
+    <line
+       x1="1024"
+       y1="1297.73"
+       x2="1018.98"
+       y2="1297.73"
+       stroke="rgb(150, 150, 150)"
+       stroke-width="0.50"
+       id="line341" />
+    <line
+       x1="1018.98"
+       y1="1297.73"
+       x2="1015.63"
+       y2="1297.73"
+       stroke="rgb(150, 150, 150)"
+       stroke-width="0.50"
+       id="line342" />
+    <line
+       x1="1015.63"
+       y1="1297.73"
+       x2="1013.96"
+       y2="1297.73"
+       stroke="rgb(150, 150, 150)"
+       stroke-width="0.50"
+       id="line343" />
+    <line
+       x1="893.49"
+       y1="1351.95"
+       x2="1013.96"
+       y2="1351.95"
+       stroke="rgb(150, 150, 150)"
+       stroke-width="0.50"
+       id="line344" />
+    <line
+       x1="1013.96"
+       y1="1351.95"
+       x2="1013.96"
+       y2="1525.96"
+       stroke="rgb(150, 150, 150)"
+       stroke-width="0.50"
+       id="line345" />
+    <line
+       x1="1013.96"
+       y1="1525.96"
+       x2="893.49"
+       y2="1525.96"
+       stroke="rgb(150, 150, 150)"
+       stroke-width="0.50"
+       id="line346" />
+    <line
+       x1="893.49"
+       y1="1525.96"
+       x2="893.49"
+       y2="1351.95"
+       stroke="rgb(150, 150, 150)"
+       stroke-width="0.50"
+       id="line347" />
+  </g>
+  <line
+     x1="1018.98"
+     y1="1217.42"
+     x2="1024"
+     y2="1217.42"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line348" />
+  <polyline
+     points="1024.00,1217.42,1024.00,1177.93,0.00,1177.93,0.00,1699.97,1024.00,1699.97,1024.00,1652.69"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline348" />
+  <line
+     x1="1024"
+     y1="1652.69"
+     x2="1013.96"
+     y2="1652.69"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line349" />
+  <polyline
+     points="1013.96,1652.69,1013.96,1689.93,351.37,1689.93"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline349" />
+  <line
+     x1="351.373"
+     y1="1689.93"
+     x2="341.333"
+     y2="1689.93"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line350" />
+  <line
+     x1="341.333"
+     y1="1689.93"
+     x2="331.294"
+     y2="1689.93"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line351" />
+  <line
+     x1="331.294"
+     y1="1689.93"
+     x2="321.255"
+     y2="1689.93"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line352" />
+  <line
+     x1="321.255"
+     y1="1689.93"
+     x2="311.216"
+     y2="1689.93"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line353" />
+  <line
+     x1="311.216"
+     y1="1689.93"
+     x2="301.176"
+     y2="1689.93"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line354" />
+  <line
+     x1="301.176"
+     y1="1689.93"
+     x2="291.137"
+     y2="1689.93"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line355" />
+  <line
+     x1="291.137"
+     y1="1689.93"
+     x2="281.098"
+     y2="1689.93"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line356" />
+  <line
+     x1="281.098"
+     y1="1689.93"
+     x2="271.059"
+     y2="1689.93"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line357" />
+  <line
+     x1="271.059"
+     y1="1689.93"
+     x2="261.02"
+     y2="1689.93"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line358" />
+  <polyline
+     points="261.02,1689.93,250.98,1689.93,240.94,1689.93,230.90,1689.93,220.86,1689.93,180.71,1689.93,170.67,1689.93,160.63,1689.93,150.59,1689.93"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline358" />
+  <line
+     x1="150.588"
+     y1="1689.93"
+     x2="140.549"
+     y2="1689.93"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line359" />
+  <line
+     x1="140.549"
+     y1="1689.93"
+     x2="130.51"
+     y2="1689.93"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line360" />
+  <polyline
+     points="130.51,1689.93,120.47,1689.93,110.43,1689.93,100.39,1689.93"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline360" />
+  <line
+     x1="100.392"
+     y1="1689.93"
+     x2="90.3529"
+     y2="1689.93"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line361" />
+  <polyline
+     points="90.35,1689.93,80.31,1689.93,70.27,1689.93"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline361" />
+  <line
+     x1="70.2745"
+     y1="1689.93"
+     x2="60.2353"
+     y2="1689.93"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line362" />
+  <line
+     x1="60.2353"
+     y1="1689.93"
+     x2="50.1961"
+     y2="1689.93"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line363" />
+  <polyline
+     points="50.20,1689.93,10.04,1689.93,10.04,1649.78,10.04,1606.27"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline363" />
+  <line
+     x1="10.0392"
+     y1="1606.27"
+     x2="50.1961"
+     y2="1606.27"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line364" />
+  <line
+     x1="50.1961"
+     y1="1606.27"
+     x2="92.5802"
+     y2="1606.27"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line365" />
+  <line
+     x1="92.5802"
+     y1="1606.27"
+     x2="92.5802"
+     y2="1602.93"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line366" />
+  <line
+     x1="92.5802"
+     y1="1602.93"
+     x2="10.0392"
+     y2="1602.93"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line367" />
+  <line
+     x1="10.0392"
+     y1="1602.93"
+     x2="10.0392"
+     y2="1405.49"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line368" />
+  <line
+     x1="10.0392"
+     y1="1405.49"
+     x2="130.51"
+     y2="1405.49"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line369" />
+  <line
+     x1="130.51"
+     y1="1405.49"
+     x2="130.51"
+     y2="1602.93"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line370" />
+  <line
+     x1="130.51"
+     y1="1602.93"
+     x2="122.698"
+     y2="1602.93"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line371" />
+  <line
+     x1="122.698"
+     y1="1602.93"
+     x2="122.698"
+     y2="1606.27"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line372" />
+  <line
+     x1="122.698"
+     y1="1606.27"
+     x2="200.55"
+     y2="1606.27"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line373" />
+  <line
+     x1="200.55"
+     y1="1606.27"
+     x2="200.55"
+     y2="1602.93"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line374" />
+  <line
+     x1="200.55"
+     y1="1602.93"
+     x2="133.856"
+     y2="1602.93"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line375" />
+  <line
+     x1="133.856"
+     y1="1602.93"
+     x2="133.856"
+     y2="1405.49"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line376" />
+  <line
+     x1="133.856"
+     y1="1405.49"
+     x2="234.248"
+     y2="1405.49"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line377" />
+  <line
+     x1="234.248"
+     y1="1405.49"
+     x2="234.248"
+     y2="1402.14"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line378" />
+  <polyline
+     points="234.25,1402.14,190.75,1402.14,187.40,1402.14,131.35,1402.14,130.51,1402.14"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline378" />
+  <polyline
+     points="130.51,1402.14,71.11,1402.14,70.27,1402.14,10.04,1402.14"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline379" />
+  <polyline
+     points="10.04,1402.14,10.04,1331.59,10.04,1330.75"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline380" />
+  <line
+     x1="10.0392"
+     y1="1330.75"
+     x2="10.0392"
+     y2="1259.36"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line380" />
+  <polyline
+     points="10.04,1259.36,10.04,1258.53,10.04,1187.97,69.44,1187.97,70.27,1187.97,129.67,1187.97,130.51,1187.97,187.40,1187.97"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline381" />
+  <polyline
+     points="187.40,1187.97,187.40,1258.53,187.40,1259.36,187.40,1274.98"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline382" />
+  <line
+     x1="187.399"
+     y1="1274.98"
+     x2="190.745"
+     y2="1274.98"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line382" />
+  <line
+     x1="190.745"
+     y1="1274.98"
+     x2="190.745"
+     y2="1187.97"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line383" />
+  <polyline
+     points="190.75,1187.97,1013.96,1187.97,1013.96,1217.42"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline383" />
+  <line
+     x1="1013.96"
+     y1="1217.42"
+     x2="1015.63"
+     y2="1217.42"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line384" />
+  <line
+     x1="1015.63"
+     y1="1217.42"
+     x2="1018.98"
+     y2="1217.42"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line385" />
+  <line
+     x1="301.176"
+     y1="1649.78"
+     x2="311.216"
+     y2="1649.78"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line386" />
+  <line
+     x1="311.216"
+     y1="1649.78"
+     x2="321.255"
+     y2="1649.78"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line387" />
+  <line
+     x1="321.255"
+     y1="1649.78"
+     x2="331.294"
+     y2="1649.78"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line388" />
+  <line
+     x1="331.294"
+     y1="1649.78"
+     x2="341.333"
+     y2="1649.78"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line389" />
+  <line
+     x1="341.333"
+     y1="1649.78"
+     x2="351.373"
+     y2="1649.78"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line390" />
+  <polyline
+     points="351.37,1649.78,351.37,1646.43,50.20,1646.43,50.20,1649.78"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline390" />
+  <line
+     x1="50.1961"
+     y1="1649.78"
+     x2="60.2353"
+     y2="1649.78"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line391" />
+  <line
+     x1="60.2353"
+     y1="1649.78"
+     x2="70.2745"
+     y2="1649.78"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line392" />
+  <line
+     x1="70.2745"
+     y1="1649.78"
+     x2="80.3137"
+     y2="1649.78"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line393" />
+  <line
+     x1="80.3137"
+     y1="1649.78"
+     x2="90.3529"
+     y2="1649.78"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line394" />
+  <line
+     x1="90.3529"
+     y1="1649.78"
+     x2="100.392"
+     y2="1649.78"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line395" />
+  <line
+     x1="100.392"
+     y1="1649.78"
+     x2="110.431"
+     y2="1649.78"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line396" />
+  <line
+     x1="110.431"
+     y1="1649.78"
+     x2="120.471"
+     y2="1649.78"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line397" />
+  <line
+     x1="120.471"
+     y1="1649.78"
+     x2="130.51"
+     y2="1649.78"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line398" />
+  <line
+     x1="130.51"
+     y1="1649.78"
+     x2="140.549"
+     y2="1649.78"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line399" />
+  <line
+     x1="140.549"
+     y1="1649.78"
+     x2="150.588"
+     y2="1649.78"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line400" />
+  <line
+     x1="150.588"
+     y1="1649.78"
+     x2="160.627"
+     y2="1649.78"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line401" />
+  <polyline
+     points="160.63,1649.78,170.67,1649.78,180.71,1649.78,220.86,1649.78,230.90,1649.78"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline401" />
+  <line
+     x1="230.902"
+     y1="1649.78"
+     x2="240.941"
+     y2="1649.78"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line402" />
+  <line
+     x1="240.941"
+     y1="1649.78"
+     x2="250.98"
+     y2="1649.78"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line403" />
+  <line
+     x1="250.98"
+     y1="1649.78"
+     x2="261.02"
+     y2="1649.78"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line404" />
+  <line
+     x1="261.02"
+     y1="1649.78"
+     x2="271.059"
+     y2="1649.78"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line405" />
+  <polyline
+     points="271.06,1649.78,281.10,1649.78,291.14,1649.78,301.18,1649.78"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline405" />
+  <polyline
+     points="230.67,1606.27,250.98,1606.27,250.98,1602.93,234.25,1602.93,230.67,1602.93"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline406" />
+  <line
+     x1="230.668"
+     y1="1602.93"
+     x2="230.668"
+     y2="1606.27"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line406" />
+  <line
+     x1="187.399"
+     y1="1402.14"
+     x2="190.745"
+     y2="1402.14"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line407" />
+  <line
+     x1="190.745"
+     y1="1402.14"
+     x2="190.745"
+     y2="1315.14"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line408" />
+  <line
+     x1="190.745"
+     y1="1315.14"
+     x2="187.399"
+     y2="1315.14"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line409" />
+  <polyline
+     points="187.40,1315.14,187.40,1330.75,187.40,1331.59,187.40,1402.14"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline409" />
+  <line
+     x1="250.98"
+     y1="1602.93"
+     x2="250.98"
+     y2="1402.14"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line410" />
+  <line
+     x1="250.98"
+     y1="1402.14"
+     x2="234.248"
+     y2="1402.14"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line411" />
+  <line
+     x1="234.248"
+     y1="1402.14"
+     x2="234.248"
+     y2="1405.49"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line412" />
+  <line
+     x1="234.248"
+     y1="1405.49"
+     x2="234.248"
+     y2="1602.93"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line413" />
+  <line
+     x1="234.248"
+     y1="1602.93"
+     x2="250.98"
+     y2="1602.93"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="line414" />
+  <polygon
+     points="1015.63,1217.42,1018.98,1217.42,1018.98,1297.73,1015.63,1297.73"
+     fill="none"
+     stroke="aqua"
+     stroke-width="0.50"
+     id="polygon414" />
+  <polyline
+     points="1024.00,1652.69,1013.96,1652.69"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline414" />
+  <polyline
+     points="1013.96,1572.38,1024.00,1572.38"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polyline415" />
+  <polygon
+     points="1013.96,1572.38,1024.00,1572.38,1024.00,1652.69,1013.96,1652.69"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon415" />
+  <polygon
+     points="1015.63,1572.38,1018.98,1572.38,1018.98,1652.69,1015.63,1652.69"
+     fill="none"
+     stroke="aqua"
+     stroke-width="0.50"
+     id="polygon416" />
+  <polygon
+     points="10.04,1445.65,36.81,1445.65,36.81,1405.49,10.04,1405.49"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon417" />
+  <polygon
+     points="10.04,1689.93,50.20,1689.93,50.20,1649.78,10.04,1649.78"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon418" />
+  <polygon
+     points="60.24,1689.93,70.27,1689.93,70.27,1649.78,60.24,1649.78"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon419" />
+  <polygon
+     points="80.31,1689.93,90.35,1689.93,90.35,1649.78,80.31,1649.78"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon420" />
+  <polygon
+     points="70.27,1689.93,80.31,1689.93,80.31,1649.78,70.27,1649.78"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon421" />
+  <polygon
+     points="50.20,1689.93,60.24,1689.93,60.24,1649.78,50.20,1649.78"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon422" />
+  <polygon
+     points="90.35,1689.93,100.39,1689.93,100.39,1649.78,90.35,1649.78"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon423" />
+  <polygon
+     points="110.43,1689.93,120.47,1689.93,120.47,1649.78,110.43,1649.78"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon424" />
+  <polygon
+     points="100.39,1689.93,110.43,1689.93,110.43,1649.78,100.39,1649.78"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon425" />
+  <polygon
+     points="130.51,1689.93,140.55,1689.93,140.55,1649.78,130.51,1649.78"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon426" />
+  <polygon
+     points="120.47,1689.93,130.51,1689.93,130.51,1649.78,120.47,1649.78"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon427" />
+  <polygon
+     points="150.59,1689.93,160.63,1689.93,160.63,1649.78,150.59,1649.78"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon428" />
+  <polygon
+     points="140.55,1689.93,150.59,1689.93,150.59,1649.78,140.55,1649.78"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon429" />
+  <polygon
+     points="170.67,1689.93,180.71,1689.93,180.71,1649.78,170.67,1649.78"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon430" />
+  <polygon
+     points="160.63,1689.93,170.67,1689.93,170.67,1649.78,160.63,1649.78"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon431" />
+  <polygon
+     points="220.86,1689.93,230.90,1689.93,230.90,1649.78,220.86,1649.78"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon432" />
+  <polygon
+     points="180.71,1689.93,220.86,1689.93,220.86,1649.78,180.71,1649.78"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon433" />
+  <polygon
+     points="240.94,1689.93,250.98,1689.93,250.98,1649.78,240.94,1649.78"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon434" />
+  <polygon
+     points="230.90,1689.93,240.94,1689.93,240.94,1649.78,230.90,1649.78"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon435" />
+  <polygon
+     points="261.02,1689.93,271.06,1689.93,271.06,1649.78,261.02,1649.78"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon436" />
+  <polygon
+     points="250.98,1689.93,261.02,1689.93,261.02,1649.78,250.98,1649.78"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon437" />
+  <polygon
+     points="281.10,1689.93,291.14,1689.93,291.14,1649.78,281.10,1649.78"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon438" />
+  <polygon
+     points="271.06,1689.93,281.10,1689.93,281.10,1649.78,271.06,1649.78"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon439" />
+  <polygon
+     points="301.18,1689.93,311.22,1689.93,311.22,1649.78,301.18,1649.78"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon440" />
+  <polygon
+     points="291.14,1689.93,301.18,1689.93,301.18,1649.78,291.14,1649.78"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon441" />
+  <polygon
+     points="321.25,1689.93,331.29,1689.93,331.29,1649.78,321.25,1649.78"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon442" />
+  <polygon
+     points="311.22,1689.93,321.25,1689.93,321.25,1649.78,311.22,1649.78"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon443" />
+  <polygon
+     points="341.33,1689.93,351.37,1689.93,351.37,1649.78,341.33,1649.78"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon444" />
+  <polygon
+     points="331.29,1689.93,341.33,1689.93,341.33,1649.78,331.29,1649.78"
+     fill="none"
+     stroke="rgb(150, 150, 150)"
+     stroke-width="0.50"
+     id="polygon445" />
+  <polygon
+     points="893.49,1351.95,1013.96,1351.95,1013.96,1525.96,893.49,1525.96"
+     fill="none"
+     stroke="rgb(225, 225, 225)"
+     stroke-width="0.50"
+     id="polygon446" />
+  <g
+     id="g476"
+     style="display:inline"
+     inkscape:label="Taules planta baixa">
+    <polygon
+       points="973.8,1606.27 973.8,1586.2 933.65,1586.2 933.65,1606.27 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon461"
+       style="display:inline;fill:#c87137" />
+    <polygon
+       points="973.8,1626.35 973.8,1606.27 933.65,1606.27 933.65,1626.35 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon462"
+       style="display:inline;fill:#c87137" />
+    <polygon
+       points="933.65,1626.35 933.65,1606.27 893.49,1606.27 893.49,1626.35 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon463"
+       style="display:inline;fill:#c87137" />
+    <polygon
+       points="933.65,1606.27 933.65,1586.2 893.49,1586.2 893.49,1606.27 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon464"
+       style="display:inline;fill:#c87137" />
+    <polygon
+       points="893.49,1606.27 893.49,1586.2 853.33,1586.2 853.33,1606.27 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon465"
+       style="display:inline;fill:#c87137" />
+    <polygon
+       points="893.49,1626.35 893.49,1606.27 853.33,1606.27 853.33,1626.35 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon466"
+       style="display:inline;fill:#c87137" />
+    <polygon
+       points="853.33,1626.35 853.33,1606.27 813.18,1606.27 813.18,1626.35 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon467"
+       style="display:inline;fill:#c87137" />
+    <polygon
+       points="853.33,1606.27 853.33,1586.2 813.18,1586.2 813.18,1606.27 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon468"
+       style="display:inline;fill:#c87137" />
+    <polygon
+       points="813.18,1606.27 813.18,1586.2 773.02,1586.2 773.02,1606.27 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon469"
+       style="display:inline;fill:#c87137;fill-opacity:1" />
+    <polygon
+       points="813.18,1626.35 813.18,1606.27 773.02,1606.27 773.02,1626.35 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon470"
+       style="display:inline;fill:#c87137" />
+    <polygon
+       points="679.32,1626.35 679.32,1606.27 639.16,1606.27 639.16,1626.35 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon471"
+       style="display:inline" />
+    <polygon
+       points="679.32,1606.27 679.32,1586.2 639.16,1586.2 639.16,1606.27 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon472"
+       style="display:inline" />
+    <polygon
+       points="599.01,1606.27 599.01,1586.2 558.85,1586.2 558.85,1606.27 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon473"
+       style="display:inline" />
+    <polygon
+       points="599.01,1626.35 599.01,1606.27 558.85,1606.27 558.85,1626.35 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon474"
+       style="display:inline" />
+    <polygon
+       points="558.85,1251.56 558.85,1271.63 599.01,1271.63 599.01,1251.56 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon447" />
+    <polygon
+       points="558.85,1271.63 558.85,1291.71 599.01,1291.71 599.01,1271.63 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon448" />
+    <polygon
+       points="639.16,1251.56 639.16,1271.63 679.32,1271.63 679.32,1251.56 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon449" />
+    <polygon
+       points="639.16,1271.63 639.16,1291.71 679.32,1291.71 679.32,1271.63 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon450" />
+    <polygon
+       points="933.65,1251.56 933.65,1271.63 973.8,1271.63 973.8,1251.56 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon451" />
+    <polygon
+       points="933.65,1271.63 933.65,1291.71 973.8,1291.71 973.8,1271.63 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon452" />
+    <polygon
+       points="893.49,1271.63 893.49,1291.71 933.65,1291.71 933.65,1271.63 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon453" />
+    <polygon
+       points="893.49,1251.56 893.49,1271.63 933.65,1271.63 933.65,1251.56 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon454" />
+    <polygon
+       points="853.33,1251.56 853.33,1271.63 893.49,1271.63 893.49,1251.56 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon455" />
+    <polygon
+       points="813.18,1251.56 813.18,1271.63 853.33,1271.63 853.33,1251.56 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon456" />
+    <polygon
+       points="773.02,1251.56 773.02,1271.63 813.18,1271.63 813.18,1251.56 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon457" />
+    <polygon
+       points="773.02,1271.63 773.02,1291.71 813.18,1291.71 813.18,1271.63 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon458" />
+    <polygon
+       points="813.18,1271.63 813.18,1291.71 853.33,1291.71 853.33,1271.63 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon459" />
+    <polygon
+       points="853.33,1271.63 853.33,1291.71 893.49,1291.71 893.49,1271.63 "
+       fill="none"
+       stroke="#969696"
+       stroke-width="0.5"
+       id="polygon460" />
+  </g>
+  <line
+     x1="602.353"
+     y1="1187.97"
+     x2="602.353"
+     y2="1689.93"
+     stroke="rgb(225, 225, 225)"
+     stroke-width="0.50"
+     id="line474" />
+</svg>

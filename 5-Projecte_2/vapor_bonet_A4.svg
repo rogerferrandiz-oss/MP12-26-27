@@ -1,0 +1,2842 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 793.70099 1122.52"
+   width="793.70099"
+   height="1122.52"
+   version="1.1"
+   id="svg603"
+   sodipodi:docname="vapor_bonet_A4.svg"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview603"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="16.267265"
+     inkscape:cx="571.91543"
+     inkscape:cy="408.82717"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g308"
+     inkscape:document-units="mm" />
+  <desc
+     id="desc1">vapor_bonet_A4.dxf - scale = 6.862723, origin = (-0.300100, -0.300000), method = auto</desc>
+  <defs
+     id="defs7">
+    <marker
+       style="overflow:visible"
+       id="Triangle"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path627" />
+    </marker>
+    <rect
+       x="58.362755"
+       y="634.98169"
+       width="176.71262"
+       height="14.605274"
+       id="rect611" />
+    <rect
+       x="66.144112"
+       y="1093.3091"
+       width="151.73642"
+       height="13.909785"
+       id="rect610" />
+    <rect
+       x="411.03415"
+       y="748.49219"
+       width="162.99748"
+       height="18.63246"
+       id="rect609" />
+    <rect
+       x="47.190723"
+       y="793.10901"
+       width="74.331535"
+       height="23.395384"
+       id="rect607" />
+    <rect
+       x="23.346676"
+       y="956.52216"
+       width="77.813324"
+       height="17.704266"
+       id="rect606" />
+    <rect
+       x="29.034227"
+       y="955.53857"
+       width="44.891235"
+       height="17.704266"
+       id="rect605" />
+    <rect
+       x="120.61359"
+       y="957.01392"
+       width="35.334534"
+       height="18.196051"
+       id="rect604" />
+    <marker
+       id="DistanceX"
+       orient="auto"
+       refX="0"
+       refY="0"
+       style="overflow:visible">
+      <path
+         d="M 3,-3 -3,3 M 0,-5 V 5"
+         style="stroke:#000000;stroke-width:0.5"
+         id="path1" />
+    </marker>
+    <pattern
+       id="Hatch"
+       patternUnits="userSpaceOnUse"
+       width="8"
+       height="8"
+       x="0"
+       y="0">
+      <path
+         d="M8 4 l-4,4"
+         stroke="#000000"
+         stroke-width="0.25"
+         linecap="square"
+         id="path2" />
+      <path
+         d="M6 2 l-4,4"
+         stroke="#000000"
+         stroke-width="0.25"
+         linecap="square"
+         id="path3" />
+      <path
+         d="M4 0 l-4,4"
+         stroke="#000000"
+         stroke-width="0.25"
+         linecap="square"
+         id="path4" />
+    </pattern>
+    <symbol
+       id="*Model_Space" />
+    <symbol
+       id="*Paper_Space" />
+    <symbol
+       id="TerminatorOpen_0.5">
+      <path
+         style="fill:none;stroke:#000000;stroke-linecap:round"
+         d="M 7.78395,1114.74 H -18.1539"
+         id="path5" />
+      <path
+         style="fill:none;stroke:#000000;stroke-linecap:round"
+         d="m 7.78395,1114.74 -25.93785,-6.49"
+         id="path6" />
+      <path
+         style="fill:none;stroke:#000000;stroke-linecap:round"
+         d="m 7.78395,1114.74 -25.93785,6.48"
+         id="path7" />
+    </symbol>
+    <rect
+       x="411.03415"
+       y="748.49219"
+       width="162.99748"
+       height="18.63246"
+       id="rect609-8" />
+    <rect
+       x="411.03415"
+       y="748.49219"
+       width="162.99748"
+       height="18.63246"
+       id="rect609-5" />
+    <rect
+       x="411.03415"
+       y="748.49219"
+       width="162.99748"
+       height="18.63246"
+       id="rect609-5-1" />
+  </defs>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Terres"
+     id="g568">
+    <path
+       d="M 0.002594,209.50738 V -195.12307 H 526.54094 v 404.63045 z"
+       style="fill:#c0c0c0"
+       id="path562" />
+    <path
+       d="M 0.002594,-195.12307 H 526.54094 V 209.50738 H 0.002594 Z"
+       style="fill:none;stroke:#000000"
+       id="path563" />
+    <path
+       d="M 0.002594,666.01353 V 261.38308 H 793.70079 v 404.63045 z"
+       style="fill:#c0c0c0"
+       id="path564" />
+    <path
+       d="M 0.002594,261.38308 H 793.70079 V 666.01353 H 0.002594 Z"
+       style="fill:none;stroke:#000000"
+       id="path565" />
+    <path
+       d="M 0.002594,1122.5197 V 891.67282 H 145.25455 V 717.88923 h 648.44624 v 404.63047 z"
+       style="fill:#c0c0c0"
+       id="path566" />
+    <path
+       d="M 0.002594,891.67282 H 145.25455 V 717.88923 H 793.70079 V 1122.5197 H 0.002594 Z"
+       style="fill:none;stroke:#000000"
+       id="path567" />
+    <path
+       style="fill:#75cc82;fill-opacity:0.541568;stroke:#b2cc66"
+       d="M 7.78395,725.671 H 145.255 V 891.673 L 7.78395,894.26661 Z"
+       id="path568"
+       sodipodi:nodetypes="ccccc" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="0"
+     id="g308">
+    <path
+       d="M 7.783949,658.23218 H 38.909368 V 627.10676 H 7.783949 Z"
+       style="fill:none;stroke:#000000"
+       id="path8" />
+    <path
+       d="M 140.06698,658.23218 H 171.1924 V 627.10676 H 140.06698 Z"
+       style="fill:none;stroke:#000000"
+       id="path9" />
+    <path
+       d="m 38.909368,658.23218 h 7.781355 v -31.12542 h -7.781355 z"
+       style="fill:none;stroke:#000000"
+       id="path10" />
+    <path
+       d="m 46.690723,658.23218 h 7.781355 v -31.12542 h -7.781355 z"
+       style="fill:none;stroke:#000000"
+       id="path11" />
+    <path
+       d="m 54.472078,658.23218 h 7.781354 v -31.12542 h -7.781354 z"
+       style="fill:none;stroke:#000000"
+       id="path12" />
+    <path
+       d="m 62.253432,658.23218 h 7.781355 v -31.12542 h -7.781355 z"
+       style="fill:none;stroke:#000000"
+       id="path13" />
+    <path
+       d="m 70.034787,658.23218 h 7.781355 v -31.12542 h -7.781355 z"
+       style="fill:none;stroke:#000000"
+       id="path14" />
+    <path
+       d="m 77.816142,658.23218 h 7.781355 v -31.12542 h -7.781355 z"
+       style="fill:none;stroke:#000000"
+       id="path15" />
+    <path
+       d="m 85.597497,658.23218 h 7.781355 v -31.12542 h -7.781355 z"
+       style="fill:none;stroke:#000000"
+       id="path16" />
+    <path
+       d="m 93.378852,658.23218 h 7.781358 v -31.12542 h -7.781358 z"
+       style="fill:none;stroke:#000000"
+       id="path17" />
+    <path
+       d="m 101.16021,658.23218 h 7.78135 v -31.12542 h -7.78135 z"
+       style="fill:none;stroke:#000000"
+       id="path18" />
+    <path
+       d="m 108.94156,658.23218 h 7.78136 v -31.12542 h -7.78136 z"
+       style="fill:none;stroke:#000000"
+       id="path19" />
+    <path
+       d="m 116.72292,658.23218 h 7.78135 v -31.12542 h -7.78135 z"
+       style="fill:none;stroke:#000000"
+       id="path20" />
+    <path
+       d="m 124.50427,658.23218 h 7.78136 v -31.12542 h -7.78136 z"
+       style="fill:none;stroke:#000000"
+       id="path21" />
+    <path
+       d="m 132.28563,658.23218 h 7.78135 v -31.12542 h -7.78135 z"
+       style="fill:none;stroke:#000000"
+       id="path22" />
+    <path
+       d="m 171.1924,658.23218 h 7.78135 v -31.12542 h -7.78135 z"
+       style="fill:none;stroke:#000000"
+       id="path23" />
+    <path
+       d="m 178.97375,658.23218 h 7.78136 v -31.12542 h -7.78136 z"
+       style="fill:none;stroke:#000000"
+       id="path24" />
+    <path
+       d="m 186.75511,658.23218 h 7.78135 v -31.12542 h -7.78135 z"
+       style="fill:none;stroke:#000000"
+       id="path25" />
+    <path
+       d="m 194.53646,658.23218 h 7.78136 v -31.12542 h -7.78136 z"
+       style="fill:none;stroke:#000000"
+       id="path26" />
+    <path
+       d="m 202.31782,658.23218 h 7.78135 v -31.12542 h -7.78135 z"
+       style="fill:none;stroke:#000000"
+       id="path27" />
+    <path
+       d="m 210.09917,658.23218 h 7.78136 v -31.12542 h -7.78136 z"
+       style="fill:none;stroke:#000000"
+       id="path28" />
+    <path
+       d="m 217.88053,658.23218 h 7.78135 v -31.12542 h -7.78135 z"
+       style="fill:none;stroke:#000000"
+       id="path29" />
+    <path
+       d="m 225.66188,658.23218 h 7.78136 v -31.12542 h -7.78136 z"
+       style="fill:none;stroke:#000000"
+       id="path30" />
+    <path
+       d="m 233.44324,658.23218 h 7.78135 v -31.12542 h -7.78135 z"
+       style="fill:none;stroke:#000000"
+       id="path31" />
+    <path
+       d="m 241.22459,658.23218 h 7.78136 v -31.12542 h -7.78136 z"
+       style="fill:none;stroke:#000000"
+       id="path32" />
+    <path
+       d="m 249.00595,658.23218 h 7.78135 v -31.12542 h -7.78135 z"
+       style="fill:none;stroke:#000000"
+       id="path33" />
+    <path
+       d="m 256.7873,658.23218 h 7.78136 v -31.12542 h -7.78136 z"
+       style="fill:none;stroke:#000000"
+       id="path34" />
+    <path
+       d="m 264.56866,658.23218 h 7.78135 v -31.12542 h -7.78135 z"
+       style="fill:none;stroke:#000000"
+       id="path35" />
+    <path
+       d="M 38.909368,627.10676 H 272.35001 v -2.59379 H 38.909368 Z"
+       style="fill:none;stroke:#000000"
+       id="path36" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="m 526.541,269.164 v 7.027"
+       id="path37" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="M 526.541,463.698 H 785.919"
+       id="path38" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="m 522.91,269.164 v 5.73"
+       id="path39" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="M 526.541,466.292 H 785.919"
+       id="path40" />
+    <path
+       d="M 0.002594,209.50738 H 793.70079 V -195.12307 H 0.002594 Z"
+       style="fill:none;stroke:#000000"
+       id="path41" />
+    <path
+       d="M 7.783949,170.60061 H 272.35001 v -2.59379 H 7.783949 Z"
+       style="fill:none;stroke:#000000"
+       id="path42" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="M 526.541,-187.342 V 201.726"
+       id="path43" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="M 522.91,-187.342 V 4.59837"
+       id="path44" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="m 272.35,170.601 v 31.125"
+       id="path45" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="M 7.78395,7.19216 H 215.801"
+       id="path46" />
+    <path
+       style="fill:#ff0000;stroke:none"
+       inkscape:dxfpoint="1"
+       d="m 526.541,7.19216 2.9375,-6.34375 0.8125,1.90625 6.84375,-6.84375 v 0 l 0.6875,0.6875 -6.84375,6.84375 1.90625,0.8125 z"
+       id="path47" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="M 267.162,4.59837 V -187.342"
+       id="path48" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="M 94.2434,7.19216 V 168.007"
+       id="path49" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="M 96.8372,7.19216 V 168.007"
+       id="path50" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="M 7.78395,4.59837 H 267.162"
+       id="path51" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="M 269.756,4.59837 V -187.342"
+       id="path52" />
+    <path
+       d="M 31.128013,142.06897 H 72.628572 V 110.94356 H 31.128013 Z"
+       style="fill:none;stroke:#000000"
+       id="path53" />
+    <path
+       d="m 92.810761,10.46925 h 5.18757 v 31.125419 h -5.18757 z"
+       style="fill:none;stroke:#000000"
+       id="path54" />
+    <path
+       d="m 92.810761,26.031959 h 5.18757 v 31.12542 h -5.18757 z"
+       style="fill:none;stroke:#000000"
+       id="path55" />
+    <path
+       d="M 262.48881,-18.745691 A 23.344065,23.344065 0 0 0 239.14474,4.598373"
+       style="fill:none;stroke:#000000"
+       id="path56" />
+    <path
+       d="m 262.48881,-18.745691 h -1.2969 V 4.598373 h 1.2969 z"
+       style="fill:none;stroke:#000000"
+       id="path57" />
+    <path
+       d="M 239.14474,4.598373 A 23.344065,23.344065 0 0 0 215.80068,-18.745691"
+       style="fill:none;stroke:#000000"
+       id="path58" />
+    <path
+       d="m 215.80068,-18.745691 h 1.29689 V 4.598373 h -1.29689 z"
+       style="fill:none;stroke:#000000"
+       id="path59" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="M 262.489,4.59837 V 7.19216"
+       id="path60" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="M 215.801,4.59837 V 7.19216"
+       id="path61" />
+    <path
+       d="M 526.54094,298.23848 A 23.344065,23.344065 0 0 0 549.885,274.89442"
+       style="fill:none;stroke:#000000"
+       id="path62" />
+    <path
+       d="m 549.885,274.89442 v 1.29689 h -23.34406 v -1.29689 z"
+       style="fill:none;stroke:#000000"
+       id="path63" />
+    <path
+       d="M 549.885,652.5022 A 23.344065,23.344065 0 0 0 526.54094,629.15813"
+       style="fill:none;stroke:#000000"
+       id="path64" />
+    <path
+       d="m 549.885,652.5022 v -1.2969 h -23.34406 v 1.2969 z"
+       style="fill:none;stroke:#000000"
+       id="path65" />
+    <path
+       d="M 526.54094,298.23848 A 23.344065,23.344065 0 0 0 549.885,274.89442"
+       style="fill:none;stroke:#000000"
+       id="path66" />
+    <path
+       d="m 549.885,274.89442 v 1.29689 h -23.34406 v -1.29689 z"
+       style="fill:none;stroke:#000000"
+       id="path67" />
+    <path
+       d="M 526.54169,94.083954 A 23.344065,23.344065 0 0 0 549.88576,70.739889"
+       style="fill:none;stroke:#000000"
+       id="path68" />
+    <path
+       d="m 549.88576,70.739889 v 1.296893 h -23.34407 v -1.296893 z"
+       style="fill:none;stroke:#000000"
+       id="path69" />
+    <path
+       d="M 549.88576,70.739889 A 23.344065,23.344065 0 0 0 526.54169,47.395825"
+       style="fill:none;stroke:#000000"
+       id="path70" />
+    <path
+       d="m 549.88576,70.739889 v -1.296892 h -23.34407 v 1.296892 z"
+       style="fill:none;stroke:#000000"
+       id="path71" />
+    <path
+       d="M 526.54169,47.395825 A 23.344065,23.344065 0 0 0 549.88576,24.05176"
+       style="fill:none;stroke:#000000"
+       id="path72" />
+    <path
+       d="m 549.88576,24.05176 v 1.296893 H 526.54169 V 24.05176 Z"
+       style="fill:none;stroke:#000000"
+       id="path73" />
+    <path
+       d="m 549.88576,117.42802 v -1.29689 h -23.34407 v 1.29689 z"
+       style="fill:none;stroke:#000000"
+       id="path74" />
+    <path
+       d="M 549.88576,117.42802 A 23.344065,23.344065 0 0 0 526.54169,94.083954"
+       style="fill:none;stroke:#000000"
+       id="path75" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="m 526.541,651.205 v 7.027"
+       id="path76" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="m 522.91,653.329 v 4.903"
+       id="path77" />
+    <path
+       d="m 526.54094,653.32863 h -3.6313"
+       style="fill:none;stroke:#000000"
+       id="path78" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="m 526.541,298.238 v 165.46"
+       id="path79" />
+    <path
+       d="m 527.34068,298.22476 v 0.0137 h -4.43104"
+       style="fill:none;stroke:#000000"
+       id="path80" />
+    <path
+       d="m 522.90964,274.89442 h 4.43104"
+       style="fill:none;stroke:#000000"
+       id="path81" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="m 522.91,298.238 v 330.92"
+       id="path82" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="M 262.489,7.19216 H 522.91"
+       id="path83" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="M 269.756,4.59837 H 522.91"
+       id="path84" />
+    <path
+       d="M 267.16244,-187.34171 H 7.783949 V 4.598373"
+       style="fill:none;stroke:#000000"
+       id="path85" />
+    <path
+       d="M 522.90964,-187.34171 H 269.75623"
+       style="fill:none;stroke:#000000"
+       id="path86" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="M 522.91,7.19216 V 201.726"
+       id="path87" />
+    <path
+       d="M 7.783949,7.192158 V 201.72603 H 522.90964"
+       style="fill:none;stroke:#000000"
+       id="path88" />
+    <path
+       d="M 526.54094,201.72603 H 785.91943 V -187.34171 H 526.54094"
+       style="fill:none;stroke:#000000"
+       id="path89" />
+    <path
+       d="M 522.90964,269.16444 H 7.783949 V 658.23218 H 785.91943 v -28.86504"
+       style="fill:none;stroke:#000000"
+       id="path90" />
+    <path
+       d="m 785.91943,291.98604 v -22.8216 H 526.54094"
+       style="fill:none;stroke:#000000"
+       id="path91" />
+    <path
+       d="M 793.70079,291.98604 V 261.38308 H 0.002594 V 666.01353 H 793.70079 v -36.64639"
+       style="fill:none;stroke:#000000"
+       id="path92" />
+    <path
+       d="m 793.70079,354.23687 h -7.78136"
+       style="fill:none;stroke:#000000"
+       id="path93" />
+    <path
+       d="m 785.91943,291.98604 h 7.78136"
+       style="fill:none;stroke:#000000"
+       id="path94" />
+    <path
+       d="m 793.70079,378.81387 v -24.577"
+       style="fill:none;stroke:#000000"
+       id="path95" />
+    <path
+       d="m 785.91943,378.81387 v -24.577"
+       style="fill:none;stroke:#000000"
+       id="path96" />
+    <path
+       d="m 793.70079,441.06471 h -7.78136"
+       style="fill:none;stroke:#000000"
+       id="path97" />
+    <path
+       d="m 785.91943,378.81387 h 7.78136"
+       style="fill:none;stroke:#000000"
+       id="path98" />
+    <path
+       d="M 793.70079,567.1163 V 542.8952"
+       style="fill:none;stroke:#000000"
+       id="path99" />
+    <path
+       d="M 785.91943,567.1163 V 542.8952"
+       style="fill:none;stroke:#000000"
+       id="path100" />
+    <path
+       d="m 793.70079,629.36714 h -7.78136"
+       style="fill:none;stroke:#000000"
+       id="path101" />
+    <path
+       d="m 785.91943,567.1163 h 7.78136"
+       style="fill:none;stroke:#000000"
+       id="path102" />
+    <path
+       d="M 793.70079,480.64436 V 441.06471"
+       style="fill:none;stroke:#000000"
+       id="path103" />
+    <path
+       d="M 785.91943,480.64436 V 466.29209"
+       style="fill:none;stroke:#000000"
+       id="path104" />
+    <path
+       d="m 793.70079,542.8952 h -7.78136"
+       style="fill:none;stroke:#000000"
+       id="path105" />
+    <path
+       d="m 785.91943,480.64436 h 7.78136"
+       style="fill:none;stroke:#000000"
+       id="path106" />
+    <path
+       d="m 785.91943,463.69831 v -22.6336"
+       style="fill:none;stroke:#000000"
+       id="path107" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="M 526.541,466.292 V 629.158"
+       id="path108" />
+    <path
+       d="m 785.91943,378.81386 v -24.57699 h 7.78136 v 24.57699 z"
+       style="fill:#c0c0c0"
+       id="path109" />
+    <path
+       d="m 793.70079,378.81387 v -24.577 h -7.78136 v 24.577 z"
+       style="fill:none;stroke:#000000"
+       id="path110" />
+    <path
+       d="M 0.002594,666.01353 V 261.38308 H 793.70079 v 30.60295 h -7.78136 V 269.16444 H 526.54094 v 5.72997 h -3.6313 v -5.72997 H 381.28898 350.16356 319.03814 287.91272 256.7873 225.66188 194.53646 163.41104 132.28563 101.16021 70.034787 38.909368 7.783949 v 10.37514 153.03331 10.37514 10.37514 173.78359 31.12542 h 31.125419 7.781355 7.781355 7.781354 7.781355 7.781355 7.781355 7.781355 7.781358 7.78135 7.78136 7.78135 7.78136 7.78135 31.12542 7.78135 7.78136 7.78135 7.78136 7.78135 7.78136 7.78135 7.78136 7.78135 7.78136 7.78135 7.78136 7.78135 250.55963 3.6313 259.37849 v -28.86505 h 7.78136 v 36.6464 z"
+       style="fill:#c0c0c0"
+       id="path111" />
+    <path
+       d="m 522.90964,658.23218 h -250.55963 -7.78135 -7.78136 -7.78135 -7.78136 -7.78135 -7.78136 -7.78135 -7.78136 -7.78135 -7.78136 -7.78135 -7.78136 -7.78135 -31.12542 -7.78135 -7.78136 -7.78135 -7.78136 -7.78135 H 93.378852 85.597497 77.816142 70.034787 62.253432 54.472078 46.690723 38.909368 7.783949 V 627.10676 453.32317 442.94803 432.57289 279.53958 269.16444 h 31.125419 31.125419 31.125423 31.12542 31.12541 31.12542 31.12542 31.12542 31.12542 31.12542 31.12542 31.12542 141.62066 v 5.72998 h 3.6313 v -5.72998 h 259.37849 v 22.8216 h 7.78136 V 261.38308 H 0.002594 V 666.01353 H 793.70079 v -36.64639 h -7.78136 v 28.86504 H 526.54094 Z"
+       style="fill:none;stroke:#000000"
+       id="path112" />
+    <path
+       d="m 785.91943,567.1163 v -24.22111 h 7.78136 v 24.22111 z"
+       style="fill:#c0c0c0"
+       id="path113" />
+    <path
+       d="m 785.91943,542.8952 v 24.2211 h 7.78136 v -24.2211 z"
+       style="fill:none;stroke:#000000"
+       id="path114" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="M 526.541,629.158 H 522.91"
+       id="path115" />
+    <path
+       d="M 522.90964,629.15814 V 298.23847 l 3.63126,-0.0112 4e-5,0.0112 V 463.69831 H 785.91943 V 441.0647 h 7.78136 v 39.57965 h -7.78136 V 466.29209 H 526.54094 v 162.86605 z"
+       style="fill:#c0c0c0"
+       id="path116" />
+    <path
+       d="m 522.90964,298.23848 v 330.91965 h 3.6313 V 466.29209 h 259.37849 v 14.35227 h 7.78136 v -39.57965 h -7.78136 v 22.6336 H 526.54094 V 298.23848 l -3e-5,-0.0112 z"
+       style="fill:none;stroke:#000000"
+       id="path117" />
+    <path
+       d="m 522.90964,658.23218 v -4.90355 h 3.6313 v 4.90355 z"
+       style="fill:#c0c0c0"
+       id="path118" />
+    <path
+       d="m 526.54094,658.23218 v -4.90355 h -3.6313 v 4.90355 z"
+       style="fill:none;stroke:#000000"
+       id="path119" />
+    <path
+       d="m 38.909368,627.10676 v -2.59379 h 31.125419 31.125423 31.12542 31.12541 31.12542 31.12542 46.68813 v 2.59379 h -7.78135 -7.78136 -7.78135 -7.78136 -7.78135 -7.78136 -7.78135 -7.78136 -7.78135 -7.78136 -7.78135 -7.78136 -7.78135 -31.12542 -7.78135 -7.78136 -7.78135 -7.78136 -7.78135 -7.781358 -7.781355 -7.781355 -7.781355 -7.781355 -7.781354 -7.781355 z"
+       style="fill:#c0c0c0"
+       id="path120" />
+    <path
+       d="M 70.034787,624.51297 H 38.909368 v 2.59379 h 7.781355 7.781355 7.781354 7.781355 7.781355 7.781355 7.781355 7.781358 7.78135 7.78136 7.78135 7.78136 7.78135 31.12542 7.78135 7.78136 7.78135 7.78136 7.78135 7.78136 7.78135 7.78136 7.78135 7.78136 7.78135 7.78136 7.78135 v -2.59379 h -46.68813 -31.12542 -31.12542 -31.12541 -31.12542 z"
+       style="fill:none;stroke:#000000"
+       id="path121" />
+    <path
+       d="m 793.70079,354.23687 h -7.78136"
+       style="fill:none;stroke:#000000"
+       id="path122" />
+    <path
+       d="m 785.91943,291.98604 h 7.78136"
+       style="fill:none;stroke:#000000"
+       id="path123" />
+    <path
+       d="m 785.91943,354.23687 v -62.25084 h 7.78136 v 62.25084 z"
+       style="fill:#adadad"
+       id="path124" />
+    <path
+       d="m 785.91943,291.98604 h 7.78136 v 62.25083 h -7.78136 z"
+       style="fill:none;stroke:#000000"
+       id="path125" />
+    <path
+       style="fill:none;stroke:#00ffff"
+       d="m 787.216,291.986 h 2.594 v 62.251 z"
+       id="path126" />
+    <path
+       d="m 793.70079,441.06471 h -7.78136"
+       style="fill:none;stroke:#000000"
+       id="path127" />
+    <path
+       d="m 785.91943,378.81387 h 7.78136"
+       style="fill:none;stroke:#000000"
+       id="path128" />
+    <path
+       d="m 785.91943,441.0647 v -62.25084 h 7.78136 v 62.25084 z"
+       style="fill:#adadad"
+       id="path129" />
+    <path
+       d="m 785.91943,378.81387 h 7.78136 v 62.25084 h -7.78136 z"
+       style="fill:none;stroke:#000000"
+       id="path130" />
+    <path
+       style="fill:none;stroke:#00ffff"
+       d="m 787.216,378.814 h 2.594 v 62.251 z"
+       id="path131" />
+    <path
+       d="m 793.70079,542.8952 h -7.78136"
+       style="fill:none;stroke:#000000"
+       id="path132" />
+    <path
+       d="m 785.91943,480.64436 h 7.78136"
+       style="fill:none;stroke:#000000"
+       id="path133" />
+    <path
+       d="m 785.91943,542.89519 v -62.25084 h 7.78136 v 62.25084 z"
+       style="fill:#adadad"
+       id="path134" />
+    <path
+       d="m 785.91943,480.64436 h 7.78136 v 62.25084 h -7.78136 z"
+       style="fill:none;stroke:#000000"
+       id="path135" />
+    <path
+       style="fill:none;stroke:#00ffff"
+       d="m 787.216,480.644 h 2.594 v 62.251 z"
+       id="path136" />
+    <path
+       d="m 793.70079,629.36714 h -7.78136"
+       style="fill:none;stroke:#000000"
+       id="path137" />
+    <path
+       d="m 785.91943,567.1163 h 7.78136"
+       style="fill:none;stroke:#000000"
+       id="path138" />
+    <path
+       d="M 785.91943,629.36713 V 567.1163 h 7.78136 v 62.25083 z"
+       style="fill:#adadad"
+       id="path139" />
+    <path
+       d="m 785.91943,567.1163 h 7.78136 v 62.25084 h -7.78136 z"
+       style="fill:none;stroke:#000000"
+       id="path140" />
+    <path
+       style="fill:none;stroke:#00ffff"
+       d="m 787.216,567.116 h 2.594 v 62.251 z"
+       id="path141" />
+    <path
+       d="m 31.128013,79.818137 v -31.12542 h 41.500559 v 31.12542 z"
+       style="fill:#5b5b5b"
+       id="path142" />
+    <path
+       d="M 31.128013,79.818137 H 72.628572 V 48.692717 H 31.128013 Z"
+       style="fill:none;stroke:#000000"
+       id="path143" />
+    <path
+       d="M 31.128013,110.94356 V 79.818137 h 41.500559 v 31.125423 z"
+       style="fill:#5b5b5b"
+       id="path144" />
+    <path
+       d="M 31.128013,110.94356 H 72.628572 V 79.818137 H 31.128013 Z"
+       style="fill:none;stroke:#000000"
+       id="path145" />
+    <path
+       d="m 31.128013,142.06897 v -31.12541 h 41.500559 v 31.12541 z"
+       style="fill:#5b5b5b"
+       id="path146" />
+    <path
+       d="M 31.128013,142.06897 H 72.628572 V 110.94356 H 31.128013 Z"
+       style="fill:none;stroke:#000000"
+       id="path147" />
+    <path
+       d="m 7.783949,484.44859 v -31.12542 h 20.750279 v 31.12542 z"
+       style="fill:#5b5b5b"
+       id="path148" />
+    <path
+       d="M 7.783949,484.44859 H 28.534228 V 453.32317 H 7.783949 Z"
+       style="fill:none;stroke:#000000"
+       id="path149" />
+    <path
+       d="M 38.909368,1083.6129 H 272.35001 v -2.5938 H 38.909368 Z"
+       style="fill:none;stroke:#000000"
+       id="path150" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="m 38.9094,1081.02 v -31.13"
+       id="path151" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="M 38.9094,1049.89 H 7.78395"
+       id="path152" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="M 194.536,1047.3 V 891.673"
+       id="path153" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="M 101.16,1047.3 V 894.267"
+       id="path154" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="M 101.16,891.673 H 7.78395"
+       id="path155" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="M 194.536,891.673 H 101.16"
+       id="path156" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="M 147.848,891.673 V 824.234"
+       id="path157" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="M 145.255,781.005 H 7.78395"
+       id="path158" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="M 145.255,836.339 H 7.78395"
+       id="path159" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="m 145.255,725.671 v 67.438"
+       id="path160" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="M 101.16,781.005 V 725.671"
+       id="path161" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="M 54.4721,781.005 V 725.671"
+       id="path162" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="m 54.4721,836.339 v 55.334"
+       id="path163" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="m 101.16,836.339 v 55.334"
+       id="path164" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="M 53.8236,781.005 V 725.671"
+       id="path165" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="M 100.512,781.005 V 725.671"
+       id="path166" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="M 145.255,780.356 H 7.78395"
+       id="path167" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="M 145.255,836.987 H 7.78395"
+       id="path168" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="m 101.809,836.339 v 55.334"
+       id="path169" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="m 55.1205,836.339 v 55.334"
+       id="path170" />
+    <path
+       d="m 7.783949,781.00466 h 20.750279 v 55.33409 H 7.783949 Z"
+       style="fill:none;stroke:#000000"
+       id="path171" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="M 181.568,1047.3 V 891.673"
+       id="path172" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="M 103.754,1047.3 V 894.267"
+       id="path173" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="M 101.16,894.267 H 7.78395"
+       id="path174" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="M 181.568,894.267 H 103.754"
+       id="path175" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="M 785.919,987.643 H 692.543"
+       id="path176" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="M 785.919,852.766 H 692.543"
+       id="path177" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="m 785.919,850.172 h -95.97"
+       id="path178" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="m 785.919,990.237 h -95.97"
+       id="path179" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="m 689.949,990.237 v -2.594"
+       id="path180" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="m 689.949,850.172 v 2.594"
+       id="path181" />
+    <path
+       d="m 178.79219,1023.9559 a 23.344065,23.344065 0 0 0 -23.34406,23.344"
+       style="fill:none;stroke:#000000"
+       id="path182" />
+    <path
+       d="m 178.79219,1023.9559 h -1.29689 v 23.344 h 1.29689 z"
+       style="fill:none;stroke:#000000"
+       id="path183" />
+    <path
+       d="m 95.105197,1023.9559 a 23.344065,23.344065 0 0 0 -23.344064,23.344"
+       style="fill:none;stroke:#000000"
+       id="path184" />
+    <path
+       d="m 95.105197,1023.9559 h -1.296892 v 23.344 h 1.296892 z"
+       style="fill:none;stroke:#000000"
+       id="path185" />
+    <path
+       d="m 666.60532,920.20446 a 23.344065,23.344065 0 0 0 23.34407,23.34406"
+       style="fill:none;stroke:#000000"
+       id="path186" />
+    <path
+       d="m 666.60532,920.20446 v 1.29689 h 23.34407 v -1.29689 z"
+       style="fill:none;stroke:#000000"
+       id="path187" />
+    <path
+       d="m 689.94939,896.8604 a 23.344065,23.344065 0 0 0 -23.34407,23.34406"
+       style="fill:none;stroke:#000000"
+       id="path188" />
+    <path
+       d="m 666.60532,920.20446 v -1.29689 h 23.34407 v 1.29689 z"
+       style="fill:none;stroke:#000000"
+       id="path189" />
+    <path
+       d="m 666.60532,873.51633 a 23.344065,23.344065 0 0 0 23.34407,23.34407"
+       style="fill:none;stroke:#000000"
+       id="path190" />
+    <path
+       d="m 666.60532,873.51633 v 1.29689 h 23.34407 v -1.29689 z"
+       style="fill:none;stroke:#000000"
+       id="path191" />
+    <path
+       d="m 666.60532,966.89259 v -1.29689 h 23.34407 v 1.29689 z"
+       style="fill:none;stroke:#000000"
+       id="path192" />
+    <path
+       d="m 689.94939,943.54852 a 23.344065,23.344065 0 0 0 -23.34407,23.34407"
+       style="fill:none;stroke:#000000"
+       id="path193" />
+    <path
+       d="M 38.909368,1049.8937 H 71.761133"
+       style="fill:none;stroke:#000000"
+       id="path194" />
+    <path
+       d="m 178.79219,1049.8937 h 15.74427 v -2.5938 H 177.4953"
+       style="fill:none;stroke:#000000"
+       id="path195" />
+    <path
+       d="M 155.44813,1047.2999 H 103.75399"
+       style="fill:none;stroke:#000000"
+       id="path196" />
+    <path
+       d="m 155.44813,1049.8937 v -3.8907 h 0.0361"
+       style="fill:none;stroke:#000000"
+       id="path197" />
+    <path
+       d="m 178.79219,1046.003 v 3.8907"
+       style="fill:none;stroke:#000000"
+       id="path198" />
+    <path
+       d="m 71.761133,1049.8937 v -3.8907 h 23.344064 v 3.8907"
+       style="fill:none;stroke:#000000"
+       id="path199" />
+    <path
+       d="M 95.105197,1049.8937 H 155.44813"
+       style="fill:none;stroke:#000000"
+       id="path200" />
+    <path
+       d="M 71.761133,1047.2999 H 7.783949"
+       style="fill:none;stroke:#000000"
+       id="path201" />
+    <path
+       d="m 666.60532,920.20446 a 23.344065,23.344065 0 0 0 23.34407,23.34406"
+       style="fill:none;stroke:#000000"
+       id="path202" />
+    <path
+       d="m 666.60532,920.20446 v 1.29689 h 23.34407 v -1.29689 z"
+       style="fill:none;stroke:#000000"
+       id="path203" />
+    <path
+       d="m 689.94939,896.8604 a 23.344065,23.344065 0 0 0 -23.34407,23.34406"
+       style="fill:none;stroke:#000000"
+       id="path204" />
+    <path
+       d="m 666.60532,920.20446 v -1.29689 h 23.34407 v 1.29689 z"
+       style="fill:none;stroke:#000000"
+       id="path205" />
+    <path
+       d="m 666.60532,873.51633 a 23.344065,23.344065 0 0 0 23.34407,23.34407"
+       style="fill:none;stroke:#000000"
+       id="path206" />
+    <path
+       d="m 666.60532,873.51633 v 1.29689 h 23.34407 v -1.29689 z"
+       style="fill:none;stroke:#000000"
+       id="path207" />
+    <path
+       d="m 666.60532,966.89259 v -1.29689 h 23.34407 v 1.29689 z"
+       style="fill:none;stroke:#000000"
+       id="path208" />
+    <path
+       d="m 689.94939,943.54852 a 23.344065,23.344065 0 0 0 -23.34407,23.34407"
+       style="fill:none;stroke:#000000"
+       id="path209" />
+    <path
+       d="m 793.70079,1085.8733 h -7.78136"
+       style="fill:none;stroke:#000000"
+       id="path210" />
+    <path
+       d="m 785.91943,1023.6225 h 7.78136"
+       style="fill:none;stroke:#000000"
+       id="path211" />
+    <path
+       d="M 785.91943,1023.6225 V 990.23665"
+       style="fill:none;stroke:#000000"
+       id="path212" />
+    <path
+       d="M 785.91943,987.64287 V 852.76605"
+       style="fill:none;stroke:#000000"
+       id="path213" />
+    <path
+       d="M 793.70079,1023.6225 V 810.74302"
+       style="fill:none;stroke:#000000"
+       id="path214" />
+    <path
+       d="M 793.70079,748.49219 V 717.88923 H 0.002594 V 1122.5197 H 793.70079 v -36.6464"
+       style="fill:none;stroke:#000000"
+       id="path215" />
+    <path
+       d="M 785.91943,850.17227 V 810.74302"
+       style="fill:none;stroke:#000000"
+       id="path216" />
+    <path
+       d="m 793.70079,810.74302 h -7.78136"
+       style="fill:none;stroke:#000000"
+       id="path217" />
+    <path
+       d="m 785.91943,748.49219 h 7.78136"
+       style="fill:none;stroke:#000000"
+       id="path218" />
+    <path
+       d="M 692.54317,852.76605 V 987.64287"
+       style="fill:none;stroke:#000000"
+       id="path219" />
+    <path
+       d="m 692.54317,990.23665 h -2.59378 V 850.17227 h 2.59378"
+       style="fill:none;stroke:#000000"
+       id="path220" />
+    <path
+       d="M 7.783949,894.26661 V 1047.2999"
+       style="fill:none;stroke:#000000"
+       id="path221" />
+    <path
+       d="m 7.783949,1049.8937 v 64.8446 H 785.91943 v -28.865"
+       style="fill:none;stroke:#000000"
+       id="path222" />
+    <path
+       d="M 101.16021,1047.2999 H 93.808305"
+       style="fill:none;stroke:#000000"
+       id="path223" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="M 147.848,793.109 V 725.671"
+       id="path224" />
+    <path
+       style="fill:none;stroke:#000000"
+       d="m 145.255,824.234 v 67.439"
+       id="path225" />
+    <path
+       d="m 147.84834,824.23442 h -2.59379"
+       style="fill:none;stroke:#000000"
+       id="path226" />
+    <path
+       d="m 145.25455,793.109 h 2.59379"
+       style="fill:none;stroke:#000000"
+       id="path227" />
+    <path
+       d="m 785.91943,748.49219 v -22.8216 H 147.84834"
+       style="fill:none;stroke:#000000"
+       id="path228" />
+    <path
+       d="M 145.25455,725.67059 H 7.783949 v 166.00223"
+       style="fill:none;stroke:#000000"
+       id="path229" />
+    <path
+       d="m 785.91943,810.74302 v -62.25084 h 7.78136 v 62.25084 z"
+       style="fill:#adadad"
+       id="path230" />
+    <path
+       d="m 785.91943,748.49219 h 7.78136 v 62.25083 h -7.78136 z"
+       style="fill:none;stroke:#000000"
+       id="path231" />
+    <path
+       d="m 785.91943,1023.6224 v -33.38575 h -93.37626 -2.59378 v -2.59378 -20.75028 -1.29689 -22.04718 -22.04717 -1.29689 -1.29689 -22.04717 -22.04718 -1.29689 -20.75028 -2.59378 h 2.59378 93.37626 v -39.42925 h 1.29689 2.59379 3.89068 V 1023.6224 Z M 692.54317,987.64287 V 852.76605 h 93.37626 v 134.87682 z"
+       style="fill:#c0c0c0"
+       id="path232" />
+    <path
+       d="M 0.002594,1122.5197 V 717.88923 H 793.70079 v 30.60295 h -3.89068 -2.59379 -1.29689 V 725.67059 H 147.84834 V 793.109 h -2.59379 v -12.10433 -0.64845 -54.68563 H 101.16021 100.51176 54.472078 53.823631 7.783949 v 54.68563 0.64845 55.33408 0.64844 54.68563 h 46.688129 0.648446 46.039686 0.64844 43.4459 2.59379 33.7192 v 2.59379 h -77.81355 v 153.03329 h 51.69415 v 2.5938 H 95.105193 v -2.5938 h 6.055017 V 894.26661 H 7.783949 v 153.03329 h 63.977179 v 2.5938 H 38.909368 7.783949 v 33.7192 31.1254 h 31.125419 7.781355 7.781355 7.781354 7.781355 7.781355 7.781355 7.781355 7.781358 7.78135 7.78136 7.78135 7.78136 7.78135 31.12542 7.78135 7.78136 7.78135 7.78136 7.78135 7.78136 7.78135 7.78136 7.78135 7.78136 7.78135 7.78136 7.78135 513.56942 v -28.865 h 7.78136 v 36.6464 z"
+       style="fill:#c0c0c0"
+       id="path233" />
+    <path
+       d="m 789.81011,748.49219 h 3.89068 V 717.88923 H 0.002594 V 1122.5197 H 793.70079 v -36.6464 h -7.78136 v 28.865 h -513.56942 -7.78135 -7.78136 -7.78135 -7.78136 -7.78135 -7.78136 -7.78135 -7.78136 -7.78135 -7.78136 -7.78135 -7.78136 -7.78135 -31.12542 -7.78135 -7.78136 -7.78135 -7.78136 -7.78135 -7.781358 -7.781355 -7.781355 -7.781355 -7.781355 -7.781354 -7.781355 -7.781355 -31.125419 v -31.1254 -33.7192 h 31.125419 32.851765 v -2.5938 H 7.783949 V 894.26661 h 93.376261 v 153.03329 h -6.055013 v 2.5938 h 60.342933 v -2.5938 H 103.75399 V 894.26661 h 77.81355 v -2.59379 h -33.7192 -2.59379 -43.4459 -0.64844 H 55.120524 54.472078 7.783949 v -54.68562 -0.64845 -55.33409 -0.64845 -54.68562 h 46.039682 0.648447 46.039682 0.64845 44.09434 v 54.68562 0.64845 12.10434 h 2.59379 v -67.43841 h 638.07109 v 22.8216 h 1.29689 z"
+       style="fill:none;stroke:#000000"
+       id="path234" />
+    <path
+       d="m 38.909368,1083.6129 v -2.5938 H 272.35001 v 2.5938 h -7.78135 -7.78136 -7.78135 -7.78136 -7.78135 -7.78136 -7.78135 -7.78136 -7.78135 -7.78136 -7.78135 -7.78136 -7.78135 -31.12542 -7.78135 -7.78136 -7.78135 -7.78136 -7.78135 -7.781358 -7.781355 -7.781355 -7.781355 -7.781355 -7.781354 -7.781355 z"
+       style="fill:#c0c0c0"
+       id="path235" />
+    <path
+       d="m 233.44324,1083.6129 h 7.78135 7.78136 7.78135 7.78136 7.78135 v -2.5938 H 38.909368 v 2.5938 h 7.781355 7.781355 7.781354 7.781355 7.781355 7.781355 7.781355 7.781358 7.78135 7.78136 7.78135 7.78136 7.78135 31.12542 7.78135 7.78136 7.78135 7.78136 7.78135 7.78136 7.78135 z"
+       style="fill:none;stroke:#000000"
+       id="path236" />
+    <path
+       d="m 178.7922,1049.8937 v -2.5938 h 2.77534 12.96892 v 2.5938 z"
+       style="fill:#c0c0c0"
+       id="path237" />
+    <path
+       d="m 178.79219,1049.8937 h 15.74427 v -2.5938 h -12.96892 -2.77535 z"
+       style="fill:none;stroke:#000000"
+       id="path238" />
+    <path
+       d="m 145.25455,891.67282 v -54.68563 -0.64844 -12.10433 h 2.59379 v 67.4384 z"
+       style="fill:#c0c0c0"
+       id="path239" />
+    <path
+       d="m 145.25455,891.67282 h 2.59379 v -67.4384 h -2.59379 v 12.10433 0.64845 z"
+       style="fill:none;stroke:#000000"
+       id="path240" />
+    <path
+       d="m 181.56754,1047.2999 v -153.03329 -2.59379 h 12.96892 v 155.62708 z"
+       style="fill:#7f5f00"
+       id="path241" />
+    <path
+       d="M 194.53646,1047.2999 V 891.67282 h -12.96892 v 2.59379 153.03329 z"
+       style="fill:none;stroke:#000000"
+       id="path242" />
+    <path
+       style="fill:none;stroke:#00ffff"
+       d="m 787.216,748.492 h 2.594 v 62.251 z"
+       id="path243" />
+    <path
+       d="m 793.70079,1085.8733 h -7.78136"
+       style="fill:none;stroke:#000000"
+       id="path244" />
+    <path
+       d="m 785.91943,1023.6225 h 7.78136"
+       style="fill:none;stroke:#000000"
+       id="path245" />
+    <path
+       d="m 785.91943,1085.8733 v -62.2509 h 7.78136 v 62.2509 z"
+       style="fill:#adadad"
+       id="path246" />
+    <path
+       d="m 785.91943,1023.6225 h 7.78136 v 62.2508 h -7.78136 z"
+       style="fill:none;stroke:#000000"
+       id="path247" />
+    <path
+       style="fill:none;stroke:#00ffff"
+       d="m 787.216,1023.62 h 2.594 v 62.25 z"
+       id="path248" />
+    <path
+       d="m 7.783949,925.39203 v -31.12542 h 20.750279 v 31.12542 z"
+       style="fill:#5b5b5b"
+       id="path249" />
+    <path
+       d="M 7.783949,925.39203 H 28.534228 V 894.26661 H 7.783949 Z"
+       style="fill:none;stroke:#000000"
+       id="path250" />
+    <path
+       d="m 7.783949,1114.7383 v -31.1254 h 31.125419 v 31.1254 z"
+       style="fill:#c0c0c0"
+       id="path251" />
+    <path
+       d="m 7.783949,1114.7383 h 31.125419 v -31.1254 H 7.783949 Z"
+       style="fill:none;stroke:#000000"
+       id="path252" />
+    <path
+       d="m 46.690723,1114.7383 v -31.1254 h 7.781355 v 31.1254 z"
+       style="fill:#c0c0c0"
+       id="path253" />
+    <path
+       d="m 46.690723,1114.7383 h 7.781355 v -31.1254 h -7.781355 z"
+       style="fill:none;stroke:#000000"
+       id="path254" />
+    <path
+       d="m 62.253432,1114.7383 v -31.1254 h 7.781355 v 31.1254 z"
+       style="fill:#c0c0c0"
+       id="path255" />
+    <path
+       d="m 62.253432,1114.7383 h 7.781355 v -31.1254 h -7.781355 z"
+       style="fill:none;stroke:#000000"
+       id="path256" />
+    <path
+       d="m 54.472078,1114.7383 v -31.1254 h 7.781354 v 31.1254 z"
+       style="fill:#c0c0c0"
+       id="path257" />
+    <path
+       d="m 54.472078,1114.7383 h 7.781354 v -31.1254 h -7.781354 z"
+       style="fill:none;stroke:#000000"
+       id="path258" />
+    <path
+       d="m 38.909368,1114.7383 v -31.1254 h 7.781355 v 31.1254 z"
+       style="fill:#c0c0c0"
+       id="path259" />
+    <path
+       d="m 38.909368,1114.7383 h 7.781355 v -31.1254 h -7.781355 z"
+       style="fill:none;stroke:#000000"
+       id="path260" />
+    <path
+       d="m 70.034787,1114.7383 v -31.1254 h 7.781355 v 31.1254 z"
+       style="fill:#c0c0c0"
+       id="path261" />
+    <path
+       d="m 70.034787,1114.7383 h 7.781355 v -31.1254 h -7.781355 z"
+       style="fill:none;stroke:#000000"
+       id="path262" />
+    <path
+       d="m 85.597497,1114.7383 v -31.1254 h 7.781355 v 31.1254 z"
+       style="fill:#c0c0c0"
+       id="path263" />
+    <path
+       d="m 85.597497,1114.7383 h 7.781355 v -31.1254 h -7.781355 z"
+       style="fill:none;stroke:#000000"
+       id="path264" />
+    <path
+       d="m 77.816142,1114.7383 v -31.1254 h 7.781355 v 31.1254 z"
+       style="fill:#c0c0c0"
+       id="path265" />
+    <path
+       d="m 77.816142,1114.7383 h 7.781355 v -31.1254 h -7.781355 z"
+       style="fill:none;stroke:#000000"
+       id="path266" />
+    <path
+       d="m 101.16021,1114.7383 v -31.1254 h 7.78135 v 31.1254 z"
+       style="fill:#c0c0c0"
+       id="path267" />
+    <path
+       d="m 101.16021,1114.7383 h 7.78135 v -31.1254 h -7.78135 z"
+       style="fill:none;stroke:#000000"
+       id="path268" />
+    <path
+       d="m 93.378852,1114.7383 v -31.1254 h 7.781358 v 31.1254 z"
+       style="fill:#c0c0c0"
+       id="path269" />
+    <path
+       d="m 93.378852,1114.7383 h 7.781358 v -31.1254 h -7.781358 z"
+       style="fill:none;stroke:#000000"
+       id="path270" />
+    <path
+       d="m 116.72292,1114.7383 v -31.1254 h 7.78135 v 31.1254 z"
+       style="fill:#c0c0c0"
+       id="path271" />
+    <path
+       d="m 116.72292,1114.7383 h 7.78135 v -31.1254 h -7.78135 z"
+       style="fill:none;stroke:#000000"
+       id="path272" />
+    <path
+       d="m 108.94156,1114.7383 v -31.1254 h 7.78136 v 31.1254 z"
+       style="fill:#c0c0c0"
+       id="path273" />
+    <path
+       d="m 108.94156,1114.7383 h 7.78136 v -31.1254 h -7.78136 z"
+       style="fill:none;stroke:#000000"
+       id="path274" />
+    <path
+       d="m 132.28563,1114.7383 v -31.1254 h 7.78135 v 31.1254 z"
+       style="fill:#c0c0c0"
+       id="path275" />
+    <path
+       d="m 132.28563,1114.7383 h 7.78135 v -31.1254 h -7.78135 z"
+       style="fill:none;stroke:#000000"
+       id="path276" />
+    <path
+       d="m 124.50427,1114.7383 v -31.1254 h 7.78136 v 31.1254 z"
+       style="fill:#c0c0c0"
+       id="path277" />
+    <path
+       d="m 124.50427,1114.7383 h 7.78136 v -31.1254 h -7.78136 z"
+       style="fill:none;stroke:#000000"
+       id="path278" />
+    <path
+       d="m 171.1924,1114.7383 v -31.1254 h 7.78135 v 31.1254 z"
+       style="fill:#c0c0c0"
+       id="path279" />
+    <path
+       d="m 171.1924,1114.7383 h 7.78135 v -31.1254 h -7.78135 z"
+       style="fill:none;stroke:#000000"
+       id="path280" />
+    <path
+       d="m 140.06698,1114.7383 v -31.1254 h 31.12542 v 31.1254 z"
+       style="fill:#c0c0c0"
+       id="path281" />
+    <path
+       d="m 140.06698,1114.7383 h 31.12542 v -31.1254 h -31.12542 z"
+       style="fill:none;stroke:#000000"
+       id="path282" />
+    <path
+       d="m 186.75511,1114.7383 v -31.1254 h 7.78135 v 31.1254 z"
+       style="fill:#c0c0c0"
+       id="path283" />
+    <path
+       d="m 186.75511,1114.7383 h 7.78135 v -31.1254 h -7.78135 z"
+       style="fill:none;stroke:#000000"
+       id="path284" />
+    <path
+       d="m 178.97375,1114.7383 v -31.1254 h 7.78136 v 31.1254 z"
+       style="fill:#c0c0c0"
+       id="path285" />
+    <path
+       d="m 178.97375,1114.7383 h 7.78136 v -31.1254 h -7.78136 z"
+       style="fill:none;stroke:#000000"
+       id="path286" />
+    <path
+       d="m 202.31782,1114.7383 v -31.1254 h 7.78135 v 31.1254 z"
+       style="fill:#c0c0c0"
+       id="path287" />
+    <path
+       d="m 202.31782,1114.7383 h 7.78135 v -31.1254 h -7.78135 z"
+       style="fill:none;stroke:#000000"
+       id="path288" />
+    <path
+       d="m 194.53646,1114.7383 v -31.1254 h 7.78136 v 31.1254 z"
+       style="fill:#c0c0c0"
+       id="path289" />
+    <path
+       d="m 194.53646,1114.7383 h 7.78136 v -31.1254 h -7.78136 z"
+       style="fill:none;stroke:#000000"
+       id="path290" />
+    <path
+       d="m 217.88053,1114.7383 v -31.1254 h 7.78135 v 31.1254 z"
+       style="fill:#c0c0c0"
+       id="path291" />
+    <path
+       d="m 217.88053,1114.7383 h 7.78135 v -31.1254 h -7.78135 z"
+       style="fill:none;stroke:#000000"
+       id="path292" />
+    <path
+       d="m 210.09917,1114.7383 v -31.1254 h 7.78136 v 31.1254 z"
+       style="fill:#c0c0c0"
+       id="path293" />
+    <path
+       d="m 210.09917,1114.7383 h 7.78136 v -31.1254 h -7.78136 z"
+       style="fill:none;stroke:#000000"
+       id="path294" />
+    <path
+       d="m 233.44324,1114.7383 v -31.1254 h 7.78135 v 31.1254 z"
+       style="fill:#c0c0c0"
+       id="path295" />
+    <path
+       d="m 233.44324,1114.7383 h 7.78135 v -31.1254 h -7.78135 z"
+       style="fill:none;stroke:#000000"
+       id="path296" />
+    <path
+       d="m 225.66188,1114.7383 v -31.1254 h 7.78136 v 31.1254 z"
+       style="fill:#c0c0c0"
+       id="path297" />
+    <path
+       d="m 225.66188,1114.7383 h 7.78136 v -31.1254 h -7.78136 z"
+       style="fill:none;stroke:#000000"
+       id="path298" />
+    <path
+       d="m 249.00595,1114.7383 v -31.1254 h 7.78135 v 31.1254 z"
+       style="fill:#c0c0c0"
+       id="path299" />
+    <path
+       d="m 249.00595,1114.7383 h 7.78135 v -31.1254 h -7.78135 z"
+       style="fill:none;stroke:#000000"
+       id="path300" />
+    <path
+       d="m 241.22459,1114.7383 v -31.1254 h 7.78136 v 31.1254 z"
+       style="fill:#c0c0c0"
+       id="path301" />
+    <path
+       d="m 241.22459,1114.7383 h 7.78136 v -31.1254 h -7.78136 z"
+       style="fill:none;stroke:#000000"
+       id="path302" />
+    <path
+       d="m 264.56866,1114.7383 v -31.1254 h 7.78135 v 31.1254 z"
+       style="fill:#c0c0c0"
+       id="path303" />
+    <path
+       d="m 264.56866,1114.7383 h 7.78135 v -31.1254 h -7.78135 z"
+       style="fill:none;stroke:#000000"
+       id="path304" />
+    <path
+       d="m 256.7873,1114.7383 v -31.1254 h 7.78136 v 31.1254 z"
+       style="fill:#c0c0c0"
+       id="path305" />
+    <path
+       d="m 256.7873,1114.7383 h 7.78136 v -31.1254 h -7.78136 z"
+       style="fill:none;stroke:#000000"
+       id="path306" />
+    <path
+       style="fill:none;stroke:#d6d6d6"
+       d="m 692.543,852.766 h 93.376 v 134.877 z"
+       id="path307" />
+    <path
+       style="fill:none;stroke:#d6d6d6"
+       d="M 466.884,725.671 V 1114.74"
+       id="path308" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Mobles"
+     id="g561">
+    <path
+       d="M 267.16244,-154.9194 H 41.56932 V 4.598373"
+       style="fill:none;stroke:#000000"
+       id="path309" />
+    <path
+       d="m 59.686932,349.57177 v -31.12542 h 15.56271 v 31.12542 z"
+       style="fill:#7f5f00"
+       id="path310" />
+    <path
+       d="m 59.686934,318.44635 h 15.56271 v 31.12542 h -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path311" />
+    <path
+       d="m 59.686932,380.69719 v -31.12542 h 15.56271 v 31.12542 z"
+       style="fill:#7f5f00"
+       id="path312" />
+    <path
+       d="m 59.686934,349.57177 h 15.56271 v 31.12542 h -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path313" />
+    <path
+       d="m 75.249642,380.69719 v -31.12542 h 15.56271 v 31.12542 z"
+       style="fill:#7f5f00"
+       id="path314" />
+    <path
+       d="m 75.249644,349.57177 h 15.56271 v 31.12542 h -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path315" />
+    <path
+       d="m 75.249642,349.57177 v -31.12542 h 15.56271 v 31.12542 z"
+       style="fill:#7f5f00"
+       id="path316" />
+    <path
+       d="m 75.249644,318.44635 h 15.56271 v 31.12542 h -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path317" />
+    <path
+       d="m 163.43833,349.57177 v -31.12542 h 15.56271 v 31.12542 z"
+       style="fill:#7f5f00"
+       id="path318" />
+    <path
+       d="m 163.43833,318.44635 h 15.56271 v 31.12542 h -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path319" />
+    <path
+       d="m 179.00104,349.57177 v -31.12542 h 15.56271 v 31.12542 z"
+       style="fill:#7f5f00"
+       id="path320" />
+    <path
+       d="m 179.00104,318.44635 h 15.56271 v 31.12542 h -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path321" />
+    <path
+       d="m 179.00104,380.69719 v -31.12542 h 15.56271 v 31.12542 z"
+       style="fill:#7f5f00"
+       id="path322" />
+    <path
+       d="m 179.00104,349.57177 h 15.56271 v 31.12542 h -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path323" />
+    <path
+       d="m 163.43833,380.69719 v -31.12542 h 15.56271 v 31.12542 z"
+       style="fill:#7f5f00"
+       id="path324" />
+    <path
+       d="m 163.43833,349.57177 h 15.56271 v 31.12542 h -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path325" />
+    <path
+       d="m 267.18973,349.57177 v -31.12542 h 15.56271 v 31.12542 z"
+       style="fill:#7f5f00"
+       id="path326" />
+    <path
+       d="m 267.18973,318.44635 h 15.56271 v 31.12542 h -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path327" />
+    <path
+       d="m 282.75244,349.57177 v -31.12542 h 15.56271 v 31.12542 z"
+       style="fill:#7f5f00"
+       id="path328" />
+    <path
+       d="m 282.75244,318.44635 h 15.56271 v 31.12542 h -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path329" />
+    <path
+       d="m 282.75244,380.69719 v -31.12542 h 15.56271 v 31.12542 z"
+       style="fill:#7f5f00"
+       id="path330" />
+    <path
+       d="m 282.75244,349.57177 h 15.56271 v 31.12542 h -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path331" />
+    <path
+       d="m 267.18973,380.69719 v -31.12542 h 15.56271 v 31.12542 z"
+       style="fill:#7f5f00"
+       id="path332" />
+    <path
+       d="m 267.18973,349.57177 h 15.56271 v 31.12542 h -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path333" />
+    <path
+       d="m 282.75244,442.94803 v -31.12542 h 15.56271 v 31.12542 z"
+       style="fill:#7f5f00"
+       id="path334" />
+    <path
+       d="m 282.75244,411.82261 h 15.56271 v 31.12542 h -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path335" />
+    <path
+       d="m 267.18973,442.94803 v -31.12542 h 15.56271 v 31.12542 z"
+       style="fill:#7f5f00"
+       id="path336" />
+    <path
+       d="m 267.18973,411.82261 h 15.56271 v 31.12542 h -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path337" />
+    <path
+       d="m 267.18973,474.07345 v -31.12542 h 15.56271 v 31.12542 z"
+       style="fill:#7f5f00"
+       id="path338" />
+    <path
+       d="m 267.18973,442.94803 h 15.56271 v 31.12542 h -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path339" />
+    <path
+       d="m 282.75244,474.07345 v -31.12542 h 15.56271 v 31.12542 z"
+       style="fill:#7f5f00"
+       id="path340" />
+    <path
+       d="m 282.75244,442.94803 h 15.56271 v 31.12542 h -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path341" />
+    <path
+       d="m 370.94113,349.57177 v -31.12542 h 15.56271 v 31.12542 z"
+       style="fill:#7f5f00"
+       id="path342" />
+    <path
+       d="m 370.94113,318.44635 h 15.56271 v 31.12542 h -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path343" />
+    <path
+       d="m 386.50384,349.57177 v -31.12542 h 15.56271 v 31.12542 z"
+       style="fill:#7f5f00"
+       id="path344" />
+    <path
+       d="m 386.50384,318.44635 h 15.56271 v 31.12542 h -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path345" />
+    <path
+       d="m 386.50384,380.69719 v -31.12542 h 15.56271 v 31.12542 z"
+       style="fill:#7f5f00"
+       id="path346" />
+    <path
+       d="m 386.50384,349.57177 h 15.56271 v 31.12542 h -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path347" />
+    <path
+       d="m 370.94113,380.69719 v -31.12542 h 15.56271 v 31.12542 z"
+       style="fill:#7f5f00"
+       id="path348" />
+    <path
+       d="m 370.94113,349.57177 h 15.56271 v 31.12542 h -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path349" />
+    <path
+       d="m 370.94113,442.94803 v -31.12542 h 15.56271 v 31.12542 z"
+       style="fill:#7f5f00"
+       id="path350" />
+    <path
+       d="m 370.94113,411.82261 h 15.56271 v 31.12542 h -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path351" />
+    <path
+       d="m 386.50384,442.94803 v -31.12542 h 15.56271 v 31.12542 z"
+       style="fill:#7f5f00"
+       id="path352" />
+    <path
+       d="m 386.50384,411.82261 h 15.56271 v 31.12542 h -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path353" />
+    <path
+       d="m 386.50384,474.07345 v -31.12542 h 15.56271 v 31.12542 z"
+       style="fill:#7f5f00"
+       id="path354" />
+    <path
+       d="m 386.50384,442.94803 h 15.56271 v 31.12542 h -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path355" />
+    <path
+       d="m 370.94113,474.07345 v -31.12542 h 15.56271 v 31.12542 z"
+       style="fill:#7f5f00"
+       id="path356" />
+    <path
+       d="m 370.94113,442.94803 h 15.56271 v 31.12542 h -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path357" />
+    <path
+       d="m 370.94113,541.51186 v -31.12542 h 15.56271 v 31.12542 z"
+       style="fill:#7f5f00"
+       id="path358" />
+    <path
+       d="m 370.94113,510.38644 h 15.56271 v 31.12542 h -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path359" />
+    <path
+       d="m 386.50384,541.51186 v -31.12542 h 15.56271 v 31.12542 z"
+       style="fill:#7f5f00"
+       id="path360" />
+    <path
+       d="m 386.50384,510.38644 h 15.56271 v 31.12542 h -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path361" />
+    <path
+       d="m 386.50384,572.63728 v -31.12542 h 15.56271 v 31.12542 z"
+       style="fill:#7f5f00"
+       id="path362" />
+    <path
+       d="m 386.50384,541.51186 h 15.56271 v 31.12542 h -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path363" />
+    <path
+       d="m 370.94113,572.63728 v -31.12542 h 15.56271 v 31.12542 z"
+       style="fill:#7f5f00"
+       id="path364" />
+    <path
+       d="m 370.94113,541.51186 h 15.56271 v 31.12542 h -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path365" />
+    <path
+       d="m 267.18973,541.51186 v -31.12542 h 15.56271 v 31.12542 z"
+       style="fill:#7f5f00"
+       id="path366" />
+    <path
+       d="m 267.18973,510.38644 h 15.56271 v 31.12542 h -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path367" />
+    <path
+       d="m 282.75244,541.51186 v -31.12542 h 15.56271 v 31.12542 z"
+       style="fill:#7f5f00"
+       id="path368" />
+    <path
+       d="m 282.75244,510.38644 h 15.56271 v 31.12542 h -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path369" />
+    <path
+       d="m 282.75244,572.63728 v -31.12542 h 15.56271 v 31.12542 z"
+       style="fill:#7f5f00"
+       id="path370" />
+    <path
+       d="m 282.75244,541.51186 h 15.56271 v 31.12542 h -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path371" />
+    <path
+       d="m 267.18973,572.63728 v -31.12542 h 15.56271 v 31.12542 z"
+       style="fill:#7f5f00"
+       id="path372" />
+    <path
+       d="m 267.18973,541.51186 h 15.56271 v 31.12542 h -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path373" />
+    <path
+       d="m 179.00104,541.51186 v -31.12542 h 15.56271 v 31.12542 z"
+       style="fill:#7f5f00"
+       id="path374" />
+    <path
+       d="m 179.00104,510.38644 h 15.56271 v 31.12542 h -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path375" />
+    <path
+       d="m 163.43833,541.51186 v -31.12542 h 15.56271 v 31.12542 z"
+       style="fill:#7f5f00"
+       id="path376" />
+    <path
+       d="m 163.43833,510.38644 h 15.56271 v 31.12542 h -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path377" />
+    <path
+       d="m 163.43833,572.63728 v -31.12542 h 15.56271 v 31.12542 z"
+       style="fill:#7f5f00"
+       id="path378" />
+    <path
+       d="m 163.43833,541.51186 h 15.56271 v 31.12542 h -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path379" />
+    <path
+       d="m 179.00104,572.63728 v -31.12542 h 15.56271 v 31.12542 z"
+       style="fill:#7f5f00"
+       id="path380" />
+    <path
+       d="m 179.00104,541.51186 h 15.56271 v 31.12542 h -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path381" />
+    <path
+       d="m 75.249642,541.51186 v -31.12542 h 15.56271 v 31.12542 z"
+       style="fill:#7f5f00"
+       id="path382" />
+    <path
+       d="m 75.249644,510.38644 h 15.56271 v 31.12542 h -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path383" />
+    <path
+       d="m 59.686932,541.51186 v -31.12542 h 15.56271 v 31.12542 z"
+       style="fill:#7f5f00"
+       id="path384" />
+    <path
+       d="m 59.686934,510.38644 h 15.56271 v 31.12542 h -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path385" />
+    <path
+       d="m 59.686932,572.63728 v -31.12542 h 15.56271 v 31.12542 z"
+       style="fill:#7f5f00"
+       id="path386" />
+    <path
+       d="m 59.686934,541.51186 h 15.56271 v 31.12542 h -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path387" />
+    <path
+       d="m 75.249642,572.63728 v -31.12542 h 15.56271 v 31.12542 z"
+       style="fill:#7f5f00"
+       id="path388" />
+    <path
+       d="m 75.249644,541.51186 h 15.56271 v 31.12542 h -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path389" />
+    <path
+       d="m 38.909368,624.51297 v -10.37513 h 31.125419 v 10.37513 z"
+       style="fill:#7f5f00"
+       id="path390" />
+    <path
+       d="m 38.909368,614.13784 h 31.125419 v 10.37513 H 38.909368 Z"
+       style="fill:none;stroke:#000000"
+       id="path391" />
+    <path
+       d="m 70.034787,624.51297 v -10.37513 h 31.125423 v 10.37513 z"
+       style="fill:#7f5f00"
+       id="path392" />
+    <path
+       d="m 70.034787,614.13784 h 31.125423 v 10.37513 H 70.034787 Z"
+       style="fill:none;stroke:#000000"
+       id="path393" />
+    <path
+       d="m 101.16021,624.51297 v -10.37513 h 31.12542 v 10.37513 z"
+       style="fill:#7f5f00"
+       id="path394" />
+    <path
+       d="m 101.16021,614.13784 h 31.12542 v 10.37513 h -31.12542 z"
+       style="fill:none;stroke:#000000"
+       id="path395" />
+    <path
+       d="m 132.28563,624.51297 v -10.37513 h 31.12541 v 10.37513 z"
+       style="fill:#7f5f00"
+       id="path396" />
+    <path
+       d="m 132.28563,614.13784 h 31.12541 v 10.37513 h -31.12541 z"
+       style="fill:none;stroke:#000000"
+       id="path397" />
+    <path
+       d="m 163.41104,624.51297 v -10.37513 h 31.12542 v 10.37513 z"
+       style="fill:#7f5f00"
+       id="path398" />
+    <path
+       d="m 163.41104,614.13784 h 31.12542 v 10.37513 h -31.12542 z"
+       style="fill:none;stroke:#000000"
+       id="path399" />
+    <path
+       d="m 194.53646,624.51297 v -10.37513 h 31.12542 v 10.37513 z"
+       style="fill:#7f5f00"
+       id="path400" />
+    <path
+       d="m 194.53646,614.13784 h 31.12542 v 10.37513 h -31.12542 z"
+       style="fill:none;stroke:#000000"
+       id="path401" />
+    <path
+       d="m 163.41104,453.32317 v -10.37514 h 31.12542 v 10.37514 z"
+       style="fill:#7f5f00"
+       id="path402" />
+    <path
+       d="m 163.41104,442.94803 h 31.12542 v 10.37514 h -31.12542 z"
+       style="fill:none;stroke:#000000"
+       id="path403" />
+    <path
+       d="m 163.41104,442.94803 v -10.37514 h 31.12542 v 10.37514 z"
+       style="fill:#7f5f00"
+       id="path404" />
+    <path
+       d="m 163.41104,432.57289 h 31.12542 v 10.37514 h -31.12542 z"
+       style="fill:none;stroke:#000000"
+       id="path405" />
+    <path
+       d="m 132.28563,442.94803 v -10.37514 h 31.12541 v 10.37514 z"
+       style="fill:#7f5f00"
+       id="path406" />
+    <path
+       d="m 132.28563,432.57289 h 31.12541 v 10.37514 h -31.12541 z"
+       style="fill:none;stroke:#000000"
+       id="path407" />
+    <path
+       d="m 132.28563,453.32317 v -10.37514 h 31.12541 v 10.37514 z"
+       style="fill:#7f5f00"
+       id="path408" />
+    <path
+       d="m 132.28563,442.94803 h 31.12541 v 10.37514 h -31.12541 z"
+       style="fill:none;stroke:#000000"
+       id="path409" />
+    <path
+       d="m 101.16021,453.32317 v -10.37514 h 31.12542 v 10.37514 z"
+       style="fill:#7f5f00"
+       id="path410" />
+    <path
+       d="m 101.16021,442.94803 h 31.12542 v 10.37514 h -31.12542 z"
+       style="fill:none;stroke:#000000"
+       id="path411" />
+    <path
+       d="m 101.16021,442.94803 v -10.37514 h 31.12542 v 10.37514 z"
+       style="fill:#7f5f00"
+       id="path412" />
+    <path
+       d="m 101.16021,432.57289 h 31.12542 v 10.37514 h -31.12542 z"
+       style="fill:none;stroke:#000000"
+       id="path413" />
+    <path
+       d="m 70.034787,442.94803 v -10.37514 h 31.125423 v 10.37514 z"
+       style="fill:#7f5f00"
+       id="path414" />
+    <path
+       d="m 70.034787,432.57289 h 31.125423 v 10.37514 H 70.034787 Z"
+       style="fill:none;stroke:#000000"
+       id="path415" />
+    <path
+       d="m 70.034787,453.32317 v -10.37514 h 31.125423 v 10.37514 z"
+       style="fill:#7f5f00"
+       id="path416" />
+    <path
+       d="m 70.034787,442.94803 h 31.125423 v 10.37514 H 70.034787 Z"
+       style="fill:none;stroke:#000000"
+       id="path417" />
+    <path
+       d="m 38.909368,453.32317 v -10.37514 h 31.125419 v 10.37514 z"
+       style="fill:#7f5f00"
+       id="path418" />
+    <path
+       d="m 38.909368,442.94803 h 31.125419 v 10.37514 H 38.909368 Z"
+       style="fill:none;stroke:#000000"
+       id="path419" />
+    <path
+       d="m 38.909368,442.94803 v -10.37514 h 31.125419 v 10.37514 z"
+       style="fill:#7f5f00"
+       id="path420" />
+    <path
+       d="m 38.909368,432.57289 h 31.125419 v 10.37514 H 38.909368 Z"
+       style="fill:none;stroke:#000000"
+       id="path421" />
+    <path
+       d="m 7.783949,442.94803 v -10.37514 h 31.125419 v 10.37514 z"
+       style="fill:#7f5f00"
+       id="path422" />
+    <path
+       d="m 7.783949,432.57289 h 31.125419 v 10.37514 H 7.783949 Z"
+       style="fill:none;stroke:#000000"
+       id="path423" />
+    <path
+       d="m 7.783949,453.32317 v -10.37514 h 31.125419 v 10.37514 z"
+       style="fill:#7f5f00"
+       id="path424" />
+    <path
+       d="m 7.783949,442.94803 h 31.125419 v 10.37514 H 7.783949 Z"
+       style="fill:none;stroke:#000000"
+       id="path425" />
+    <path
+       d="m 7.783949,279.53958 v -10.37514 h 31.125419 v 10.37514 z"
+       style="fill:#7f5f00"
+       id="path426" />
+    <path
+       d="m 7.783949,269.16444 h 31.125419 v 10.37514 H 7.783949 Z"
+       style="fill:none;stroke:#000000"
+       id="path427" />
+    <path
+       d="m 38.909368,279.53958 v -10.37514 h 31.125419 v 10.37514 z"
+       style="fill:#7f5f00"
+       id="path428" />
+    <path
+       d="m 38.909368,269.16444 h 31.125419 v 10.37514 H 38.909368 Z"
+       style="fill:none;stroke:#000000"
+       id="path429" />
+    <path
+       d="m 70.034787,279.53958 v -10.37514 h 31.125423 v 10.37514 z"
+       style="fill:#7f5f00"
+       id="path430" />
+    <path
+       d="m 70.034787,269.16444 h 31.125423 v 10.37514 H 70.034787 Z"
+       style="fill:none;stroke:#000000"
+       id="path431" />
+    <path
+       d="m 101.16021,279.53958 v -10.37514 h 31.12542 v 10.37514 z"
+       style="fill:#7f5f00"
+       id="path432" />
+    <path
+       d="m 101.16021,269.16444 h 31.12542 v 10.37514 h -31.12542 z"
+       style="fill:none;stroke:#000000"
+       id="path433" />
+    <path
+       d="m 132.28563,279.53958 v -10.37514 h 31.12541 v 10.37514 z"
+       style="fill:#7f5f00"
+       id="path434" />
+    <path
+       d="m 132.28563,269.16444 h 31.12541 v 10.37514 h -31.12541 z"
+       style="fill:none;stroke:#000000"
+       id="path435" />
+    <path
+       d="m 163.41104,279.53958 v -10.37514 h 31.12542 v 10.37514 z"
+       style="fill:#7f5f00"
+       id="path436" />
+    <path
+       d="m 163.41104,269.16444 h 31.12542 v 10.37514 h -31.12542 z"
+       style="fill:none;stroke:#000000"
+       id="path437" />
+    <path
+       d="m 194.53646,279.53958 v -10.37514 h 31.12542 v 10.37514 z"
+       style="fill:#7f5f00"
+       id="path438" />
+    <path
+       d="m 194.53646,269.16444 h 31.12542 v 10.37514 h -31.12542 z"
+       style="fill:none;stroke:#000000"
+       id="path439" />
+    <path
+       d="m 225.66188,279.53958 v -10.37514 h 31.12542 v 10.37514 z"
+       style="fill:#7f5f00"
+       id="path440" />
+    <path
+       d="m 225.66188,269.16444 h 31.12542 v 10.37514 h -31.12542 z"
+       style="fill:none;stroke:#000000"
+       id="path441" />
+    <path
+       d="m 256.7873,279.53958 v -10.37514 h 31.12542 v 10.37514 z"
+       style="fill:#7f5f00"
+       id="path442" />
+    <path
+       d="m 256.7873,269.16444 h 31.12542 v 10.37514 H 256.7873 Z"
+       style="fill:none;stroke:#000000"
+       id="path443" />
+    <path
+       d="m 287.91272,279.53958 v -10.37514 h 31.12542 v 10.37514 z"
+       style="fill:#7f5f00"
+       id="path444" />
+    <path
+       d="m 287.91272,269.16444 h 31.12542 v 10.37514 h -31.12542 z"
+       style="fill:none;stroke:#000000"
+       id="path445" />
+    <path
+       d="m 319.03814,279.53958 v -10.37514 h 31.12542 v 10.37514 z"
+       style="fill:#7f5f00"
+       id="path446" />
+    <path
+       d="m 319.03814,269.16444 h 31.12542 v 10.37514 h -31.12542 z"
+       style="fill:none;stroke:#000000"
+       id="path447" />
+    <path
+       d="m 350.16356,279.53958 v -10.37514 h 31.12542 v 10.37514 z"
+       style="fill:#7f5f00"
+       id="path448" />
+    <path
+       d="m 350.16356,269.16444 h 31.12542 v 10.37514 h -31.12542 z"
+       style="fill:none;stroke:#000000"
+       id="path449" />
+    <path
+       d="m 717.65237,313.71503 v -23.34406 h 46.68812 v 23.34406 z"
+       style="fill:#7f5f00"
+       id="path450" />
+    <path
+       d="m 717.65236,290.37096 h 46.68813 v 23.34407 h -46.68813 z"
+       style="fill:none;stroke:#000000"
+       id="path451" />
+    <path
+       d="m 718.48102,367.38776 v -15.56271 h 31.12542 v 15.56271 z"
+       style="fill:#7f5f00"
+       id="path452" />
+    <path
+       d="m 749.60644,351.82504 v 15.56271 h -31.12542 v -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path453" />
+    <path
+       d="m 687.3556,367.38776 v -15.56271 h 31.12542 v 15.56271 z"
+       style="fill:#7f5f00"
+       id="path454" />
+    <path
+       d="m 718.48102,351.82504 v 15.56271 H 687.3556 v -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path455" />
+    <path
+       d="m 656.23018,367.38776 v -15.56271 h 31.12542 v 15.56271 z"
+       style="fill:#7f5f00"
+       id="path456" />
+    <path
+       d="m 687.3556,351.82504 v 15.56271 h -31.12542 v -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path457" />
+    <path
+       d="m 625.10477,367.38776 v -15.56271 h 31.12541 v 15.56271 z"
+       style="fill:#7f5f00"
+       id="path458" />
+    <path
+       d="m 656.23018,351.82504 v 15.56271 h -31.12541 v -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path459" />
+    <path
+       d="m 593.97935,367.38776 v -15.56271 h 31.12542 v 15.56271 z"
+       style="fill:#7f5f00"
+       id="path460" />
+    <path
+       d="m 625.10477,351.82504 v 15.56271 h -31.12542 v -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path461" />
+    <path
+       d="m 562.85393,367.38776 v -15.56271 h 31.12542 v 15.56271 z"
+       style="fill:#7f5f00"
+       id="path462" />
+    <path
+       d="m 593.97935,351.82504 v 15.56271 h -31.12542 v -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path463" />
+    <path
+       d="m 562.85393,424.75459 v -15.5627 h 31.12542 v 15.5627 z"
+       style="fill:#7f5f00"
+       id="path464" />
+    <path
+       d="M 593.97935,409.19189 V 424.7546 H 562.85393 V 409.19189 Z"
+       style="fill:none;stroke:#000000"
+       id="path465" />
+    <path
+       d="m 593.97935,424.75459 v -15.5627 h 31.12542 v 15.5627 z"
+       style="fill:#7f5f00"
+       id="path466" />
+    <path
+       d="M 625.10477,409.19189 V 424.7546 H 593.97935 V 409.19189 Z"
+       style="fill:none;stroke:#000000"
+       id="path467" />
+    <path
+       d="m 625.10477,424.75459 v -15.5627 h 31.12541 v 15.5627 z"
+       style="fill:#7f5f00"
+       id="path468" />
+    <path
+       d="M 656.23018,409.19189 V 424.7546 H 625.10477 V 409.19189 Z"
+       style="fill:none;stroke:#000000"
+       id="path469" />
+    <path
+       d="m 656.23018,424.75459 v -15.5627 h 31.12542 v 15.5627 z"
+       style="fill:#7f5f00"
+       id="path470" />
+    <path
+       d="M 687.3556,409.19189 V 424.7546 H 656.23018 V 409.19189 Z"
+       style="fill:none;stroke:#000000"
+       id="path471" />
+    <path
+       d="m 687.3556,424.75459 v -15.5627 h 31.12542 v 15.5627 z"
+       style="fill:#7f5f00"
+       id="path472" />
+    <path
+       d="M 718.48102,409.19189 V 424.7546 H 687.3556 v -15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path473" />
+    <path
+       d="m 718.48102,424.75459 v -15.5627 h 31.12542 v 15.5627 z"
+       style="fill:#7f5f00"
+       id="path474" />
+    <path
+       d="M 749.60644,409.19189 V 424.7546 H 718.48102 V 409.19189 Z"
+       style="fill:none;stroke:#000000"
+       id="path475" />
+    <path
+       d="M 562.85393,521.92671 V 506.364 h 31.12542 v 15.56271 z"
+       style="fill:#7f5f00"
+       id="path476" />
+    <path
+       d="M 593.97935,521.92671 V 506.364 h -31.12542 v 15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path477" />
+    <path
+       d="M 593.97935,521.92671 V 506.364 h 31.12542 v 15.56271 z"
+       style="fill:#7f5f00"
+       id="path478" />
+    <path
+       d="M 625.10477,521.92671 V 506.364 h -31.12542 v 15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path479" />
+    <path
+       d="M 625.10477,521.92671 V 506.364 h 31.12541 v 15.56271 z"
+       style="fill:#7f5f00"
+       id="path480" />
+    <path
+       d="M 656.23018,521.92671 V 506.364 h -31.12541 v 15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path481" />
+    <path
+       d="M 656.23018,521.92671 V 506.364 h 31.12542 v 15.56271 z"
+       style="fill:#7f5f00"
+       id="path482" />
+    <path
+       d="M 687.3556,521.92671 V 506.364 h -31.12542 v 15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path483" />
+    <path
+       d="M 687.3556,521.92671 V 506.364 h 31.12542 v 15.56271 z"
+       style="fill:#7f5f00"
+       id="path484" />
+    <path
+       d="M 718.48102,521.92671 V 506.364 H 687.3556 v 15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path485" />
+    <path
+       d="M 718.48102,521.92671 V 506.364 h 31.12542 v 15.56271 z"
+       style="fill:#7f5f00"
+       id="path486" />
+    <path
+       d="M 749.60644,521.92671 V 506.364 h -31.12542 v 15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path487" />
+    <path
+       d="m 718.48102,579.29355 v -15.56271 h 31.12542 v 15.56271 z"
+       style="fill:#7f5f00"
+       id="path488" />
+    <path
+       d="m 749.60644,579.29355 v -15.56271 h -31.12542 v 15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path489" />
+    <path
+       d="m 687.3556,579.29355 v -15.56271 h 31.12542 v 15.56271 z"
+       style="fill:#7f5f00"
+       id="path490" />
+    <path
+       d="M 718.48102,579.29355 V 563.73084 H 687.3556 v 15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path491" />
+    <path
+       d="m 656.23018,579.29355 v -15.56271 h 31.12542 v 15.56271 z"
+       style="fill:#7f5f00"
+       id="path492" />
+    <path
+       d="m 687.3556,579.29355 v -15.56271 h -31.12542 v 15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path493" />
+    <path
+       d="m 625.10477,579.29355 v -15.56271 h 31.12541 v 15.56271 z"
+       style="fill:#7f5f00"
+       id="path494" />
+    <path
+       d="m 656.23018,579.29355 v -15.56271 h -31.12541 v 15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path495" />
+    <path
+       d="m 593.97935,579.29355 v -15.56271 h 31.12542 v 15.56271 z"
+       style="fill:#7f5f00"
+       id="path496" />
+    <path
+       d="m 625.10477,579.29355 v -15.56271 h -31.12542 v 15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path497" />
+    <path
+       d="m 562.85393,579.29355 v -15.56271 h 31.12542 v 15.56271 z"
+       style="fill:#7f5f00"
+       id="path498" />
+    <path
+       d="m 593.97935,579.29355 v -15.56271 h -31.12542 v 15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path499" />
+    <path
+       d="m 717.65237,640.74763 v -23.34407 h 46.68812 v 23.34407 z"
+       style="fill:#7f5f00"
+       id="path500" />
+    <path
+       d="m 717.65236,640.74763 h 46.68813 v -23.34406 h -46.68813 z"
+       style="fill:none;stroke:#000000"
+       id="path501" />
+    <path
+       d="m 457.12324,117.10416 a 36.31299,36.31299 0 0 0 -72.62598,0 36.31299,36.31299 0 0 0 72.62598,0 z"
+       style="fill:#7f5f00"
+       id="path502" />
+    <path
+       d="m 457.12324,117.10416 a 36.31299,36.31299 0 0 0 -72.62598,0 36.31299,36.31299 0 0 0 72.62598,0 z"
+       style="fill:none;stroke:#000000"
+       id="path503" />
+    <path
+       d="M 7.783949,4.598373 V -187.34171 H 267.16244 v 32.42231 H 41.569313 V 4.598373 Z"
+       style="fill:#7f5f00"
+       id="path504" />
+    <path
+       d="M 267.16244,-187.34171 H 7.783949 V 4.598373 H 41.56932 V -154.9194 h 225.59312 z"
+       style="fill:none;stroke:#000000"
+       id="path505" />
+    <path
+       d="M 433.16468,790.51521 V 774.9525 h 31.12542 v 15.56271 z"
+       style="fill:#7f5f00"
+       id="path506" />
+    <path
+       d="M 464.2901,790.51521 V 774.9525 h -31.12542 v 15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path507" />
+    <path
+       d="m 433.16468,806.07792 v -15.56271 h 31.12542 v 15.56271 z"
+       style="fill:#7f5f00"
+       id="path508" />
+    <path
+       d="m 464.2901,806.07792 v -15.56271 h -31.12542 v 15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path509" />
+    <path
+       d="M 495.41552,790.51521 V 774.9525 h 31.12542 v 15.56271 z"
+       style="fill:#7f5f00"
+       id="path510" />
+    <path
+       d="M 526.54094,790.51521 V 774.9525 h -31.12542 v 15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path511" />
+    <path
+       d="m 495.41552,806.07792 v -15.56271 h 31.12542 v 15.56271 z"
+       style="fill:#7f5f00"
+       id="path512" />
+    <path
+       d="m 526.54094,806.07792 v -15.56271 h -31.12542 v 15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path513" />
+    <path
+       d="M 723.66859,790.51521 V 774.9525 h 31.12542 v 15.56271 z"
+       style="fill:#7f5f00"
+       id="path514" />
+    <path
+       d="M 754.79401,790.51521 V 774.9525 h -31.12542 v 15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path515" />
+    <path
+       d="m 723.66859,806.07792 v -15.56271 h 31.12542 v 15.56271 z"
+       style="fill:#7f5f00"
+       id="path516" />
+    <path
+       d="m 754.79401,806.07792 v -15.56271 h -31.12542 v 15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path517" />
+    <path
+       d="m 692.54317,806.07792 v -15.56271 h 31.12542 v 15.56271 z"
+       style="fill:#7f5f00"
+       id="path518" />
+    <path
+       d="m 723.66859,806.07792 v -15.56271 h -31.12542 v 15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path519" />
+    <path
+       d="M 692.54317,790.51521 V 774.9525 h 31.12542 v 15.56271 z"
+       style="fill:#7f5f00"
+       id="path520" />
+    <path
+       d="M 723.66859,790.51521 V 774.9525 h -31.12542 v 15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path521" />
+    <path
+       d="M 661.41776,790.51521 V 774.9525 h 31.12541 v 15.56271 z"
+       style="fill:#7f5f00"
+       id="path522" />
+    <path
+       d="M 692.54317,790.51521 V 774.9525 h -31.12541 v 15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path523" />
+    <path
+       d="M 630.29234,790.51521 V 774.9525 h 31.12542 v 15.56271 z"
+       style="fill:#7f5f00"
+       id="path524" />
+    <path
+       d="M 661.41776,790.51521 V 774.9525 h -31.12542 v 15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path525" />
+    <path
+       d="M 599.16692,790.51521 V 774.9525 h 31.12542 v 15.56271 z"
+       style="fill:#7f5f00"
+       id="path526" />
+    <path
+       d="M 630.29234,790.51521 V 774.9525 h -31.12542 v 15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path527" />
+    <path
+       d="m 599.16692,806.07792 v -15.56271 h 31.12542 v 15.56271 z"
+       style="fill:#7f5f00"
+       id="path528" />
+    <path
+       d="m 630.29234,806.07792 v -15.56271 h -31.12542 v 15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path529" />
+    <path
+       d="m 630.29234,806.07792 v -15.56271 h 31.12542 v 15.56271 z"
+       style="fill:#7f5f00"
+       id="path530" />
+    <path
+       d="m 661.41776,806.07792 v -15.56271 h -31.12542 v 15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path531" />
+    <path
+       d="m 661.41776,806.07792 v -15.56271 h 31.12541 v 15.56271 z"
+       style="fill:#7f5f00"
+       id="path532" />
+    <path
+       d="m 692.54317,806.07792 v -15.56271 h -31.12541 v 15.56271 z"
+       style="fill:none;stroke:#000000"
+       id="path533" />
+    <path
+       d="m 723.66859,1049.8937 v -15.5627 h 31.12542 v 15.5627 z"
+       style="fill:#7f5f00"
+       id="path534" />
+    <path
+       d="m 754.79401,1049.8937 v -15.5627 h -31.12542 v 15.5627 z"
+       style="fill:none;stroke:#000000"
+       id="path535" />
+    <path
+       d="m 723.66859,1065.4564 v -15.5627 h 31.12542 v 15.5627 z"
+       style="fill:#7f5f00"
+       id="path536" />
+    <path
+       d="m 754.79401,1065.4564 v -15.5627 h -31.12542 v 15.5627 z"
+       style="fill:none;stroke:#000000"
+       id="path537" />
+    <path
+       d="m 692.54317,1065.4564 v -15.5627 h 31.12542 v 15.5627 z"
+       style="fill:#7f5f00"
+       id="path538" />
+    <path
+       d="m 723.66859,1065.4564 v -15.5627 h -31.12542 v 15.5627 z"
+       style="fill:none;stroke:#000000"
+       id="path539" />
+    <path
+       d="m 692.54317,1049.8937 v -15.5627 h 31.12542 v 15.5627 z"
+       style="fill:#7f5f00"
+       id="path540" />
+    <path
+       d="m 723.66859,1049.8937 v -15.5627 h -31.12542 v 15.5627 z"
+       style="fill:none;stroke:#000000"
+       id="path541" />
+    <path
+       d="m 661.41776,1049.8937 v -15.5627 h 31.12541 v 15.5627 z"
+       style="fill:#7f5f00"
+       id="path542" />
+    <path
+       d="m 692.54317,1049.8937 v -15.5627 h -31.12541 v 15.5627 z"
+       style="fill:none;stroke:#000000"
+       id="path543" />
+    <path
+       d="m 661.41776,1065.4564 v -15.5627 h 31.12541 v 15.5627 z"
+       style="fill:#7f5f00"
+       id="path544" />
+    <path
+       d="m 692.54317,1065.4564 v -15.5627 h -31.12541 v 15.5627 z"
+       style="fill:none;stroke:#000000"
+       id="path545" />
+    <path
+       d="m 630.29234,1065.4564 v -15.5627 h 31.12542 v 15.5627 z"
+       style="fill:#7f5f00"
+       id="path546" />
+    <path
+       d="m 661.41776,1065.4564 v -15.5627 h -31.12542 v 15.5627 z"
+       style="fill:none;stroke:#000000"
+       id="path547" />
+    <path
+       d="m 630.29234,1049.8937 v -15.5627 h 31.12542 v 15.5627 z"
+       style="fill:#7f5f00"
+       id="path548" />
+    <path
+       d="m 661.41776,1049.8937 v -15.5627 h -31.12542 v 15.5627 z"
+       style="fill:none;stroke:#000000"
+       id="path549" />
+    <path
+       d="m 599.16692,1049.8937 v -15.5627 h 31.12542 v 15.5627 z"
+       style="fill:#7f5f00"
+       id="path550" />
+    <path
+       d="m 630.29234,1049.8937 v -15.5627 h -31.12542 v 15.5627 z"
+       style="fill:none;stroke:#000000"
+       id="path551" />
+    <path
+       d="m 599.16692,1065.4564 v -15.5627 h 31.12542 v 15.5627 z"
+       style="fill:#7f5f00"
+       id="path552" />
+    <path
+       d="m 630.29234,1065.4564 v -15.5627 h -31.12542 v 15.5627 z"
+       style="fill:none;stroke:#000000"
+       id="path553" />
+    <path
+       d="m 495.41552,1065.4564 v -15.5627 h 31.12542 v 15.5627 z"
+       style="fill:#7f5f00"
+       id="path554" />
+    <path
+       d="m 526.54094,1065.4564 v -15.5627 h -31.12542 v 15.5627 z"
+       style="fill:none;stroke:#000000"
+       id="path555" />
+    <path
+       d="m 495.41552,1049.8937 v -15.5627 h 31.12542 v 15.5627 z"
+       style="fill:#7f5f00"
+       id="path556" />
+    <path
+       d="m 526.54094,1049.8937 v -15.5627 h -31.12542 v 15.5627 z"
+       style="fill:none;stroke:#000000"
+       id="path557" />
+    <path
+       d="m 433.16468,1049.8937 v -15.5627 h 31.12542 v 15.5627 z"
+       style="fill:#7f5f00"
+       id="path558" />
+    <path
+       d="m 464.2901,1049.8937 v -15.5627 h -31.12542 v 15.5627 z"
+       style="fill:none;stroke:#000000"
+       id="path559" />
+    <path
+       d="m 433.16468,1065.4564 v -15.5627 h 31.12542 v 15.5627 z"
+       style="fill:#7f5f00"
+       id="path560" />
+    <path
+       d="m 464.2901,1065.4564 v -15.5627 h -31.12542 v 15.5627 z"
+       style="fill:none;stroke:#000000"
+       id="path561" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Escala"
+     id="g603">
+    <g
+       id="g604"
+       transform="translate(-53.838249,-35.706147)">
+      <path
+         d="m 396.22036,-223.90793 h 129.68925 v 2.59378 H 396.22036 Z"
+         style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.29234;stroke-dasharray:none;stroke-opacity:1"
+         id="path569" />
+      <path
+         d="m 681.53671,-223.90793 h 25.93785 v 2.59378 h -25.93785 z"
+         style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.29234;stroke-dasharray:none;stroke-opacity:1"
+         id="path573" />
+      <path
+         d="m 655.599,-221.06981 h 25.93785 v 2.59378 H 655.599 Z"
+         style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.29234;stroke-dasharray:none;stroke-opacity:1"
+         id="path573-8" />
+      <path
+         d="m 707.47456,-221.31415 h 25.93785 v 2.59379 h -25.93785 z"
+         style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.29234;stroke-dasharray:none;stroke-opacity:1"
+         id="path576" />
+      <path
+         d="m 733.41241,-223.90793 h 25.93785 v 2.59378 h -25.93785 z"
+         style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.29234;stroke-dasharray:none;stroke-opacity:1"
+         id="path577" />
+      <path
+         style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.29234;stroke-dasharray:none;stroke-opacity:1"
+         d="m 396.22,-226.502 v 10.375"
+         id="path580" />
+      <path
+         style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.29234;stroke-dasharray:none;stroke-opacity:1"
+         d="m 525.91,-226.502 v 10.375"
+         id="path581" />
+      <path
+         style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.29234;stroke-dasharray:none;stroke-opacity:1"
+         d="m 655.599,-226.502 v 10.375"
+         id="path582" />
+      <path
+         style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.29234;stroke-dasharray:none;stroke-opacity:1"
+         d="m 590.75409,-226.35548 v 10.375"
+         id="path582-9" />
+      <path
+         style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.29234;stroke-dasharray:none;stroke-opacity:1"
+         d="m 681.537,-226.502 v 10.375"
+         id="path583" />
+      <path
+         style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.29234;stroke-dasharray:none;stroke-opacity:1"
+         d="m 707.475,-226.502 v 10.375"
+         id="path584" />
+      <path
+         style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.29234;stroke-dasharray:none;stroke-opacity:1"
+         d="m 733.412,-226.502 v 10.375"
+         id="path585" />
+      <path
+         style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.29234;stroke-dasharray:none;stroke-opacity:1"
+         d="m 759.35,-226.502 v 10.375"
+         id="path586" />
+      <path
+         d="m 759.35026,-221.31415 h 25.93784 v 2.59379 h -25.93784 z"
+         style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.29234;stroke-dasharray:none;stroke-opacity:1"
+         id="path588" />
+      <path
+         d="m 759.35026,-221.31415 h 25.93784 v 2.59379 h -25.93784 z"
+         style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.29234;stroke-dasharray:none;stroke-opacity:1"
+         id="path589" />
+      <path
+         style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.29234;stroke-dasharray:none;stroke-opacity:1"
+         d="m 785.288,-226.502 v 10.375"
+         id="path590" />
+      <path
+         d="M 525.90961,-221.31415 Z"
+         style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.29234;stroke-dasharray:none;stroke-opacity:1"
+         id="path592" />
+      <path
+         d="m 525.90961,-218.72036 h 64.84462 v -2.59379 h -64.84462 z"
+         style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.29234;stroke-dasharray:none;stroke-opacity:1"
+         id="path593" />
+      <path
+         d="m 590.75423,-221.31415 h 64.84463 v -2.59378 h -64.84463 z"
+         style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.29234;stroke-dasharray:none;stroke-opacity:1"
+         id="path594" />
+      <text
+         x="396.22037"
+         y="-234.50172"
+         style="font-size:6.484px;font-family:Arial;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.00994015;stroke-dasharray:none;stroke-opacity:1"
+         id="text595"><tspan
+           sodipodi:role="line"
+           dx="0"
+           dy="6.4844618"
+           id="tspan595"
+           x="396.22037"
+           y="-234.50172">0</tspan></text>
+      <text
+         x="525.90961"
+         y="-234.50172"
+         style="font-size:6.484px;font-family:Arial;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.00994015;stroke-dasharray:none;stroke-opacity:1"
+         id="text596"><tspan
+           sodipodi:role="line"
+           dx="0"
+           dy="6.4844618"
+           id="tspan596"
+           x="525.90961"
+           y="-234.50172">5</tspan></text>
+      <text
+         x="590.75421"
+         y="-234.50172"
+         style="font-size:6.484px;font-family:Arial;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.00994015;stroke-dasharray:none;stroke-opacity:1"
+         id="text597"><tspan
+           sodipodi:role="line"
+           dx="0"
+           dy="6.4844618"
+           id="tspan597"
+           x="590.75421"
+           y="-234.50172">7.5</tspan></text>
+      <text
+         x="655.59888"
+         y="-234.50172"
+         style="font-size:6.484px;font-family:Arial;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.00994015;stroke-dasharray:none;stroke-opacity:1"
+         id="text598"><tspan
+           sodipodi:role="line"
+           dx="0"
+           dy="6.4844618"
+           id="tspan598"
+           x="655.59888"
+           y="-234.50172">10</tspan></text>
+      <text
+         x="681.53668"
+         y="-234.50172"
+         style="font-size:6.484px;font-family:Arial;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.00994015;stroke-dasharray:none;stroke-opacity:1"
+         id="text599"><tspan
+           sodipodi:role="line"
+           dx="0"
+           dy="6.4844618"
+           id="tspan599"
+           x="681.53668"
+           y="-234.50172">11</tspan></text>
+      <text
+         x="707.47455"
+         y="-234.50172"
+         style="font-size:6.484px;font-family:Arial;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.00994015;stroke-dasharray:none;stroke-opacity:1"
+         id="text600"><tspan
+           sodipodi:role="line"
+           dx="0"
+           dy="6.4844618"
+           id="tspan600"
+           x="707.47455"
+           y="-234.50172">12</tspan></text>
+      <text
+         x="733.41241"
+         y="-232.32294"
+         style="font-size:6.484px;font-family:Arial;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.00994015;stroke-dasharray:none;stroke-opacity:1"
+         id="text601"><tspan
+           sodipodi:role="line"
+           dx="0"
+           dy="6.4844618"
+           id="tspan601"
+           x="733.41241"
+           y="-232.32294">13</tspan></text>
+      <text
+         x="759.35028"
+         y="-232.32294"
+         style="font-size:6.484px;font-family:Arial;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.00994015;stroke-dasharray:none;stroke-opacity:1"
+         id="text602"><tspan
+           sodipodi:role="line"
+           dx="0"
+           dy="6.4844618"
+           id="tspan602"
+           x="759.35028"
+           y="-232.32294">14</tspan></text>
+      <text
+         x="785.28809"
+         y="-232.32294"
+         style="font-size:6.484px;font-family:Arial;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.00994015;stroke-dasharray:none;stroke-opacity:1"
+         id="text603"><tspan
+           sodipodi:role="line"
+           dx="0"
+           dy="6.4844618"
+           id="tspan603"
+           x="785.28809"
+           y="-232.32294">15</tspan></text>
+      <path
+         style="fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.51;stroke-dasharray:none;stroke-opacity:1"
+         d="m 785.14183,-224.0541 c -25.6454,0 -25.6454,0 -25.6454,0 l -2.6e-4,5.47991 h -25.93759 l -4.1e-4,-5.47991 h -25.93744 l 4.4e-4,5.47991 h -26.23034 l -2.9e-4,-5.47991 h -25.64551 l -0.2922,5.72424 -64.55243,-0.24433 -0.29234,-5.47991 h -64.55228 l -0.29234,5.47991 -129.39727,0.0167 v 0"
+         id="path603" />
+    </g>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer1"
+     inkscape:label="Text">
+    <text
+       xml:space="preserve"
+       id="text609-1"
+       style="text-align:start;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect609-5);display:inline;fill:#000000;fill-opacity:0.541568;fill-rule:evenodd;stroke:#000000;stroke-width:0.51;stroke-dasharray:none;stroke-opacity:1"
+       transform="translate(222.16615,-2.5561972)"><tspan
+         x="411.0332"
+         y="759.41069"
+         id="tspan1">GAME JAM - CS2</tspan></text>
+    <text
+       xml:space="preserve"
+       id="text609-1-5"
+       style="text-align:start;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect609-5-1);display:inline;fill:#000000;fill-opacity:0.541568;fill-rule:evenodd;stroke:#000000;stroke-width:0.51;stroke-dasharray:none;stroke-opacity:1"
+       transform="translate(218.48981,327.5323)"><tspan
+         x="411.0332"
+         y="759.41069"
+         id="tspan2">GAME JAM - CS2</tspan></text>
+    <text
+       xml:space="preserve"
+       id="text609-4"
+       style="text-align:start;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect609-8);display:inline;fill:#000000;fill-opacity:0.541568;fill-rule:evenodd;stroke:#000000;stroke-width:0.51;stroke-dasharray:none;stroke-opacity:1"
+       transform="translate(0.90420987,326.36533)"><tspan
+         x="411.0332"
+         y="759.41069"
+         id="tspan3">GAME JAM - QUAKE ARENA</tspan></text>
+    <text
+       xml:space="preserve"
+       id="text604"
+       style="text-align:start;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect604);display:inline;fill:#000000;fill-opacity:0.541568;fill-rule:evenodd;stroke:#000000;stroke-width:0.51;stroke-dasharray:none;stroke-opacity:1"><tspan
+         x="120.61328"
+         y="967.93217"
+         id="tspan4">BAR</tspan></text>
+    <text
+       xml:space="preserve"
+       id="text605"
+       style="text-align:start;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect605);display:inline;fill:#000000;fill-opacity:0.541568;fill-rule:evenodd;stroke:#000000;stroke-width:0.51;stroke-dasharray:none;stroke-opacity:1"><tspan
+         x="29.035156"
+         y="984.16069"
+         id="tspan13"><tspan
+           dx="0 10.883995 7.4279938 8.7360077 6.8280029 6.6719971 6.864006 6.6719971"
+           id="tspan5">MAGATZEM</tspan></tspan></text>
+    <text
+       xml:space="preserve"
+       id="text606"
+       style="text-align:start;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect606);display:inline;fill:#000000;fill-opacity:0.541568;fill-rule:evenodd;stroke:#000000;stroke-width:0.51;stroke-dasharray:none;stroke-opacity:1"><tspan
+         x="23.345703"
+         y="967.43999"
+         id="tspan14">MAGATZEM
+</tspan></text>
+    <text
+       xml:space="preserve"
+       id="text607"
+       style="text-align:start;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect607);display:inline;fill:#000000;fill-opacity:0.541568;fill-rule:evenodd;stroke:#000000;stroke-width:0.51;stroke-dasharray:none;stroke-opacity:1"><tspan
+         x="47.191406"
+         y="804.02788"
+         id="tspan15">LAVABOS</tspan></text>
+    <text
+       xml:space="preserve"
+       style="text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;display:inline;fill:#000000;fill-opacity:0.541568;fill-rule:evenodd;stroke:#000000;stroke-width:0.51;stroke-dasharray:none;stroke-opacity:1"
+       x="385.99655"
+       y="920.20447"
+       id="text608"><tspan
+         sodipodi:role="line"
+         id="tspan608"
+         x="385.99655"
+         y="920.20447">PLANTA BAIXA</tspan></text>
+    <text
+       xml:space="preserve"
+       id="text609"
+       style="text-align:start;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect609);display:inline;fill:#000000;fill-opacity:0.541568;fill-rule:evenodd;stroke:#000000;stroke-width:0.51;stroke-dasharray:none;stroke-opacity:1"
+       transform="translate(-9.7368495,-2.8626906)"><tspan
+         x="411.0332"
+         y="759.41069"
+         id="tspan16">GAME JAM - QUAKE ARENA</tspan></text>
+    <text
+       xml:space="preserve"
+       id="text610"
+       style="text-align:start;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect610);fill:#000000;fill-opacity:0.541568;fill-rule:evenodd;stroke:#000000;stroke-width:0.51;stroke-dasharray:none;stroke-opacity:1"><tspan
+         x="66.144531"
+         y="1104.2271"
+         id="tspan17">ESCALA AL PRIMER PIS</tspan></text>
+    <text
+       xml:space="preserve"
+       id="text611"
+       style="text-align:start;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect611);fill:#000000;fill-opacity:0.541568;fill-rule:evenodd;stroke:#000000;stroke-width:0.51;stroke-dasharray:none;stroke-opacity:1"><tspan
+         x="58.363281"
+         y="645.90092"
+         id="tspan18">ESCALA AL SEGON PIS</tspan></text>
+    <text
+       xml:space="preserve"
+       style="text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;fill-opacity:0.541568;fill-rule:evenodd;stroke:#000000;stroke-width:0.51;stroke-dasharray:none;stroke-opacity:1"
+       x="32.687996"
+       y="909.82935"
+       id="text612"><tspan
+         sodipodi:role="line"
+         id="tspan612"
+         x="32.687996"
+         y="909.82935">ARMARI DE </tspan><tspan
+         sodipodi:role="line"
+         x="32.687996"
+         y="924.82935"
+         id="tspan613">COMUNICACIONS</tspan><tspan
+         sodipodi:role="line"
+         x="32.687996"
+         y="939.82935"
+         id="tspan614">PLANTA BAIXA</tspan></text>
+    <text
+       xml:space="preserve"
+       style="text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;fill-opacity:0.541568;fill-rule:evenodd;stroke:#000000;stroke-width:0.51;stroke-dasharray:none;stroke-opacity:1"
+       x="712.87646"
+       y="908.28241"
+       id="text615"><tspan
+         sodipodi:role="line"
+         id="tspan615"
+         x="712.87646"
+         y="908.28241">ENTRADA</tspan></text>
+    <text
+       xml:space="preserve"
+       style="text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;fill-opacity:0.541568;fill-rule:evenodd;stroke:#000000;stroke-width:0.51;stroke-dasharray:none;stroke-opacity:1"
+       x="35.469952"
+       y="461.80487"
+       id="text616"><tspan
+         sodipodi:role="line"
+         id="tspan616"
+         x="35.469952"
+         y="461.80487">ARMARI DE </tspan><tspan
+         sodipodi:role="line"
+         x="35.469952"
+         y="476.80487"
+         id="tspan617">COMUNICACIONS</tspan><tspan
+         sodipodi:role="line"
+         x="35.469952"
+         y="491.80487"
+         id="tspan618">PLANTA PRIMERA</tspan></text>
+    <text
+       xml:space="preserve"
+       style="text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;fill-opacity:0.541568;fill-rule:evenodd;stroke:#000000;stroke-width:0.51;stroke-dasharray:none;stroke-opacity:1"
+       x="436.07175"
+       y="443.44803"
+       id="text619"><tspan
+         sodipodi:role="line"
+         id="tspan619"
+         x="436.07175"
+         y="443.44803">LUDOTECA</tspan><tspan
+         sodipodi:role="line"
+         x="436.07175"
+         y="458.44803"
+         id="tspan620" /></text>
+    <text
+       xml:space="preserve"
+       style="text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;fill-opacity:0.541568;fill-rule:evenodd;stroke:#000000;stroke-width:0.51;stroke-dasharray:none;stroke-opacity:1"
+       x="202.81783"
+       y="308.10175"
+       id="text621"><tspan
+         sodipodi:role="line"
+         id="tspan621"
+         x="202.81783"
+         y="308.10175">ZONA GAME JAM</tspan></text>
+    <text
+       xml:space="preserve"
+       style="text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;fill-opacity:0.541568;fill-rule:evenodd;stroke:#000000;stroke-width:0.51;stroke-dasharray:none;stroke-opacity:1"
+       x="308.10175"
+       y="427.38531"
+       id="text622"><tspan
+         sodipodi:role="line"
+         id="tspan622"
+         x="308.10175"
+         y="427.38531">ZONA JUTGES</tspan><tspan
+         sodipodi:role="line"
+         x="308.10175"
+         y="442.38531"
+         id="tspan623">GAME JAM</tspan></text>
+    <text
+       xml:space="preserve"
+       style="text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;fill-opacity:0.541568;fill-rule:evenodd;stroke:#000000;stroke-width:0.51;stroke-dasharray:none;stroke-opacity:1"
+       x="580.73352"
+       y="380.96799"
+       id="text624"><tspan
+         sodipodi:role="line"
+         id="tspan624"
+         x="580.73352"
+         y="380.96799">BOOTCAMP RED TEAM</tspan></text>
+    <text
+       xml:space="preserve"
+       style="text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;fill-opacity:0.541568;fill-rule:evenodd;stroke:#000000;stroke-width:0.51;stroke-dasharray:none;stroke-opacity:1"
+       x="602.2937"
+       y="536.22223"
+       id="text625"><tspan
+         sodipodi:role="line"
+         id="tspan625"
+         x="602.2937"
+         y="536.22223">BOOTCAMP BLUE TEAM</tspan></text>
+    <text
+       xml:space="preserve"
+       style="text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;fill-opacity:0.541568;fill-rule:evenodd;stroke:#000000;stroke-width:0.51;stroke-dasharray:none;stroke-opacity:1"
+       x="111.79247"
+       y="64.255424"
+       id="text626"><tspan
+         sodipodi:role="line"
+         id="tspan626"
+         x="111.79247"
+         y="64.255424">SALA DE SERVIDORS</tspan></text>
+    <path
+       style="fill:#000000;fill-opacity:0.541568;fill-rule:evenodd;stroke:#000000;stroke-width:1.91;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Triangle)"
+       d="M 106.40986,64.630404 C 76.503818,76.503818 76.503818,76.503818 76.503818,76.503818"
+       id="path626" />
+    <text
+       xml:space="preserve"
+       style="text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;fill-opacity:0.541568;fill-rule:evenodd;stroke:#000000;stroke-width:0.6;stroke-dasharray:none;stroke-opacity:1"
+       x="367.91379"
+       y="115.21114"
+       id="text627"><tspan
+         sodipodi:role="line"
+         id="tspan627"
+         x="367.91379"
+         y="115.21114">SALA DE REUNIONS</tspan></text>
+  </g>
+</svg>

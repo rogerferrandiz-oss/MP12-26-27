@@ -1,0 +1,54 @@
+,,,,Pressupost de treballs,,,,,,,
+,,,,Data,30/09/2026,,,,,,
+,,,,Client,"Technoplay, sala de jocs en línia (Sr. Marc García)",,,,,,
+,,,,Projecte,26-000-Technoplay · Projecte 1 · Maquinari: estabilització i millora dels equips,,,,,,
+,,,,Validesa,30 dies (fins al 30/10/2026),,,,,,
+,,,,,,,,,,,
+,Concepte,Unitats,Preu unit.,Subtotal,Descompte,Total,Notes,,,,
+,COMPONENTS (quantitat),,,,,,,,,,
+,Font d'alimentació Corsair CV650 650 W 80+ Bronze,11,"65,00 €","715,00 €","8,00%","657,80 €",Afegiu tantes files com components,,,"Neteja profunda i canvi de pasta tèrmica (línies A, B, S01 i SIM)","840,00 €"
+,Placa base MSI PRO B760-P WiFi DDR5 (LGA1700),1,"165,00 €","165,00 €","8,00%","151,80 €",PC-B05: connector de 24 pins cremat a la placa i al cable. ,,,Substitució de fonts d'alimentació,"330,00 €"
+,Pasta tèrmica 3 g,16,"6,50 €","104,00 €","18,00%","85,28 €","14 equips línies A, B, S01 i SIM + 2 de reserva. ",,,Reparació de PC-B05 (placa base + font),"180,00 €"
+,Spray d'aire comprimit 400 ml,18,"8,00 €","144,00 €","18,00%","118,08 €","Neteja de dissipadors, ventiladors i caixes dels 24 equips.",,,Fixació de la targeta gràfica de PC-B03,"15,00 €"
+,Caixa ATX Corsair 4000D Airflow (vidre temperat),3,"95,00 €","285,00 €","8,00%","262,20 €",substitueix les caixes amb entrada d'aire per sota,,,Migració de PC-SIM01…03 a caixa nova,"270,00 €"
+,Cable HDMI 2.1 8K 3 m,2,"18,00 €","36,00 €","8,00%","33,12 €",PC-C02 i PC-C04: el cable es antic sense marcatge limita el monitor a 60 Hz. ,,,Neteja lleugera línia C,"150,00 €"
+,Memòria RAM Corsair Vengeance 16 GB (2x8 GB) DDR5 5600 MHz,5,"85,00 €","425,00 €","8,00%","391,00 €",Sala VIP (V0-V05): ocupen les 2 ranures lliures per passar de 16 a 32 GB per a la retransmissió. Assumit DDR5 (confirmar); si és DDR4 (55 €) el cost baixa uns 140 €.,, ,Canvi de cables HDMI i revisió de freqüència (línia C),"60,00 €"
+,Gràfica NVIDIA GeForce RTX 5060 8GB GDDR6,8,"340,00 €","2.720,00 €","8,00%","2.502,40 €",,,,Neteja lleugera sala VIP,"150,00 €"
+,Bosses de brides negres 200 mm (100 u.),2,"8,50 €","17,00 €","8,00%","15,64 €",Reordenar el cablejat després de canviar fonts i caixes. ,,,Ampliació de RAM i reubicació de mòduls (sala VIP),"90,00 €"
+,SUBTOTAL,,,"4.611,00 €",,"4.217,32 €",,,,Proves d'estrès i validació final (24 equips),"432,00 €"
+,MA D'OBRA (hores),,,,,,,,,Instal·lació de targetes gràfiques i controladors (sala VIP i simuladors),"240,00 €"
+,MA D'OBRA (hores),,,,,,,,,Guia de manteniment rutinari per a la Laura,"180,00 €"
+,"Neteja profunda i canvi de pasta tèrmica (línies A, B, S01 i SIM)",14,"60,00 €","840,00 €","0,00%","840,00 €","14 equips × 1 h: pols del dissipador de CPU, ventiladors i caixa; pasta tèrmica nova (PC-A01 i SIM la tenen seca).",,,Formació breu a la Laura i al Marc,"67,50 €"
+,Substitució de fonts d'alimentació,"5,5","60,00 €","330,00 €","0,00%","330,00 €","11 equips × 30 min (PC-A01…A05, B01…B05, S01).",,,Informe final i coordinació amb el client,"90,00 €"
+,Reparació de PC-B05 (placa base + font),3,"60,00 €","180,00 €","0,00%","180,00 €","Revisió de connectors cremats, canvi de placa, reinstal·lació/reactivació de Windows i proves.",,,SUBTOTAL,"3.094,50 €"
+,Fixació de la targeta gràfica de PC-B03,"0,25","60,00 €","15,00 €","0,00%","15,00 €",La gràfica no està cargolada a la caixa i es vincla cap avall.,,,,
+,Migració de PC-SIM01…03 a caixa nova,"4,5","60,00 €","270,00 €","0,00%","270,00 €","3 equips × 1,5 h. Si és possible, ubicar les torres elevades respecte al terra.",,,,
+,Neteja lleugera línia C,"2,5","60,00 €","150,00 €","0,00%","150,00 €",5 equips × 30 min (pols moderada al dissipador i ventiladors).,,,,
+,Canvi de cables HDMI i revisió de freqüència (línia C),1,"60,00 €","60,00 €","0,00%","60,00 €",Canvi a PC-C02 i C04 i comprovar a Windows la freqüència màxima del monitor a tots els llocs de la línia.,,,,
+,Neteja lleugera sala VIP,"2,5","60,00 €","150,00 €","0,00%","150,00 €",5 equips × 30 min.,,,,
+,Ampliació de RAM i reubicació de mòduls (sala VIP),"1,5","60,00 €","90,00 €","0,00%","90,00 €",PC-V02 té els mòduls a A1+A2 (mateix canal): moure'n un a B2 per activar el doble canal. Afegir el kit nou a les ranures lliures.,,,,
+,Proves d'estrès i validació final (24 equips),"7,2","60,00 €","432,00 €","0,00%","432,00 €",≈18 min de feina activa per equip: prova de CPU+GPU de 30 min amb registre de temperatures.,,,,
+,Instal·lació de targetes gràfiques i controladors (sala VIP i simuladors),4,"60,00 €","240,00 €","0,00%","240,00 €","8 equips × 30 min: canvi de GPU ben cargolada, neteja de controladors i configuració de la freqüència del monitor.",,,,
+,Guia de manteniment rutinari per a la Laura,4,"45,00 €","180,00 €","0,00%","180,00 €","Document pas a pas (calendari setmanal/mensual/trimestral, neteja, temperatures, què fer si un equip es reinicia). Petició expressa del client.",,,,
+,Formació breu a la Laura i al Marc,"1,5","45,00 €","67,50 €","0,00%","67,50 €","Sessió pràctica sobre un equip real: neteja, revisió de filtres i quan avisar-nos.",,,,
+,Informe final i coordinació amb el client,2,"45,00 €","90,00 €","0,00%","90,00 €",Resum d'intervencions per equip i recomanacions de manteniment.,,,,
+,SUBTOTAL,,,"3.094,50 €",,"3.094,50 €",,,,,
+,ALTRES DESPESES:,,,,,,,,,,
+,Marge per imprevistos de material (5% s/ components),1,"216,29 €","216,29 €","0,00%","216,29 €",Peces defectuoses o incompatibles (p. ex. placa base o RAM). Compta dins del límit de 6.000 € del client; la mà d'obra no.,,,,
+,SUBTOTAL,,,"216,29 €",,"216,29 €",,,,,
+,,,,,,,,,,,
+,RESUM PRESSUPOST,,,,,,,,,,
+,Subtotal components,,,,,"4.217,32 €",,,,,
+,Subtotal mà d'obra,,,,,"3.094,50 €",,,,,
+,Subtotal despeses,,,,,"216,29 €",,,,,
+,,,,,,,,,,,
+,SUBTOTAL,,,,,"7.528,11 €",,,,,
+,IVA ,,,,21%,"1.580,90 €",,,,,
+,TOTAL,,,,,"9.109,01 €",,,,,
+,,,,,,,,,,,
+,CONDICIONS,,,,,,,,,,
+,PAGAMENT,El pagament es farà en dues parts. La primera serà del 50% en el moment d'acceptar el pressupost per poder comprar el material necessari. L'altre 50% es pagarà quan s'hagin acabat tots els treballs realitzats a les instal.lacions de Technoplay.,,,,,,,,,
+,GARANTIA,"Els components nous mantindran la garantia del fabricant. Les reparacions i instal.lacions realitzades tindran una garantia de 6 mesos. Aquesta garantia no cobrirà problemes causats per una mala utilització dels equips, cops, líquids o falta de manteniment.",,,,,,,,,
+,TERMINI EXECUCIÓ,"El projecte es durà a terme durant tres sessions de treball, els dies 5, 12 i 19 d'octubre. Durant aquestes sessions es realitzaran les tasques de neteja, substitució de components, muntatge de nou maquinari, proves de funcionament i elaboració de la documentació final. El temps previst per completar totes les tasques és d'aproximadament 45 hores repartides entre els dos tècnics.",,,,,,,,,
+,,,,,,,,,,,
+,"Els camps grocs tenen una fórmula, no els toqueu",,,,,,,,,,

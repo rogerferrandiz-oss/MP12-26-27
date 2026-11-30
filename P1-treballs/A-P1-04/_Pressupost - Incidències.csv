@@ -1,0 +1,55 @@
+,,,,Pressupost de treballs,,,
+,,,,Data,01 d'octubre del 2026,,
+,,,,Client,Marc,,
+,,,,Projecte,Projecte 1,,
+,,,,Validesa,15 dies des de la data del pressupost (proposta),,
+,,,,,,,
+,Concepte,Unitats,Preu unit.,Subtotal,Descompte,Total,Notes
+,COMPONENTS (quantitat),,,,,,
+,Pasta tèrmica 3g,3,"6,50 €","19,50 €","8,00%","17,94 €",12g pervisto per renovar la pasta de CPU dels quips
+,Alcohol isopropílic 99%-500,2,"8,50 €","17,00 €","8,00%","15,64 €",Retirada de pasta tèrmica i neteja
+,Kit nateja equips (spray + draps),2,"15,00 €","30,00 €","8,00%","27,60 €",Netejar exterior i pantalles.
+,Spray aire comprimit 400ml,2,"8,00 €","16,00 €","8,00%","14,72 €",Proposta VIP: Afegir 16 GB per els equips i verificar compatibilitat mab la RAM exixtent.
+,Corsair Vengeance LPX 16GB (2x8GM),5,"55,00 €","275,00 €","8,00%","253,00 €",
+,Corsair CV650 650W 80 Plus Bronze,11,"65,00 €","715,00 €","8,00%","657,80 €","A01-A05, B01-B05 i S01. Substitució de les 11 fonts genèriques."
+,Ventilador de caixa 120mmx140mm ARGB/PWM,3,"18,00 €","54,00 €","8,00%","49,68 €","Sustituir el ventilador trencat, comprovar la mida i connectors"
+,Filtre de pols magnètic retallable,14,"12,00 €","168,00 €","8,00%","154,56 €",11 equips A/B/S01 i 3 simuladors. Quantitat prevista: 1 filtre per torre.
+,Cable HDMI 2.1 3m,2,"18,00 €","18,00 €","8,00%","450,00 €",Configurar a 144 Hz
+,Placa base Intel B760,1,"165,00 €","165,00 €","8,00%",2062.5,
+,Monitor 24 144Hz IPS,5,"165,00 €","825,00 €","8,00%","759,00 €",
+,Armario mural 6U 600x450mm,1,"125,00 €","125,00 €","8,00%","115,00 €",
+,RAM DDR5,5,"380,00 €","1.900,00 €","8,00%","1.748,00 €",
+,SUBTOTAL,,,"4.327,50 €",,"4.327,50 €",
+,MA D'OBRA (hores),,,,,,
+,Diagnosi i comprovacions inicials ,2,"45,00 €","90,00 €","0,00%","90,00 €","Inventari, registres, temperatures i comprovacions."
+,Comanda i recepció de material,1,"45,00 €","45,00 €","0,00%","45,00 €",Material reservat i disponible a primera hora del del dia 1.
+,Neteja i renovació de pasta tèrmica,9,"45,00 €","405,00 €","0,00%","405,00 €",
+,Subtitució de font i revisií de B05,"5,5","45,00 €","247,50 €","0,00%","247,50 €",11 fonts i revisió del conncetor 
+,"Filtre , ventilador i ventilació","1,5","45,00 €","67,50 €","0,00%","67,50 €","14 filtres, ventilador i reubicació de simuladors"
+,Fixació i suport de la GPU,"0,5","45,00 €","22,50 €","0,00%","22,50 €",
+,Ampliació i configuració de RAM VIP,"1,5","45,00 €","67,50 €","0,00%","67,50 €",
+,Pantalles i configuració de simuladors ,2,"45,00 €","90,00 €","0,00%","90,00 €",
+,Registre d'incidencies i vista de reserves,2,"45,00 €","45,00 €","0,00%","45,00 €",Eines 
+,Proves de funcionament i estabilitat,6,"45,00 €","270,00 €","0,00%","270,00 €",Hores actives de tècnic - proves de equips
+,Guia de mantenimen i formació,3,"45,00 €","135,00 €","0,00%","135,00 €",Guia senzilla i pràctica amb Marc i Laura
+,Demostració final i lliurament,1,"45,00 €","45,00 €","0,00%","45,00 €","Resultas de proves, inventari i acceptació de client"
+,SUBTOTAL,,,"540,00 €",,"540,00 €",
+,ALTRES DESPESES:,,,,,,
+,Sense despeses addicionals previstes,,,"0,00 €",,0,Recollida del material i desplaçaments inclosos en la proposta.
+,SUBTOTAL,,,"0,00 €",,"0,00 €",
+,,,,,,,
+,RESUM PRESSUPOST,,,,,,
+,Subtotal components,,,,,"4.327,50 €",
+,Subtotal mà d'obra,,,,,"540,00 €",
+,Subtotal despeses,,,,,"0,00 €",
+,,,,,,,
+,SUBTOTAL,,,,,"4.867,50 €",
+,IVA ,,,,21%,"1.022,18 €",
+,TOTAL,,,,,"5.889,68 €",
+,,,,,,,
+,CONDICIONS,,,,,,
+,PAGAMENT,Proposta: 50% en acceptar l'oferta i 50% després de les proves i el lliurament,,,,,
+,GARANTIA,Components: Garantia del proveïdor pendent de confitmar. Servei: Correció sense cost dels errors d'instal·lació detectats en les proves d'acceptació,,,,,
+,TERMINI EXECUCIÓ,3 dies de 6 hores (18h de durada) Dos tècnics:34 h mà obra total. Dates provisionals: 05/10/2026 - Material disponible a l'inici.,,,,,
+,,,,,,,
+,"Els camps grocs tenen una fórmula, no els toqueu",,,,,,

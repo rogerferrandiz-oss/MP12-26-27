@@ -15,4 +15,7 @@
 | Cave Johnson seriós  | https://cv.copernic.cat/pluginfile.php/29384/mod_resource/content/1/Cave_seri%C3%B3s_avatar.jpeg  |
 | Cave Johnson benvinguda  | https://cv.copernic.cat/pluginfile.php/29385/mod_resource/content/1/Cave_benvinguda.jpeg  |
 | Marc Garcia avatar | https://cv.copernic.cat/pluginfile.php/32664/mod_resource/content/1/P1_marc_avatar_2.png |
+| Carles Bonet avatar | https://cv.copernic.cat/pluginfile.php/34570/mod_resource/content/1/Carles_bonet_avatar_petit.png |
+| Carles Bonet explicant | https://cv.copernic.cat/pluginfile.php/34571/mod_resource/content/1/Carles_bonet_explicant_petit.png |
+| Carles Bonet idea | https://cv.copernic.cat/pluginfile.php/34572/mod_resource/content/1/Carles_bonet_geni_petit.png |
 | --- | ------|
